@@ -9,6 +9,7 @@ import re
 from recipe_lib import DATA_DIR, SCHEMA
 
 MAP_FILE = DATA_DIR / "ingredients_map.json"
+PRODUCTS_FILE = DATA_DIR / "products.json"
 
 # мл = г
 WATER_LIKE = {"вода", "молоко", "кефір", "бульйон", "овочевий бульйон", "курячий бульйон",
@@ -29,6 +30,34 @@ def load_map():
         return json.loads(MAP_FILE.read_text(encoding="utf-8") or "null") or {}
     except FileNotFoundError:
         return {}
+
+
+def load_products():
+    """Словник продуктів data/products.json {продукт: [варіанти назви]} → ({назва: продукт}, помилки)."""
+    try:
+        data = json.loads(PRODUCTS_FILE.read_text(encoding="utf-8") or "null") or {}
+    except FileNotFoundError:
+        return {}, []
+    except json.JSONDecodeError as e:
+        return {}, [f"помилка JSON: {e}"]
+    lookup, errs = {}, []
+    for product, variants in data.items():
+        if norm(product) != product:
+            errs.append(f"«{product}»: назва продукту малими літерами, з апострофом ʼ і без зайвих пробілів")
+        if not isinstance(variants, list) or not all(isinstance(v, str) for v in variants):
+            errs.append(f"«{product}»: варіанти — список назв")
+            continue
+        for name in [product] + variants:
+            if name in lookup and lookup[name] != product:
+                errs.append(f"«{name}» записано до двох продуктів: «{lookup[name]}» і «{product}»")
+            lookup[norm(name)] = product
+    return lookup, errs
+
+
+def product_of(name, products):
+    """Продукт, до якого зводиться назва інгредієнта; невідома назва — сама собі продукт."""
+    n = norm(name)
+    return products.get(n, n)
 
 
 def to_grams(ing, entry, density=None, piece=None):

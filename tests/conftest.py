@@ -61,7 +61,8 @@ def make_book(root, base_url, recipes, guides):
     shutil.copytree(recipes, root / "recipes")
     shutil.copytree(guides, root / "guides")
     (root / "data").mkdir()
-    shutil.copy(REPO / "data" / "ingredients_map.json", root / "data" / "ingredients_map.json")  # підтверджений словник — вхідні дані
+    for name in ("ingredients_map.json", "products.json"):  # словники ваг і продуктів — вхідні дані книги
+        shutil.copy(REPO / "data" / name, root / "data" / name)
     (root / "sources").mkdir()
     (root / "site").mkdir()
     shutil.copy(REPO / PAGE, root / PAGE)  # шаблон сторінки — той, що в репозиторії

@@ -14,7 +14,7 @@ from recipe_lib import (
 )
 
 import cooking
-from measures import grams, is_home, load_map, norm
+from measures import grams, is_home, load_map, load_products, norm, product_of
 
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 TAG_RE = re.compile(r"^[a-zа-яіїєґʼ'0-9]+(-[a-zа-яіїєґʼ'0-9]+)*$")
@@ -251,10 +251,13 @@ def js_round(x, digits=0):
     return int(v) if digits == 0 else v
 
 
-def page_ingredient(ing, mapping):
-    """Інгредієнт для сторінки: вага в грамах (та сама, що в КБЖВ), вага на тарілці після готування, «є вдома»."""
+def page_ingredient(ing, mapping, products):
+    """Інгредієнт для сторінки: продукт, вага в грамах (та сама, що в КБЖВ), вага на тарілці після готування, «є вдома»."""
     out = dict(ing)
-    if is_home(ing["name"]):
+    product = product_of(ing["name"], products)
+    if product != norm(ing["name"]):
+        out["product"] = product  # немає поля — продукт збігається з назвою
+    if is_home(ing["name"]) or is_home(product):
         out["home"] = True
     g = grams(ing, mapping)
     if g:
@@ -312,10 +315,10 @@ def shown_nutrition(rec, author):
     return None
 
 
-def to_record(meta, body, mapping):
+def to_record(meta, body, mapping, products):
     secs = sections(body)
     rec = dict(meta)
-    rec["ingredients"] = [page_ingredient(i, mapping) for i in meta["ingredients"]]
+    rec["ingredients"] = [page_ingredient(i, mapping, products) for i in meta["ingredients"]]
     rec["added"] = str(meta["added"])
     rec["steps"] = parse_steps(secs.get("Кроки", ""))
     stages = parse_stages(secs.get("Кроки", ""))
@@ -373,6 +376,8 @@ def main():
     files = recipe_files()
     records, problems, seen = [], {}, {}
     mapping = load_map()
+    products, product_errs = load_products()
+    new_names = set()
     for path in files:
         try:
             meta, body = read_recipe(path)
@@ -387,11 +392,17 @@ def main():
             problems[path.name] = [f"така сама назва, як у {seen[key]}"]
             continue
         seen[key] = path.name
-        records.append(to_record(meta, body, mapping))
+        records.append(to_record(meta, body, mapping, products))
+        new_names.update(norm(i["name"]) for i in meta["ingredients"] if norm(i["name"]) not in products)
 
     for note in sorted(NOTES_DIR.glob("*.md")):
         if note.stem not in {p.stem for p in files}:
             WARNINGS.append(f"notes/{note.name}: нотатка до рецепта, якого немає в книзі")
+    if product_errs:
+        problems["../data/products.json"] = product_errs
+    if new_names and products:
+        WARNINGS.append("назви інгредієнтів, яких немає в data/products.json (допиши до наявного продукту або новим): "
+                        + ", ".join(sorted(new_names)))
     guides = load_guides(problems)
     recipe_ids, guide_ids = {r["id"] for r in records}, {g["id"] for g in guides}
     for c in recipe_ids & guide_ids:
@@ -405,7 +416,7 @@ def main():
     if problems:
         print(f"Помилки валідації ({len(problems)} з {len(files)} файлів):")
         for name, errs in problems.items():
-            print(f"\n  {name if name.startswith('guides/') else 'recipes/' + name}")
+            print(f"\n  {name[3:] if name.startswith('../') else name if name.startswith('guides/') else 'recipes/' + name}")
             for e in errs:
                 print(f"    - {e}")
         print("\nНічого не записано. Виправ і запусти ще раз.")
@@ -428,8 +439,10 @@ def main():
         sys.exit(1)
     inline = json.dumps(records, ensure_ascii=False).replace("</", "<\\/")
     inline_g = json.dumps(guides, ensure_ascii=False).replace("</", "<\\/")
+    inline_p = json.dumps(products, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     inline_s = json.dumps(SCHEMA, ensure_ascii=False).replace("</", "<\\/")
     block = (f'\n<script id="schema-data" type="application/json">{inline_s}</script>\n'
+             f'<script id="products-data" type="application/json">{inline_p}</script>\n'
              f'<script id="recipes-data" type="application/json">{inline}</script>\n'
              f'<script id="guides-data" type="application/json">{inline_g}</script>\n')
     html = MARKER_RE.sub(lambda m: m.group(1) + block + m.group(3), html, count=1)

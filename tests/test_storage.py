@@ -77,7 +77,10 @@ def test_theme_survives_reload(page, small_book):
 
 @pytest.mark.parametrize("snapshot", SNAPSHOTS, ids=lambda p: p.stem)
 def test_page_opens_state_saved_by_an_earlier_version(page, small_book, snapshot):
-    seed_storage(page, json.loads(snapshot.read_text(encoding="utf-8")))
+    state = json.loads(snapshot.read_text(encoding="utf-8"))
+    seed_storage(page, state)
+    # позначки «куплено» до переходу на продукти записані за старими ключами: вони зникають, решта стану лишається
+    bought_survives = "фета|u:г" in state["cartBought"]
 
     # кошик: три рецепти, один видалений і меню на тиждень
     page.goto(small_book.url + "#cart")
@@ -87,7 +90,7 @@ def test_page_opens_state_saved_by_an_earlier_version(page, small_book, snapshot
     expect(cart.locator("li", has_text="Чизкейк тестовий").locator("output")).to_have_text("форма 20 см")
     expect(cart.locator("li", has_text="Меню на тиждень")).to_contain_text("6 страв")
     expect(cart.locator(".gone")).to_have_text("Рецепт видалено")
-    expect(shop_row(page, "фета").locator("input")).to_be_checked()
+    expect(shop_row(page, "фета").locator("input")).to_be_checked(checked=bought_survives)
     expect(shop_row(page, "серветки")).to_contain_text("додано вручну")
     expect(shop_row(page, "молоко").locator(".q")).to_have_text("1 л")
     # гречка: 3 порції з кошика (300 г) + сніданок у меню на 4 порції (400 г)
@@ -125,7 +128,7 @@ def test_page_opens_state_saved_by_an_earlier_version(page, small_book, snapshot
 
 
 def test_one_damaged_value_does_not_take_the_rest_with_it(page, small_book):
-    state = json.loads(SNAPSHOTS[-1].read_text(encoding="utf-8"))
+    state = json.loads((FIXTURES / "storage" / "2026-11-products.json").read_text(encoding="utf-8"))
     state["weekMenu"] = '{"start":"2026-11-23","cells":[[{"id":'  # обірваний запис
     state["cookLog"] = "[1, 2, 3]"
     seed_storage(page, state)
@@ -134,6 +137,7 @@ def test_one_damaged_value_does_not_take_the_rest_with_it(page, small_book):
     page.goto(small_book.url + "#cart")
     expect(page.locator("#sheet .cart-list li", has_text="Каша гречана тестова").locator("output")).to_have_text("3 порції")
     expect(shop_row(page, "фета").locator("input")).to_be_checked()
+    expect(shop_row(page, "серветки")).to_contain_text("додано вручну")
 
 
 def test_page_works_when_browser_refuses_storage(page, small_book):

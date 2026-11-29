@@ -1,0 +1,9 @@
+{
+ "theme": "dark",
+ "cartManual": "[{\"name\":\"серветки\",\"qty\":null,\"unit\":\"\"},{\"name\":\"молоко\",\"qty\":1,\"unit\":\"л\"}]",
+ "cart": "[{\"id\":\"salat-ovochevyi\",\"servings\":2,\"formD\":null},{\"id\":\"kasha-hrechana\",\"servings\":3,\"formD\":null},{\"id\":\"chyzkeik-testovyi\",\"servings\":12,\"formD\":20},{\"id\":\"retsept-iakoho-vzhe-nemaie\",\"servings\":2,\"formD\":null}]",
+ "cartMenu": "1",
+ "cartBought": "{\"фета|u:г\":true}",
+ "cookLog": "{\"kasha-hrechana\":[{\"ts\":1795956073389,\"date\":\"2026-11-27\",\"result\":\"вдався\",\"rating\":5,\"tags\":[\"швидко-вийшло\"],\"comment\":\"Води взяти трохи більше\"}],\"retsept-iakoho-vzhe-nemaie\":[{\"ts\":1795000000000,\"date\":\"2026-11-20\",\"result\":\"не вдався\",\"rating\":2,\"tags\":[],\"comment\":\"\"}]}",
+ "weekMenu": "{\"start\":\"2026-11-23\",\"people\":3,\"cells\":[[{\"id\":\"kasha-hrechana\",\"servings\":4,\"pinned\":false,\"portion\":1.25},{\"id\":\"sup-sochevychnyi\",\"servings\":3,\"pinned\":false,\"portion\":1},{\"id\":\"kotlety-kuriachi\",\"servings\":2,\"pinned\":true,\"portion\":0.75}],[{\"id\":\"zapikanka-syrna\",\"servings\":3,\"pinned\":false,\"portion\":1},{\"id\":\"retsept-iakoho-vzhe-nemaie\",\"servings\":3,\"pinned\":false,\"portion\":1},{\"id\":\"salat-ovochevyi\",\"servings\":3,\"pinned\":false,\"portion\":1}],[null,null,null],[null,null,null],[null,null,null],[null,null,null],[null,null,{\"id\":\"kotlety-kuriachi\",\"servings\":2,\"pinned\":true,\"portion\":0.75}]],\"fallback\":0,\"short\":0,\"goal\":{\"kcal\":1800,\"protein\":120,\"fat\":60,\"carbs\":195,\"weight\":70}}"
+}

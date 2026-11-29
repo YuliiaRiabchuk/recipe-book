@@ -52,5 +52,6 @@ def test_raw_meat_shrinks_and_piece_weight_comes_from_the_dictionary(page, small
 def test_spices_and_salt_never_reach_the_shopping_list(page, small_book):
     open_menu(page, small_book, [None, CELL("sup-sochevychnyi"), CELL("kotlety-kuriachi")])
     page.locator("#menuShop").click()
+    page.locator("#sheet ul.shop").wait_for()
     names = page.locator("#sheet ul.shop li:not(.shop-dept) .what").evaluate_all("els => els.map(e => e.firstChild.textContent.trim())")
-    assert sorted(names) == ["курячий фарш", "морква", "олія", "сочевиця червона", "цибуля", "яйце"]
+    assert sorted(names) == ["курячий фарш", "морква", "олія", "сочевиця червона", "цибуля", "яйця"]
