@@ -61,6 +61,7 @@ def make_book(root, base_url, recipes, guides):
     shutil.copytree(recipes, root / "recipes")
     shutil.copytree(guides, root / "guides")
     (root / "data").mkdir()
+    shutil.copy(REPO / "data" / "ingredients_map.json", root / "data" / "ingredients_map.json")  # підтверджений словник — вхідні дані
     (root / "sources").mkdir()
     (root / "site").mkdir()
     shutil.copy(REPO / PAGE, root / PAGE)  # шаблон сторінки — той, що в репозиторії
@@ -79,9 +80,8 @@ def usda_available():
 
 
 def add_nutrition_inputs(book):
-    """Те, що конвеєр КБЖВ бере ззовні: підтверджений словник інгредієнтів, ключ і кеш USDA (спільні з репозиторієм)."""
-    for name in ("ingredients_map.json", "search_hints.json"):
-        shutil.copy(REPO / "data" / name, book.root / "data" / name)
+    """Те, що конвеєр КБЖВ бере ззовні: підказки пошуку, ключ і кеш USDA (спільні з репозиторієм)."""
+    shutil.copy(REPO / "data" / "search_hints.json", book.root / "data" / "search_hints.json")
     (REPO / "data" / "fdc_cache").mkdir(exist_ok=True)
     (book.root / "data" / "fdc_cache").symlink_to(REPO / "data" / "fdc_cache", target_is_directory=True)
     if (REPO / ".env").exists():

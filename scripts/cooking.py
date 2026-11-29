@@ -28,12 +28,13 @@ GRAIN_YIELD = [
     (r"barley", 3.0), (r"couscous", 2.5),
     (r"pasta|spaghetti|macaroni|noodles", 2.3),
     (r"(lentils|beans|chickpeas|peas).*(mature seeds|dry)|(mature seeds|dry).*(lentils|beans|chickpeas|peas)", 2.5),
+    (r"^lentils,(?!.*sprouted).*\braw\b", 2.5),  # у USDA суха сочевиця — «Lentils, raw»
 ]
-DRY_HINT = re.compile(r"\b(dry|uncooked|raw|mature seeds)\b")
+DRY_HINT = re.compile(r"\b(dry|dehydrated|uncooked|raw|mature seeds)\b")
 COOKED_HINT = re.compile(r"\b(cooked|boiled|canned|roasted, cooked|prepared)\b")
 MEAT = [(r"\bground\b", 0.75), (r"chicken|turkey|duck|poultry", 0.75),
         (r"beef|pork|veal|lamb|rabbit|liver", 0.72),
-        (r"shrimp|squid|mussels|seafood|octopus|scallop|crab", 0.85),
+        (r"shrimp|squid|mussel|seafood|octopus|scallop|crab", 0.85),
         (r"fish|salmon|cod|tilapia|herring|mackerel|tuna, fresh|pike|carp|trout|pollock|hake|perch|catfish", 0.82)]
 FATTY_MEAT = re.compile(r"\bground\b|pork|bacon|sausage")
 OIL = re.compile(r"\boil\b|shortening|lard|butter")
@@ -131,3 +132,27 @@ def yield_weight(d, g, m):
     if VEG.search(d) and "raw" in d:
         return g * (0.95 if m == "soup" else 0.85)
     return g
+
+
+# назва чи примітка інгредієнта каже, що продукт уже готовий: вага не змінюється
+ALREADY_COOKED = re.compile(r"варен|відварен|готов|запечен|консерв|у власному соку|солон|солен|копчен|вʼялен")
+
+
+def plate_weight(desc, name, note, grams):
+    """Вага одного інгредієнта на тарілці → (грами, пояснення).
+
+    Ті самі коефіцієнти виходу, що й для ваги готової страви: суха крупа, паста й бобові набирають воду,
+    сире мʼясо, птиця й риба втрачають вагу. desc — назва продукту USDA зі словника.
+    """
+    d = (desc or "").lower()
+    if ALREADY_COOKED.search(f"{name} {note}".lower()) or COOKED_HINT.search(d):
+        return grams, ""
+    if DRY_HINT.search(d):
+        for pat, f in GRAIN_YIELD:
+            if re.search(pat, d):
+                return grams * f, "після варіння"
+    if "raw" in d:
+        for pat, f in MEAT:
+            if re.search(pat, d):
+                return grams * f, "після готування"
+    return grams, ""

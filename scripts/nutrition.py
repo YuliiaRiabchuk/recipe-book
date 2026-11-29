@@ -23,10 +23,10 @@ from recipe_lib import (
 )
 import cooking
 import usda_local
+from measures import MAP_FILE, WEIGHT_ONLY_UNITS, norm, to_grams
 
 API = "https://api.nal.usda.gov/fdc/v1"
 DATA_TYPES = ["Foundation", "SR Legacy"]
-MAP_FILE = DATA_DIR / "ingredients_map.json"
 HINTS_FILE = DATA_DIR / "search_hints.json"
 UNMATCHED_FILE = DATA_DIR / "unmatched.md"
 CACHE_DIR = DATA_DIR / "fdc_cache"
@@ -38,10 +38,6 @@ SKIP_NAMES = {
     "вода", "кориця", "мускатний горіх", "куркума", "паприка", "кмин", "гвоздика", "ванілін",
     "сода", "харчова сода", "розпушувач", "лимонна кислота",
 }
-# мл = г
-WATER_LIKE = {"вода", "молоко", "кефір", "бульйон", "овочевий бульйон", "курячий бульйон",
-              "мʼясний бульйон", "ряжанка", "йогурт питний"}
-ML_PER = {"мл": 1, "л": 1000, "склянка": 250, "ст.л.": 15, "ч.л.": 5}
 US_VOLUME_ML = [  # (шаблон у foodPortions, мл в одиниці)
     (r"\btbsp\b|tablespoon", 14.787),
     (r"\bcup\b", 236.588),
@@ -60,10 +56,6 @@ NOTE_PREFIX = "> КБЖВ частковий:"
 
 class FdcError(Exception):
     pass
-
-
-def norm(name):
-    return re.sub(r"\s+", " ", name.strip().lower().replace("'", "ʼ").replace("’", "ʼ"))
 
 
 def load_json(path, default):
@@ -188,31 +180,6 @@ def piece_from_portions(food_data):
 
 # ---------- розрахунок ----------
 
-def to_grams(ing, entry, food_data):
-    """Повертає (грами, None) або (None, причина)."""
-    qty, unit, name = ing["qty"], ing["unit"], norm(ing["name"])
-    grams_per = entry.get("grams_per") or {}
-    if unit == "г":
-        return qty, None
-    if unit == "кг":
-        return qty * 1000, None
-    if grams_per.get(unit):
-        return qty * grams_per[unit], None
-    if unit in ML_PER:
-        ml = qty * ML_PER[unit]
-        if name in WATER_LIKE:
-            return ml, None
-        density = entry.get("g_per_ml") or density_from_portions(food_data)
-        if density:
-            return ml * density, None
-        return None, f"невідома густина для «{unit}»"
-    if unit == "шт":
-        g = piece_from_portions(food_data)
-        if g:
-            return qty * g, None
-    return None, f"невідома вага одиниці «{unit}» (додай --per {unit}=<г> у confirm)"
-
-
 def is_skipped(ing, mapping):
     name = norm(ing["name"])
     if ing["qty"] is None or "за смаком" in (ing.get("note") or "").lower():
@@ -220,9 +187,6 @@ def is_skipped(ing, mapping):
     if name in SKIP_NAMES or (mapping.get(name) or {}).get("ignore"):
         return True
     return False
-
-
-WEIGHT_ONLY_UNITS = {"г": 1, "кг": 1000, "мл": 1, "л": 1000, "склянка": 250}
 
 
 def rounded(totals, div):
@@ -249,7 +213,7 @@ def compute(meta, mapping, key, pending):
             missing.append(f"{ing['name']} (немає у словнику)")
             continue
         food_data = food(entry["fdc_id"], key)
-        grams, reason = to_grams(ing, entry, food_data)
+        grams, reason = to_grams(ing, entry, density_from_portions(food_data), piece_from_portions(food_data))
         if grams is None:
             missing.append(f"{ing['name']} ({reason})")
             continue

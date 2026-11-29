@@ -4,6 +4,7 @@
 """
 import datetime as dt
 import json
+import math
 import re
 import sys
 
@@ -11,6 +12,9 @@ from recipe_lib import (
     CATEGORIES, DATA_DIR, GUIDES_DIR, ROOT, NUTRIENT_KEYS, NUTRITION_STATUSES, SCHEMA, SITE_FILE, SOURCE_TYPES,
     STATUSES, SUBCATEGORIES, UNITS, parse_stages, parse_steps, read_recipe, recipe_files, sections, utf8_stdout,
 )
+
+import cooking
+from measures import grams, is_home, load_map, norm
 
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 TAG_RE = re.compile(r"^[a-zа-яіїєґʼ'0-9]+(-[a-zа-яіїєґʼ'0-9]+)*$")
@@ -238,9 +242,78 @@ def validate_optional(meta):
     return errs
 
 
-def to_record(meta, body):
+def js_round(x, digits=0):
+    """Округлення, як Math.round у браузері: половина — вгору."""
+    k = 10 ** digits
+    v = math.floor(x * k + 0.5) / k
+    return int(v) if digits == 0 else v
+
+
+def page_ingredient(ing, mapping):
+    """Інгредієнт для сторінки: вага в грамах (та сама, що в КБЖВ), вага на тарілці після готування, «є вдома»."""
+    out = dict(ing)
+    if is_home(ing["name"]):
+        out["home"] = True
+    g = grams(ing, mapping)
+    if g:
+        out["grams"] = js_round(g, 1)
+        entry = mapping.get(norm(ing["name"])) or {}
+        cooked, how = cooking.plate_weight(entry.get("fdc_name"), ing["name"], ing.get("note") or "", g)
+        if how:
+            out["plate_grams"], out["plate_how"] = js_round(cooked, 1), how
+    return out
+
+
+AUTHOR_RE = re.compile(r"За даними автора: ([0-9.,]+) ккал (на порцію|на 100 г)"
+                       r"(?:, Б/Ж/В ([0-9.,—]+)/([0-9.,—]+)/([0-9.,—]+) г)?")
+
+
+def author_nutrition(tips):
+    """КБЖВ, які дає автор джерела: рядок «За даними автора: …» у «Порадах»."""
+    m = AUTHOR_RE.search(tips or "")
+    if not m:
+        return None
+
+    def num(v):
+        n = re.match(r"[0-9]*\.?[0-9]+|[0-9]+\.?", (v or "").replace(",", ".", 1))
+        return float(n.group()) if n else None
+    return {"kcal": num(m.group(1)), "protein": num(m.group(3)), "fat": num(m.group(4)), "carbs": num(m.group(5)),
+            "per100": m.group(2) == "на 100 г"}
+
+
+def shown_nutrition(rec, author):
+    """КБЖВ на 100 г, які показує сторінка, і звідки вони (src).
+
+    calc — повний розрахунок за USDA; author — автор дав на 100 г; author-est — автор дав на порцію,
+    перераховано через вагу страви; partial — неповний розрахунок.
+    """
+    h = rec.get("nutrition_per_100g") or {}
+    calc = {k: h.get(k) for k in NUTRIENT_KEYS}
+    if h.get("kcal") is not None and rec["nutrition_status"] == "повний":
+        return {**calc, "src": "calc"}
+    if author and author["kcal"] is not None:
+        if author["per100"]:
+            return {**{k: author[k] for k in NUTRIENT_KEYS}, "src": "author"}
+        # вага страви: з джерела, інакше більша з двох оцінок. Сума інгредієнтів у г/мл не бачить штук (яйця, овочі),
+        # а оцінка розрахунку — непідтверджених продуктів; менша з них давала 800+ ккал на 100 г
+        units = {"г": 1, "кг": 1000, "мл": 1, "л": 1000}
+        raw = sum(i["qty"] * units[i["unit"]] for i in rec["ingredients"] if is_num(i.get("qty")) and i.get("unit") in units)
+        weight = rec.get("cooked_g") or max(raw, rec.get("cooked_g_est") or 0)
+        if weight:
+            k = 100 * (rec.get("servings") or 1) / weight
+            # понад 900 ккал на 100 г не буває (це чистий жир): вага явно неповна, лишаємо розрахунок
+            if author["kcal"] * k <= 900:
+                scaled = {x: None if author[x] is None else js_round(author[x] * k, 1) for x in ("protein", "fat", "carbs")}
+                return {"kcal": js_round(author["kcal"] * k), **scaled, "src": "author-est"}
+    if h.get("kcal") is not None:
+        return {**calc, "src": "partial"}
+    return None
+
+
+def to_record(meta, body, mapping):
     secs = sections(body)
     rec = dict(meta)
+    rec["ingredients"] = [page_ingredient(i, mapping) for i in meta["ingredients"]]
     rec["added"] = str(meta["added"])
     rec["steps"] = parse_steps(secs.get("Кроки", ""))
     stages = parse_stages(secs.get("Кроки", ""))
@@ -248,6 +321,12 @@ def to_record(meta, body):
         rec["stages"] = stages
     rec["tips"] = secs.get("Поради", "")
     rec["notes"] = secs.get("Мої нотатки", "")
+    author = author_nutrition(rec["tips"])
+    if author:
+        rec["author_nutrition"] = author
+    shown = shown_nutrition(rec, author)
+    if shown:
+        rec["nutrition_shown"] = shown
     return rec
 
 
@@ -290,6 +369,7 @@ def main():
     check_only = "--check" in sys.argv
     files = recipe_files()
     records, problems, seen = [], {}, {}
+    mapping = load_map()
     for path in files:
         try:
             meta, body = read_recipe(path)
@@ -304,7 +384,7 @@ def main():
             problems[path.name] = [f"така сама назва, як у {seen[key]}"]
             continue
         seen[key] = path.name
-        records.append(to_record(meta, body))
+        records.append(to_record(meta, body, mapping))
 
     guides = load_guides(problems)
     recipe_ids, guide_ids = {r["id"] for r in records}, {g["id"] for g in guides}

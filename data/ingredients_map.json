@@ -149,7 +149,7 @@
   "базилік": {
     "fdc_id": 172232,
     "fdc_name": "Basil, fresh",
-    "g_per_ml": null,
+    "g_per_ml": 0.179,
     "grams_per": {}
   },
   "базилік свіжий": {
@@ -200,7 +200,9 @@
     "fdc_id": 173944,
     "fdc_name": "Bananas, raw",
     "g_per_ml": null,
-    "grams_per": {}
+    "grams_per": {
+      "шт": 118.0
+    }
   },
   "банани": {
     "fdc_id": 173944,
@@ -296,7 +298,9 @@
     "fdc_id": 170108,
     "fdc_name": "Peppers, sweet, red, raw",
     "g_per_ml": null,
-    "grams_per": {}
+    "grams_per": {
+      "шт": 119.0
+    }
   },
   "борошно": {
     "fdc_id": 168894,
@@ -593,7 +597,7 @@
   "ванільний екстракт": {
     "fdc_id": 173471,
     "fdc_name": "Vanilla extract",
-    "g_per_ml": null,
+    "g_per_ml": 0.879,
     "grams_per": {
       "ч.л.": 4.2
     }
@@ -1140,7 +1144,9 @@
     "fdc_id": 169118,
     "fdc_name": "Pears, raw",
     "g_per_ml": null,
-    "grams_per": {}
+    "grams_per": {
+      "шт": 178.0
+    }
   },
   "груші": {
     "fdc_id": 169118,
@@ -1306,7 +1312,7 @@
   "еспресо": {
     "fdc_id": 171891,
     "fdc_name": "Beverages, coffee, brewed, espresso, restaurant-prepared",
-    "g_per_ml": null,
+    "g_per_ml": 1.001,
     "grams_per": {}
   },
   "желатин": {
@@ -1551,7 +1557,7 @@
   "йогурт": {
     "fdc_id": 171284,
     "fdc_name": "Yogurt, plain, whole milk",
-    "g_per_ml": null,
+    "g_per_ml": 1.036,
     "grams_per": {}
   },
   "йогурт грецький": {
@@ -2522,7 +2528,9 @@
     "fdc_id": 172816,
     "fdc_name": "Bread, pita, white, unenriched",
     "g_per_ml": null,
-    "grams_per": {}
+    "grams_per": {
+      "шт": 60.0
+    }
   },
   "лайм": {
     "fdc_id": 168156,
@@ -2605,7 +2613,7 @@
   "лимонний сік": {
     "fdc_id": 167747,
     "fdc_name": "Lemon juice, raw",
-    "g_per_ml": null,
+    "g_per_ml": 1.031,
     "grams_per": {
       "ст.л.": 15,
       "ч.л.": 5
@@ -4269,7 +4277,9 @@
     "fdc_id": 169276,
     "fdc_name": "Radishes, raw",
     "g_per_ml": null,
-    "grams_per": {}
+    "grams_per": {
+      "шт": 4.5
+    }
   },
   "редиска": {
     "fdc_id": 169276,
@@ -4432,7 +4442,7 @@
   "ряжанка 4%": {
     "fdc_id": 172225,
     "fdc_name": "Milk, buttermilk, fluid, whole",
-    "g_per_ml": null,
+    "g_per_ml": 1.036,
     "grams_per": {}
   },
   "рікота": {
@@ -5012,7 +5022,7 @@
   "соус теріякі": {
     "fdc_id": 171167,
     "fdc_name": "Sauce, teriyaki, ready-to-serve",
-    "g_per_ml": null,
+    "g_per_ml": 1.217,
     "grams_per": {
       "ст.л.": 18,
       "ч.л.": 6
@@ -5075,7 +5085,7 @@
   "соєвий соус": {
     "fdc_id": 174277,
     "fdc_name": "Soy sauce made from soy and wheat (shoyu)",
-    "g_per_ml": null,
+    "g_per_ml": 1.082,
     "grams_per": {
       "ст.л.": 16
     }
@@ -5313,7 +5323,7 @@
   "сік лайма": {
     "fdc_id": 168156,
     "fdc_name": "Lime juice, raw",
-    "g_per_ml": null,
+    "g_per_ml": 1.023,
     "grams_per": {
       "ст.л.": 15
     }
@@ -5321,7 +5331,7 @@
   "сік лимона": {
     "fdc_id": 167747,
     "fdc_name": "Lemon juice, raw",
-    "g_per_ml": null,
+    "g_per_ml": 1.031,
     "grams_per": {
       "ст.л.": 15,
       "ч.л.": 5
@@ -6545,7 +6555,9 @@
     "fdc_id": 171688,
     "fdc_name": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
     "g_per_ml": null,
-    "grams_per": {}
+    "grams_per": {
+      "шт": 182.0
+    }
   },
   "яблучне пюре": {
     "fdc_id": 171695,
