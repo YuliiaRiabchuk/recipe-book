@@ -2019,12 +2019,23 @@ ul.ings li > span:first-child { min-width: 0; }
   }
   function isTry(r) { return effStatus(r) === 'спробувати'; }
   // прості щоденні страви з повним КБЖВ: без святкових, багатоетапних і «не сподобалось», у будні до 40 хв, у вихідні до 90
+  // вечеря за книгою «Корисні та смачні вечері»: білок + овочі, легкий гарнір лише за потреби — вуглеводи до 40 % калорій страви
+  var DINNER_BOOK = 'Корисні та смачні вечері';
+  var DINNER_SKIP_CATS = ['десерти', 'випічка', 'напої', 'основи', 'соуси', 'заготовки'];
+  function isDinnerBook(r) { return ((r.source && r.source.name) || '').indexOf(DINNER_BOOK) === 0; }
+  function lightDinner(r) {
+    var n = r.nutrition_per_serving;
+    return n.carbs * 4 <= n.kcal * 0.4 && n.protein >= 18;
+  }
   function fitsSlot(r, d, m) {
     var n = r.nutrition_per_serving;
-    return MEAL_CATS[m].indexOf(r.category) !== -1 && effStatus(r) !== 'не-сподобалось' &&
+    var cat = m === 2 ? (MEAL_CATS[2].indexOf(r.category) !== -1 || isDinnerBook(r)) && DINNER_SKIP_CATS.indexOf(r.category) === -1
+      : MEAL_CATS[m].indexOf(r.category) !== -1;
+    return cat && effStatus(r) !== 'не-сподобалось' &&
       totalTime(r) <= (wdOf(d) >= 5 ? WEEKEND_MAX : WEEKDAY_MAX) &&
       !(r.tags || []).some(function (x) { return PLAN_SKIP_TAGS.indexOf(x) !== -1; }) && !r.stages &&
-      r.nutrition_status === 'повний' && n && n.kcal > 80 && typeof n.protein === 'number';
+      r.nutrition_status === 'повний' && n && n.kcal > 80 && typeof n.protein === 'number' &&
+      (m !== 2 || lightDinner(r));
   }
   // КБЖВ однієї людини за страву з урахуванням порції
   function cellNut(c) {
@@ -2064,7 +2075,10 @@ ul.ings li > span:first-child { min-width: 0; }
     return s;
   }
   function slotPool(d, m, used) {
-    return RECIPES.filter(function (r) { return used.indexOf(r.id) === -1 && fitsSlot(r, d, m); });
+    var pool = RECIPES.filter(function (r) { return used.indexOf(r.id) === -1 && fitsSlot(r, d, m); });
+    // вечері — передусім з книги вечерь; решта легких страв, лише коли з книги вже майже все використано
+    if (m === 2) { var book = pool.filter(isDinnerBook); if (book.length >= 5) return book; }
+    return pool;
   }
   function makeCell(r, m, pinned) {
     var pt = portionFor(r, m);
