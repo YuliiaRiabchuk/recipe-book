@@ -6,7 +6,9 @@ from pathlib import Path
 
 import yaml
 
-ROOT = Path(__file__).resolve().parent.parent
+# Корінь книги: за замовчуванням тека репозиторію; змінна RECIPE_BOOK_ROOT спрямовує всі скрипти
+# на іншу теку з тією самою структурою (recipes/, guides/, data/, site/, sources/, .env) — так працюють тести.
+ROOT = Path(os.environ.get("RECIPE_BOOK_ROOT") or Path(__file__).resolve().parent.parent).resolve()
 RECIPES_DIR = ROOT / "recipes"
 GUIDES_DIR = ROOT / "guides"
 DATA_DIR = ROOT / "data"

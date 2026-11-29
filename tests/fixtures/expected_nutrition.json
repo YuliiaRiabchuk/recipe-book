@@ -1,0 +1,62 @@
+{
+  "sup-sochevychnyi": {
+    "label": "КБЖУ на 100 г",
+    "values": [
+      "52 ккал",
+      "2,9 білки",
+      "0,9 жири",
+      "8,3 вуглеводи"
+    ],
+    "incomplete": false
+  },
+  "kotlety-kuriachi": {
+    "label": "КБЖУ на 100 г",
+    "values": [
+      "165 ккал",
+      "22 білки",
+      "7,9 жири",
+      "1,8 вуглеводи"
+    ],
+    "incomplete": false
+  },
+  "zapikanka-syrna": {
+    "label": "КБЖУ на 100 г",
+    "values": [
+      "141 ккал",
+      "11 білки",
+      "4,6 жири",
+      "14 вуглеводи"
+    ],
+    "incomplete": false
+  },
+  "ohirky-marynovani": {
+    "label": "КБЖУ на 100 г",
+    "values": [
+      "12 ккал",
+      "0,4 білки",
+      "0,1 жири",
+      "2,9 вуглеводи"
+    ],
+    "incomplete": false
+  },
+  "kasha-hrechana": {
+    "label": "КБЖУ на 100 г",
+    "values": [
+      "135 ккал",
+      "3,8 білки",
+      "3,5 жири",
+      "24 вуглеводи"
+    ],
+    "incomplete": false
+  },
+  "salat-ovochevyi": {
+    "label": "КБЖУ на 100 г",
+    "values": [
+      "76 ккал",
+      "3 білки",
+      "5,8 жири",
+      "3,7 вуглеводи"
+    ],
+    "incomplete": false
+  }
+}
