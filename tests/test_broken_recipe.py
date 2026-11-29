@@ -9,6 +9,7 @@ BROKEN = {
     "зіпсований YAML": lambda text: text.replace("tags: [швидко]", "tags: [швидко"),
     "без кроків": lambda text: text.replace("1. Залити гречку", "Залити гречку").replace("2. Додати масло", "Додати масло"),
     "id не збігається з файлом": lambda text: text.replace("id: kasha-hrechana", "id: kasha"),
+    "нотатки в рецепті (старий формат)": lambda text: text + "\n## Мої нотатки\nВоди більше\n",
     "посилання на рецепт, якого немає": lambda text: text.replace("rating: null", "rating: null\nrelated: [nemaie-takoho]"),
 }
 

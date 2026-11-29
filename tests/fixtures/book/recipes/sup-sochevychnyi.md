@@ -31,5 +31,3 @@ related: [varinnia-bobovykh]
 
 ## Поради
 - На друге добре пасують [[kotlety-kuriachi]].
-
-## Мої нотатки

@@ -9,7 +9,7 @@ import re
 import sys
 
 from recipe_lib import (
-    CATEGORIES, DATA_DIR, GUIDES_DIR, ROOT, NUTRIENT_KEYS, NUTRITION_STATUSES, SCHEMA, SITE_FILE, SOURCE_TYPES,
+    CATEGORIES, DATA_DIR, GUIDES_DIR, NOTES_DIR, ROOT, NUTRIENT_KEYS, NUTRITION_STATUSES, SCHEMA, SITE_FILE, SOURCE_TYPES,
     STATUSES, SUBCATEGORIES, UNITS, parse_stages, parse_steps, read_recipe, recipe_files, sections, utf8_stdout,
 )
 
@@ -23,7 +23,7 @@ WARNINGS = []
 REQUIRED = ["id", "title", "source", "category", "tags", "servings", "time", "ingredients",
             "nutrition_per_serving", "nutrition_status", "status", "rating", "added"]
 OPTIONAL = ["subcategory", "photo", "videos", "related", "form_cm",
-            "cooked_g", "nutrition_per_100g", "cooked_g_est", "nutrition_notes"]
+            "cooked_g", "nutrition_per_100g", "cooked_g_est", "nutrition_notes", "nutrition_missing"]
 
 
 def is_num(v):
@@ -161,8 +161,9 @@ def validate(meta, body, stem):
         errs.append("розділ '## Кроки' порожній: кроки нумерованим списком 1. 2. 3.")
     else:
         errs += validate_stages(secs["Кроки"], ings if isinstance(ings, list) else [])
-    if "Мої нотатки" not in secs:
-        errs.append("у тілі немає розділу '## Мої нотатки'")
+    if "Мої нотатки" in secs:
+        errs.append(f"розділ '## Мої нотатки' більше не живе в рецепті: нотатки лежать у notes/{stem}.md "
+                    "(перенести: python scripts/migrate_notes.py)")
     return errs
 
 
@@ -236,9 +237,10 @@ def validate_optional(meta):
             errs.append("nutrition_per_100g: має бути { kcal, protein, fat, carbs }")
         elif any(n100[k] is not None and (not is_num(n100[k]) or n100[k] < 0) for k in NUTRIENT_KEYS):
             errs.append("nutrition_per_100g: невідʼємні числа або null")
-    nn = meta.get("nutrition_notes")
-    if nn is not None and (not isinstance(nn, list) or not all(isinstance(x, str) for x in nn)):
-        errs.append("nutrition_notes: список рядків")
+    for key in ("nutrition_notes", "nutrition_missing"):
+        nn = meta.get(key)
+        if nn is not None and (not isinstance(nn, list) or not all(isinstance(x, str) for x in nn)):
+            errs.append(f"{key}: список рядків")
     return errs
 
 
@@ -320,7 +322,8 @@ def to_record(meta, body, mapping):
     if stages:
         rec["stages"] = stages
     rec["tips"] = secs.get("Поради", "")
-    rec["notes"] = secs.get("Мої нотатки", "")
+    note = NOTES_DIR / f"{meta['id']}.md"
+    rec["notes"] = note.read_text(encoding="utf-8").strip() if note.is_file() else ""
     author = author_nutrition(rec["tips"])
     if author:
         rec["author_nutrition"] = author
@@ -386,6 +389,9 @@ def main():
         seen[key] = path.name
         records.append(to_record(meta, body, mapping))
 
+    for note in sorted(NOTES_DIR.glob("*.md")):
+        if note.stem not in {p.stem for p in files}:
+            WARNINGS.append(f"notes/{note.name}: нотатка до рецепта, якого немає в книзі")
     guides = load_guides(problems)
     recipe_ids, guide_ids = {r["id"] for r in records}, {g["id"] for g in guides}
     for c in recipe_ids & guide_ids:

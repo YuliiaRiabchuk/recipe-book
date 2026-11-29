@@ -41,4 +41,3 @@ added: 2026-10-26
 - Збираючи гриби, бери лише ті, які безпомилково визначаєш як їстівні.
 - Яким оцтом (9 % чи інший) і скільки грибів на цей розсіл, у записі не сказано — уточни в мами й допиши в нотатки.
 - Фото: «Pickled mushrooms 4», автор Off-shell, Wikimedia Commons, ліцензія CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Pickled_mushrooms_4.JPG).
-## Мої нотатки

@@ -52,3 +52,19 @@ def test_new_recipes_get_nutrition_shown_on_the_page(page, fresh_book):
     for rid, s in shown.items():
         line = page.locator("#grid .card", has=page.locator(f'[data-id="{rid}"]')).locator(".nut-line").inner_text()
         assert line.startswith(s["values"][0].replace(" ккал", "") + " ккал/100 г"), (rid, line)
+
+
+def test_recipe_with_unknown_ingredient_is_marked_incomplete_and_says_what_is_missing(page, fresh_book):
+    add_nutrition_inputs(fresh_book)
+    recipe = fresh_book.recipes / "kasha-hrechana.md"
+    recipe.write_text(recipe.read_text(encoding="utf-8").replace(
+        "  - { name: гречка,", '  - { name: невідомий тестовий продукт, qty: 50, unit: г, note: "" }\n  - { name: гречка,'), encoding="utf-8")
+    res = fresh_book.run("nutrition", "kasha-hrechana")
+    assert res.returncode == 0, res.stdout + res.stderr
+    fresh_book.build()
+    open_recipe(page, fresh_book, "kasha-hrechana")
+    mark = page.locator("#sheet .kbzhv .kb-per")
+    assert mark.inner_text() == "неповне"
+    assert mark.get_attribute("title") == "не пораховано: невідомий тестовий продукт (немає у словнику)"
+    # позначка технічна: у нотатки користувачки вона не потрапляє
+    assert "Поки порожньо." in page.locator("#notesSec").inner_text()

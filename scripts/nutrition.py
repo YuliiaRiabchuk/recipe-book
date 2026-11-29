@@ -51,7 +51,6 @@ NUTRIENT_NUMBERS = {
     "fat": ["204"],
     "carbs": ["205", "205.2"],
 }
-NOTE_PREFIX = "> КБЖВ частковий:"
 
 
 class FdcError(Exception):
@@ -263,15 +262,10 @@ def write_back(path, per, status, missing, per100=None, weight_est=None, notes=(
     fm = set_line(fm, "cooked_g_est", f"cooked_g_est: {weight_est}" if has100 and weight_est else None, "nutrition_per_100g")
     fm = set_line(fm, "nutrition_notes", ("nutrition_notes: [" + ", ".join(json.dumps(n, ensure_ascii=False) for n in notes) + "]")
                   if has100 and notes else None, "nutrition_status")
+    # чого бракує в неповному розрахунку: сторінка показує це поруч із КБЖВ
+    fm = set_line(fm, "nutrition_missing", ("nutrition_missing: [" + ", ".join(json.dumps(x, ensure_ascii=False) for x in missing) + "]")
+                  if status == "частковий" and missing else None, "nutrition_status")
 
-    lines = [l for l in body.rstrip("\n").split("\n") if not l.startswith(NOTE_PREFIX)]
-    body = "\n".join(lines).rstrip("\n") + "\n"
-    if status == "частковий":
-        note = f"{NOTE_PREFIX} не пораховано {'; '.join(missing)}."
-        if re.search(r"^## Мої нотатки\s*$", body, re.M):
-            body = body.rstrip("\n") + "\n" + note + "\n"
-        else:
-            body += f"\n## Мої нотатки\n{note}\n"
     path.write_text(f"---\n{fm}\n---\n{body}", encoding="utf-8", newline="\n")
 
 
