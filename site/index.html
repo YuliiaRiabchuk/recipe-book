@@ -2023,6 +2023,9 @@ ul.ings li > span:first-child { min-width: 0; }
   var DINNER_BOOK = 'Корисні та смачні вечері';
   var DINNER_SKIP_CATS = ['десерти', 'випічка', 'напої', 'основи', 'соуси', 'заготовки'];
   function isDinnerBook(r) { return ((r.source && r.source.name) || '').indexOf(DINNER_BOOK) === 0; }
+  // сніданки так само — передусім з книги «Корисні і смачні сніданки дієтолога»
+  var BREAKFAST_BOOK = 'Корисні і смачні сніданки дієтолога';
+  function isBreakfastBook(r) { return ((r.source && r.source.name) || '').indexOf(BREAKFAST_BOOK) === 0; }
   function lightDinner(r) {
     var n = r.nutrition_per_serving;
     return n.carbs * 4 <= n.kcal * 0.4 && n.protein >= 18;
@@ -2076,8 +2079,9 @@ ul.ings li > span:first-child { min-width: 0; }
   }
   function slotPool(d, m, used) {
     var pool = RECIPES.filter(function (r) { return used.indexOf(r.id) === -1 && fitsSlot(r, d, m); });
-    // вечері — передусім з книги вечерь; решта легких страв, лише коли з книги вже майже все використано
+    // сніданки й вечері — передусім з книг дієтолога; решта страв, лише коли з книги вже майже все використано
     if (m === 2) { var book = pool.filter(isDinnerBook); if (book.length >= 5) return book; }
+    if (m === 0) { var bb = pool.filter(isBreakfastBook); if (bb.length >= 5) return bb; }
     return pool;
   }
   function makeCell(r, m, pinned) {
