@@ -16,8 +16,8 @@ ingredients:
   - { name: еритритол, qty: 30, unit: г, note: "у порошку" }
   - { name: какао-порошок, qty: 10, unit: г, note: "для обкачування" }
 photo: img/fistashkovi-triufeli.jpg
-nutrition_per_serving: { kcal: 78, protein: 2.4, fat: 6.8, carbs: 3.2 }
-nutrition_per_100g: { kcal: 389, protein: 11.8, fat: 33.8, carbs: 16.0 }
+nutrition_per_serving: { kcal: 57, protein: 2.8, fat: 4.2, carbs: 3.0 }
+nutrition_per_100g: { kcal: 284, protein: 13.9, fat: 21.2, carbs: 15.1 }
 cooked_g_est: 240
 nutrition_status: повний
 status: спробувати

@@ -16,10 +16,11 @@ ingredients:
   - { name: мед, qty: 10, unit: г, note: "" }
   - { name: кокосова стружка, qty: 15, unit: г, note: "для обкачування" }
 photo: img/pshoniani-kulky-z-rodzynkamy.jpg
-nutrition_per_serving: { kcal: 756, protein: 18.3, fat: 16.1, carbs: 136.9 }
-nutrition_per_100g: { kcal: 388, protein: 9.4, fat: 8.2, carbs: 70.2 }
+nutrition_per_serving: { kcal: 378, protein: 7.2, fat: 11.8, carbs: 64.1 }
+nutrition_per_100g: { kcal: 194, protein: 3.7, fat: 6.1, carbs: 32.9 }
 cooked_g_est: 195
 nutrition_status: повний
+nutrition_notes: ["пшоно: вага готового продукту, пораховано як 50 г сухого"]
 status: спробувати
 rating: null
 added: 2026-11-15

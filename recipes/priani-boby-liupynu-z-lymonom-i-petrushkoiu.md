@@ -20,11 +20,10 @@ ingredients:
   - { name: пластівці чилі, qty: 0.2, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/priani-boby-liupynu-z-lymonom-i-petrushkoiu.jpg
-nutrition_per_serving: { kcal: 231, protein: 28.4, fat: 6.6, carbs: 19.2 }
-nutrition_per_100g: { kcal: 116, protein: 14.2, fat: 3.3, carbs: 9.6 }
-cooked_g_est: 199
+nutrition_per_serving: { kcal: 265, protein: 28.4, fat: 10.3, carbs: 19.2 }
+nutrition_per_100g: { kcal: 130, protein: 14.0, fat: 5.1, carbs: 9.4 }
+cooked_g_est: 203
 nutrition_status: повний
-nutrition_notes: ["оливкова олія: у розсолі, враховано 25 %"]
 status: спробувати
 rating: null
 added: 2026-11-15

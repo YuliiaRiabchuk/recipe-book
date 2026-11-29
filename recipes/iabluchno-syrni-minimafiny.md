@@ -22,8 +22,8 @@ ingredients:
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
   - { name: сіль, qty: 1, unit: дрібка, note: "" }
 photo: img/iabluchno-syrni-minimafiny.jpg
-nutrition_per_serving: { kcal: 362, protein: 22.5, fat: 7.7, carbs: 51.7 }
-nutrition_per_100g: { kcal: 138, protein: 8.5, fat: 2.9, carbs: 19.7 }
+nutrition_per_serving: { kcal: 382, protein: 23.5, fat: 10.9, carbs: 48.4 }
+nutrition_per_100g: { kcal: 145, protein: 8.9, fat: 4.2, carbs: 18.4 }
 cooked_g_est: 263
 nutrition_status: повний
 status: спробувати

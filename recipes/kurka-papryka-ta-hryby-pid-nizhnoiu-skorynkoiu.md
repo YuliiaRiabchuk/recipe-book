@@ -26,8 +26,8 @@ ingredients:
   - { name: перець, qty: null, unit: "", note: "за смаком" }
   - { name: зелень, qty: 5, unit: г, note: "5–10 г" }
 photo: img/kurka-papryka-ta-hryby-pid-nizhnoiu-skorynkoiu.jpg
-nutrition_per_serving: { kcal: 616, protein: 52.4, fat: 34.1, carbs: 28.5 }
-nutrition_per_100g: { kcal: 107, protein: 9.1, fat: 5.9, carbs: 4.9 }
+nutrition_per_serving: { kcal: 632, protein: 52.7, fat: 36.0, carbs: 27.7 }
+nutrition_per_100g: { kcal: 109, protein: 9.1, fat: 6.2, carbs: 4.8 }
 cooked_g_est: 577
 nutrition_status: повний
 status: спробувати

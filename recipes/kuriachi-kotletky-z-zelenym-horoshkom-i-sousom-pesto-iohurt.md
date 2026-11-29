@@ -23,8 +23,8 @@ ingredients:
   - { name: песто, qty: 10, unit: г, note: "2 ч.л." }
   - { name: лимонний сік, qty: 5, unit: г, note: "1 ч.л." }
 photo: img/kuriachi-kotletky-z-zelenym-horoshkom-i-sousom-pesto-iohurt.jpg
-nutrition_per_serving: { kcal: 611, protein: 65.6, fat: 22.3, carbs: 38.5 }
-nutrition_per_100g: { kcal: 124, protein: 13.3, fat: 4.5, carbs: 7.8 }
+nutrition_per_serving: { kcal: 592, protein: 66.4, fat: 19.8, carbs: 38.5 }
+nutrition_per_100g: { kcal: 120, protein: 13.4, fat: 4.0, carbs: 7.8 }
 cooked_g_est: 495
 nutrition_status: повний
 status: спробувати

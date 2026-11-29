@@ -23,8 +23,8 @@ ingredients:
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
   - { name: сіль, qty: 1, unit: дрібка, note: "" }
 photo: img/lymonno-makovi-iohurtovi-keik-baitsy.jpg
-nutrition_per_serving: { kcal: 370, protein: 16.7, fat: 14.6, carbs: 47.0 }
-nutrition_per_100g: { kcal: 237, protein: 10.7, fat: 9.3, carbs: 30.1 }
+nutrition_per_serving: { kcal: 356, protein: 17.3, fat: 12.7, carbs: 47.0 }
+nutrition_per_100g: { kcal: 228, protein: 11.1, fat: 8.1, carbs: 30.1 }
 cooked_g_est: 156
 nutrition_status: повний
 status: спробувати

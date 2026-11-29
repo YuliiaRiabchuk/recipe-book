@@ -20,8 +20,8 @@ ingredients:
   - { name: лимонний сік, qty: 4, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/zhytni-krispy-z-rostbifom-i-hirchychnym-kremom.jpg
-nutrition_per_serving: { kcal: 248, protein: 23.0, fat: 5.7, carbs: 26.3 }
-nutrition_per_100g: { kcal: 100, protein: 9.3, fat: 2.3, carbs: 10.6 }
+nutrition_per_serving: { kcal: 239, protein: 23.4, fat: 4.7, carbs: 26.3 }
+nutrition_per_100g: { kcal: 97, protein: 9.4, fat: 1.9, carbs: 10.6 }
 cooked_g_est: 248
 nutrition_status: повний
 status: спробувати

@@ -17,8 +17,8 @@ ingredients:
   - { name: молоко, qty: 60, unit: мл, note: "1,5%" }
   - { name: арахіс подрібнений, qty: 8, unit: г, note: "для подачі" }
 photo: img/arakhisovo-shokoladnyi-krem.jpg
-nutrition_per_serving: { kcal: 359, protein: 43.1, fat: 13.7, carbs: 17.8 }
-nutrition_per_100g: { kcal: 154, protein: 18.5, fat: 5.9, carbs: 7.6 }
+nutrition_per_serving: { kcal: 390, protein: 44.0, fat: 18.5, carbs: 13.9 }
+nutrition_per_100g: { kcal: 167, protein: 18.9, fat: 7.9, carbs: 5.9 }
 cooked_g_est: 233
 nutrition_status: повний
 status: спробувати

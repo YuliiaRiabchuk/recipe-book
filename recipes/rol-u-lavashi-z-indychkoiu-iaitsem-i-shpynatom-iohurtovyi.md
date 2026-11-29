@@ -26,10 +26,11 @@ ingredients:
   - { name: сушений часник, qty: 1, unit: г, note: "" }
   - { name: орегано, qty: 0.5, unit: г, note: "" }
 photo: img/rol-u-lavashi-z-indychkoiu-iaitsem-i-shpynatom-iohurtovyi.jpg
-nutrition_per_serving: { kcal: 607, protein: 53.0, fat: 21.4, carbs: 50.9 }
-nutrition_per_100g: { kcal: 95, protein: 8.3, fat: 3.3, carbs: 7.9 }
-cooked_g_est: 642
+nutrition_per_serving: { kcal: 645, protein: 60.9, fat: 21.9, carbs: 50.9 }
+nutrition_per_100g: { kcal: 97, protein: 9.1, fat: 3.3, carbs: 7.6 }
+cooked_g_est: 667
 nutrition_status: повний
+nutrition_notes: ["філе індички: вага готового продукту, пораховано як 133 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15

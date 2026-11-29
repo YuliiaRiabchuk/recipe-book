@@ -18,8 +18,8 @@ ingredients:
   - { name: желатин, qty: 8, unit: г, note: "" }
   - { name: вода, qty: 60, unit: мл, note: "40 мл для желатину й 20 мл для матчі" }
 photo: img/chyzkeik-matcha-kokos.jpg
-nutrition_per_serving: { kcal: 205, protein: 4.3, fat: 19.7, carbs: 4.3 }
-nutrition_per_100g: { kcal: 298, protein: 6.2, fat: 28.7, carbs: 6.2 }
+nutrition_per_serving: { kcal: 100, protein: 6.3, fat: 7.2, carbs: 3.4 }
+nutrition_per_100g: { kcal: 146, protein: 9.2, fat: 10.4, carbs: 4.9 }
 cooked_g_est: 413
 nutrition_status: повний
 status: спробувати

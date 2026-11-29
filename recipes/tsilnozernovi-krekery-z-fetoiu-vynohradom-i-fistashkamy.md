@@ -19,8 +19,8 @@ ingredients:
   - { name: лимонна цедра, qty: 0.4, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/tsilnozernovi-krekery-z-fetoiu-vynohradom-i-fistashkamy.jpg
-nutrition_per_serving: { kcal: 422, protein: 16.8, fat: 23.4, carbs: 40.0 }
-nutrition_per_100g: { kcal: 196, protein: 7.8, fat: 10.9, carbs: 18.6 }
+nutrition_per_serving: { kcal: 416, protein: 17.0, fat: 22.7, carbs: 40.0 }
+nutrition_per_100g: { kcal: 193, protein: 7.9, fat: 10.5, carbs: 18.6 }
 cooked_g_est: 215
 nutrition_status: повний
 status: спробувати

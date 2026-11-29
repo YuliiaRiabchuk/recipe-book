@@ -19,9 +19,10 @@ ingredients:
   - { name: вода, qty: 30, unit: мл, note: "" }
 photo: img/shokoladna-lait-hranola.jpg
 nutrition_per_serving: { kcal: 245, protein: 7.0, fat: 13.8, carbs: 26.7 }
-nutrition_per_100g: { kcal: 388, protein: 11.1, fat: 21.8, carbs: 42.3 }
-cooked_g_est: 379
+nutrition_per_100g: { kcal: 429, protein: 12.3, fat: 24.2, carbs: 46.9 }
+cooked_g_est: 342
 nutrition_status: повний
+nutrition_notes: ["хрумка випічка: вага готового — суха речовина інгредієнтів"]
 status: спробувати
 rating: null
 added: 2026-11-15

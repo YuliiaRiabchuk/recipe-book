@@ -11,7 +11,7 @@ tags: [перекус, вегетаріанське, веганське, без-
 servings: 1
 time: { prep: null, cook: 20 }
 ingredients:
-  - { name: рисовий папір, qty: null, unit: "", note: "4 листи" }
+  - { name: рисовий папір, qty: 4, unit: шт, note: "4 листи" }
   - { name: едамаме, qty: 110, unit: г, note: "очищене, готове" }
   - { name: червонокачанна капуста, qty: 70, unit: г, note: "" }
   - { name: огірок, qty: 70, unit: г, note: "" }
@@ -27,9 +27,9 @@ ingredients:
   - { name: мед, qty: 3, unit: г, note: "для соусу" }
   - { name: імбир, qty: 1, unit: г, note: "для соусу" }
 photo: img/sprinh-roly-z-edamame-kapustoiu-ta-kunzhutom.jpg
-nutrition_per_serving: { kcal: 437, protein: 20.8, fat: 27.6, carbs: 36.4 }
-nutrition_per_100g: { kcal: 96, protein: 4.6, fat: 6.0, carbs: 8.0 }
-cooked_g_est: 457
+nutrition_per_serving: { kcal: 568, protein: 23.0, fat: 27.8, carbs: 65.2 }
+nutrition_per_100g: { kcal: 115, protein: 4.7, fat: 5.6, carbs: 13.2 }
+cooked_g_est: 493
 nutrition_status: повний
 status: спробувати
 rating: null

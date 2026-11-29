@@ -1,0 +1,104 @@
+"""Правила розрахунку КБЖВ, знайдені дослідницьким тестуванням: стан продукту й жирність із примітки,
+інгредієнт без кількості, вода, яку зливають, хрумка випічка, олія в маринаді. Потребує даних USDA."""
+import pytest
+
+from conftest import add_nutrition_inputs, open_recipe, usda_available
+
+pytestmark = [pytest.mark.usda,
+              pytest.mark.skipif(not usda_available(), reason="немає даних USDA: ні data/fdc_cache/usda, ні FDC_API_KEY у .env")]
+
+HEAD = """---
+id: {id}
+title: {title}
+source:
+  type: own
+  name: тестова книга
+  ref: ""
+category: {category}
+subcategory: {sub}
+tags: [{tags}]
+servings: 1
+time: {{ prep: 5, cook: {cook} }}
+ingredients:
+{ingredients}
+nutrition_per_serving: {{ kcal: null, protein: null, fat: null, carbs: null }}
+nutrition_status: немає
+status: спробувати
+rating: null
+added: 2026-11-01
+---
+## Кроки
+1. Приготувати.
+"""
+
+
+def kcal_per_100g(page, book, title, ingredients, category="основні", sub="крупа + білок", tags="", cook=20):
+    """Додає рецепт, рахує КБЖВ конвеєром і повертає те, що показує сторінка: (ккал на 100 г, позначка «неповне» або None)."""
+    rid = "test-" + str(abs(hash((title, tuple(ingredients)))))[:10]
+    lines = "\n".join(f'  - {{ name: {n}, qty: {"null" if q is None else q}, unit: {u or chr(34) * 2}, note: "{note}" }}' for n, q, u, note in ingredients)
+    (book.recipes / f"{rid}.md").write_text(HEAD.format(id=rid, title=title, category=category, sub=sub, tags=tags, cook=cook, ingredients=lines), encoding="utf-8")
+    res = book.run("nutrition", rid)
+    assert res.returncode == 0, res.stdout + res.stderr
+    book.build()
+    open_recipe(page, book, rid)
+    mark = page.locator("#sheet .kbzhv .kb-per")
+    return int(page.locator("#sheet .kbzhv .kb-kcal b").inner_text()), (mark.get_attribute("title") if mark.count() else None)
+
+
+@pytest.fixture
+def book(fresh_book):
+    add_nutrition_inputs(fresh_book)
+    return fresh_book
+
+
+def test_grain_marked_as_cooked_is_not_counted_as_dry(page, book):
+    # 150 г вареної гречки — це 50 г сухої (173 ккал) і яйце (72 ккал) на 200 г страви
+    cooked, _ = kcal_per_100g(page, book, "Гречка варена тестова", [("гречка", 150, "г", "варена"), ("яйце", 1, "шт", "")])
+    assert 110 <= cooked <= 135
+    # без примітки ті самі 150 г — суха крупа: калорій утричі більше, але й страва після варіння важча
+    dry, _ = kcal_per_100g(page, book, "Гречка суха тестова", [("гречка", 150, "г", ""), ("яйце", 1, "шт", "")])
+    assert 115 <= dry <= 140
+    # «сире або запечене» означає сирий продукт
+    raw, _ = kcal_per_100g(page, book, "Курка сира або запечена тестова", [("куряче філе", 150, "г", "сире, або запечене 110 г")], cook=0, category="салати", sub="з птицею")
+    baked, _ = kcal_per_100g(page, book, "Курка запечена тестова", [("куряче філе", 150, "г", "запечене")], cook=0, category="салати", sub="з птицею")
+    assert baked > raw * 1.25
+
+
+def test_fat_content_from_the_note_selects_the_product(page, book):
+    light, _ = kcal_per_100g(page, book, "Вершки десять тестові", [("вершки", 100, "г", "10 %")], category="соуси", sub="", cook=0)
+    heavy, _ = kcal_per_100g(page, book, "Вершки тридцять три тестові", [("вершки", 100, "г", "33 %")], category="соуси", sub="", cook=0)
+    assert light < 150 and heavy > 300
+
+
+def test_same_product_in_another_word_order_counts_the_same(page, book):
+    a, _ = kcal_per_100g(page, book, "Сир тестовий один", [("сир кисломолочний", 200, "г", "5 %")], category="закуски", sub="хумуси й намазки", cook=0)
+    b, _ = kcal_per_100g(page, book, "Сир тестовий два", [("кисломолочний сир", 200, "г", "5 %")], category="закуски", sub="хумуси й намазки", cook=0)
+    assert a == b
+
+
+def test_caloric_ingredient_without_quantity_makes_the_result_incomplete(page, book):
+    _, mark = kcal_per_100g(page, book, "Тост без кількості тестовий", [("яйце", 1, "шт", ""), ("житній хліб", None, "", "2 скибки")])
+    assert mark == "не пораховано: житній хліб (немає кількості: «2 скибки»)"
+    _, mark = kcal_per_100g(page, book, "Тост із зеленню тестовий", [("яйце", 1, "шт", ""), ("житній хліб", 2, "шт", "скибки"), ("зелень", None, "", ""), ("олія", None, "", "для смаження")])
+    assert mark is None
+
+
+def test_water_that_is_drained_does_not_dilute_the_dish(page, book):
+    dish = [("рисова локшина", 50, "г", "суха"), ("креветки", 150, "г", "")]
+    kept, _ = kcal_per_100g(page, book, "Локшина з водою тестова", dish + [("вода", 600, "мл", "")])
+    drained, _ = kcal_per_100g(page, book, "Локшина зі злитою водою тестова", dish + [("вода", 600, "мл", "для локшини")])
+    assert drained > kept * 1.8
+
+
+def test_home_baked_crackers_are_weighed_dry(page, book):
+    dough = [("борошно цільнозернове", 100, "г", ""), ("вода", 60, "мл", ""), ("оливкова олія", 10, "г", "")]
+    crackers, _ = kcal_per_100g(page, book, "Крекери тестові", dough, category="випічка", sub="пироги, кекси, крекери", tags="в-духовці")
+    bread, _ = kcal_per_100g(page, book, "Корж тестовий", dough, category="випічка", sub="пироги, кекси, крекери", tags="в-духовці")
+    assert crackers > 400 and bread < 300
+
+
+def test_oil_in_a_marinade_is_counted_in_full(page, book):
+    base = [("печериці", 300, "г", ""), ("оливкова олія", 20, "г", "")]
+    marinated, _ = kcal_per_100g(page, book, "Гриби мариновані тестові", base, category="закуски", sub="мариновані", cook=0)
+    plain, _ = kcal_per_100g(page, book, "Гриби з олією тестові", base, category="закуски", sub="хумуси й намазки", cook=0)
+    assert marinated == plain

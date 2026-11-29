@@ -19,8 +19,8 @@ ingredients:
   - { name: сік лайма, qty: 5, unit: г, note: "" }
   - { name: цедра лайма, qty: 0.5, unit: г, note: "" }
 photo: img/iohurtova-chashka-z-kivi-laimom-i-kokosom.jpg
-nutrition_per_serving: { kcal: 412, protein: 20.7, fat: 22.0, carbs: 37.9 }
-nutrition_per_100g: { kcal: 117, protein: 5.9, fat: 6.3, carbs: 10.8 }
+nutrition_per_serving: { kcal: 369, protein: 22.4, fat: 16.5, carbs: 37.8 }
+nutrition_per_100g: { kcal: 105, protein: 6.4, fat: 4.7, carbs: 10.7 }
 cooked_g_est: 352
 nutrition_status: повний
 status: спробувати

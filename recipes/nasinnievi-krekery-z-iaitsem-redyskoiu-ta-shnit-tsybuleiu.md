@@ -21,8 +21,8 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/nasinnievi-krekery-z-iaitsem-redyskoiu-ta-shnit-tsybuleiu.jpg
-nutrition_per_serving: { kcal: 273, protein: 17.2, fat: 14.9, carbs: 16.8 }
-nutrition_per_100g: { kcal: 124, protein: 7.8, fat: 6.8, carbs: 7.6 }
+nutrition_per_serving: { kcal: 265, protein: 17.5, fat: 14.0, carbs: 16.8 }
+nutrition_per_100g: { kcal: 121, protein: 8.0, fat: 6.3, carbs: 7.6 }
 cooked_g_est: 220
 nutrition_status: повний
 status: спробувати

@@ -22,8 +22,8 @@ ingredients:
   - { name: зіра, qty: 2, unit: г, note: "мелена" }
 photo: img/khlib-iz-mashem.jpg
 nutrition_per_serving: { kcal: 94, protein: 5.2, fat: 2.4, carbs: 13.8 }
-nutrition_per_100g: { kcal: 132, protein: 7.4, fat: 3.3, carbs: 19.4 }
-cooked_g_est: 1067
+nutrition_per_100g: { kcal: 164, protein: 9.1, fat: 4.1, carbs: 23.9 }
+cooked_g_est: 864
 nutrition_status: повний
 status: спробувати
 rating: null

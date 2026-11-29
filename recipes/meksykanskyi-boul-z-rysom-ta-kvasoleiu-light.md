@@ -23,10 +23,11 @@ ingredients:
   - { name: чорний перець, qty: 1, unit: г, note: "" }
   - { name: кумин, qty: 1, unit: г, note: "" }
 photo: img/meksykanskyi-boul-z-rysom-ta-kvasoleiu-light.jpg
-nutrition_per_serving: { kcal: 784, protein: 22.3, fat: 14.3, carbs: 145.2 }
-nutrition_per_100g: { kcal: 120, protein: 3.4, fat: 2.2, carbs: 22.2 }
+nutrition_per_serving: { kcal: 502, protein: 16.8, fat: 13.8, carbs: 83.5 }
+nutrition_per_100g: { kcal: 77, protein: 2.6, fat: 2.1, carbs: 12.8 }
 cooked_g_est: 655
 nutrition_status: повний
+nutrition_notes: ["рис: вага готового продукту, пораховано як 43 г сухого"]
 status: спробувати
 rating: null
 added: 2026-11-15

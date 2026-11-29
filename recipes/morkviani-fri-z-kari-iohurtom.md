@@ -23,8 +23,8 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/morkviani-fri-z-kari-iohurtom.jpg
-nutrition_per_serving: { kcal: 243, protein: 8.4, fat: 9.0, carbs: 34.0 }
-nutrition_per_100g: { kcal: 87, protein: 3.0, fat: 3.2, carbs: 12.1 }
+nutrition_per_serving: { kcal: 226, protein: 9.1, fat: 6.9, carbs: 34.0 }
+nutrition_per_100g: { kcal: 81, protein: 3.2, fat: 2.5, carbs: 12.1 }
 cooked_g_est: 280
 nutrition_status: повний
 status: спробувати

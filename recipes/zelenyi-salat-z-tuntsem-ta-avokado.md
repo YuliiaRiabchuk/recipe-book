@@ -14,7 +14,7 @@ ingredients:
   - { name: пекінська капуста, qty: 50, unit: г, note: "або айсберг" }
   - { name: яблуко, qty: 80, unit: г, note: "зелене, зі шкіркою" }
   - { name: морква, qty: 50, unit: г, note: "" }
-  - { name: авокадо, qty: null, unit: "", note: "0.5 шт, або 60 г консервованого нуту" }
+  - { name: авокадо, qty: 0.5, unit: шт, note: "0.5 шт, або 60 г консервованого нуту" }
   - { name: тунець консервований, qty: 120, unit: г, note: "у власному соку, або морожене філе" }
   - { name: соус цезар, qty: 20, unit: г, note: "або тартар" }
   - { name: гірчиця діжонська, qty: 10, unit: г, note: "у зернах, 1 ст.л." }
@@ -24,10 +24,11 @@ ingredients:
   - { name: спеції, qty: null, unit: "", note: "у довільній кількості" }
   - { name: соус теріякі, qty: 1, unit: ч.л., note: "" }
   - { name: сік лайма, qty: 1, unit: ст.л., note: "" }
-nutrition_per_serving: { kcal: 297, protein: 25.8, fat: 13.4, carbs: 20.9 }
-nutrition_per_100g: { kcal: 85, protein: 7.4, fat: 3.8, carbs: 6.0 }
-cooked_g_est: 351
-nutrition_status: повний
+nutrition_per_serving: { kcal: 417, protein: 27.3, fat: 24.4, carbs: 27.3 }
+nutrition_per_100g: { kcal: 98, protein: 6.4, fat: 5.7, carbs: 6.4 }
+cooked_g_est: 426
+nutrition_status: частковий
+nutrition_missing: ["оливки (немає кількості: «у довільній кількості»)"]
 status: спробувати
 rating: null
 added: 2026-10-16

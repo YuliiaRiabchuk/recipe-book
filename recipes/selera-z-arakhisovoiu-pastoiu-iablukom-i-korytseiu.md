@@ -19,8 +19,8 @@ ingredients:
   - { name: гарбузове насіння, qty: 8, unit: г, note: "" }
   - { name: мелена кориця, qty: 0.4, unit: г, note: "" }
 photo: img/selera-z-arakhisovoiu-pastoiu-iablukom-i-korytseiu.jpg
-nutrition_per_serving: { kcal: 307, protein: 12.1, fat: 20.0, carbs: 26.0 }
-nutrition_per_100g: { kcal: 104, protein: 4.1, fat: 6.8, carbs: 8.8 }
+nutrition_per_serving: { kcal: 301, protein: 12.3, fat: 19.2, carbs: 26.0 }
+nutrition_per_100g: { kcal: 102, protein: 4.2, fat: 6.5, carbs: 8.8 }
 cooked_g_est: 295
 nutrition_status: повний
 status: спробувати

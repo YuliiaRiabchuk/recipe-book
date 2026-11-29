@@ -20,8 +20,8 @@ ingredients:
   - { name: діжонська гірчиця, qty: 0.5, unit: ч.л., note: "за бажанням" }
   - { name: копчена паприка, qty: 0.25, unit: ч.л., note: "за бажанням" }
 photo: img/teplyi-sendvich-z-iaitsem-i-syrom.jpg
-nutrition_per_serving: { kcal: 430, protein: 22.5, fat: 20.9, carbs: 37.2 }
-nutrition_per_100g: { kcal: 253, protein: 13.3, fat: 12.3, carbs: 21.9 }
+nutrition_per_serving: { kcal: 455, protein: 23.0, fat: 24.0, carbs: 35.8 }
+nutrition_per_100g: { kcal: 267, protein: 13.5, fat: 14.1, carbs: 21.1 }
 cooked_g_est: 170
 nutrition_status: повний
 status: спробувати

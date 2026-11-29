@@ -23,8 +23,8 @@ ingredients:
   - { name: лимонний сік, qty: 5, unit: г, note: "1 ч.л." }
   - { name: кріп, qty: 5, unit: г, note: "" }
 photo: img/rybni-kotletky-z-brokoli-ta-tsvitnoiu-kapustoiu-sous-lymon.jpg
-nutrition_per_serving: { kcal: 492, protein: 60.8, fat: 17.1, carbs: 24.7 }
-nutrition_per_100g: { kcal: 86, protein: 10.7, fat: 3.0, carbs: 4.3 }
+nutrition_per_serving: { kcal: 468, protein: 61.8, fat: 14.1, carbs: 24.7 }
+nutrition_per_100g: { kcal: 82, protein: 10.8, fat: 2.5, carbs: 4.3 }
 cooked_g_est: 571
 nutrition_status: повний
 status: спробувати

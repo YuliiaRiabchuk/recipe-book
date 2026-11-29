@@ -26,8 +26,8 @@ ingredients:
   - { name: перець, qty: null, unit: "", note: "або чилі; за смаком" }
 photo: img/funchoza-z-kurkoiu-ta-ovochamy-u-soievo-laimovomu-sousi.jpg
 nutrition_per_serving: { kcal: 548, protein: 41.0, fat: 11.4, carbs: 72.0 }
-nutrition_per_100g: { kcal: 115, protein: 8.6, fat: 2.4, carbs: 15.2 }
-cooked_g_est: 475
+nutrition_per_100g: { kcal: 95, protein: 7.2, fat: 2.0, carbs: 12.5 }
+cooked_g_est: 574
 nutrition_status: повний
 status: спробувати
 rating: null

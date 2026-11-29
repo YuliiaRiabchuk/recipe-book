@@ -29,8 +29,8 @@ ingredients:
   - { name: куркума, qty: null, unit: "", note: "за смаком" }
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
 photo: img/izrailskyi-sabich-iz-zapechenym-baklazhanom.jpg
-nutrition_per_serving: { kcal: 349, protein: 16.9, fat: 13.4, carbs: 43.5 }
-nutrition_per_100g: { kcal: 78, protein: 3.8, fat: 3.0, carbs: 9.7 }
+nutrition_per_serving: { kcal: 343, protein: 17.1, fat: 12.7, carbs: 43.5 }
+nutrition_per_100g: { kcal: 77, protein: 3.8, fat: 2.8, carbs: 9.7 }
 cooked_g_est: 448
 nutrition_status: повний
 status: спробувати

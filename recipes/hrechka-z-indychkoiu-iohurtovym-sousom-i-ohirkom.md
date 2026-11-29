@@ -19,10 +19,11 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: перець, qty: null, unit: "", note: "за смаком" }
 photo: img/hrechka-z-indychkoiu-iohurtovym-sousom-i-ohirkom.jpg
-nutrition_per_serving: { kcal: 456, protein: 46.1, fat: 7.8, carbs: 53.4 }
-nutrition_per_100g: { kcal: 93, protein: 9.5, fat: 1.6, carbs: 10.9 }
-cooked_g_est: 488
+nutrition_per_serving: { kcal: 505, protein: 56.4, fat: 8.4, carbs: 53.5 }
+nutrition_per_100g: { kcal: 97, protein: 10.8, fat: 1.6, carbs: 10.3 }
+cooked_g_est: 520
 nutrition_status: повний
+nutrition_notes: ["філе індички: вага готового продукту, пораховано як 173 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15

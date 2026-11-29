@@ -36,8 +36,8 @@ ingredients:
   - { name: вода, qty: 12, unit: г, part: желе, note: "для желатину" }
 photo: img/chyzkeik-lisovi-yahody.jpg
 form_cm: 18
-nutrition_per_serving: { kcal: 338, protein: 5.1, fat: 22.7, carbs: 30.2 }
-nutrition_per_100g: { kcal: 261, protein: 4.0, fat: 17.5, carbs: 23.3 }
+nutrition_per_serving: { kcal: 381, protein: 5.1, fat: 27.8, carbs: 29.9 }
+nutrition_per_100g: { kcal: 294, protein: 3.9, fat: 21.5, carbs: 23.1 }
 cooked_g_est: 1553
 nutrition_status: повний
 status: спробувати

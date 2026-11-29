@@ -27,8 +27,8 @@ ingredients:
   - { name: імбир сушений, qty: 0.5, unit: г, note: "" }
 photo: img/boul-z-kurkoiu-ovochamy-ta-rysom-basmati-soievo-lymonna.jpg
 nutrition_per_serving: { kcal: 569, protein: 52.1, fat: 11.4, carbs: 65.5 }
-nutrition_per_100g: { kcal: 76, protein: 6.9, fat: 1.5, carbs: 8.7 }
-cooked_g_est: 753
+nutrition_per_100g: { kcal: 88, protein: 8.1, fat: 1.8, carbs: 10.2 }
+cooked_g_est: 645
 nutrition_status: повний
 status: спробувати
 rating: null

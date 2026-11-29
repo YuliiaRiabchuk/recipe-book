@@ -21,8 +21,8 @@ ingredients:
   - { name: кріп, qty: 5, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/lystky-salatu-z-lososem-ohirkom-i-vershkovym-syrom.jpg
-nutrition_per_serving: { kcal: 282, protein: 29.0, fat: 13.1, carbs: 12.2 }
-nutrition_per_100g: { kcal: 78, protein: 8.0, fat: 3.6, carbs: 3.4 }
+nutrition_per_serving: { kcal: 278, protein: 26.5, fat: 14.9, carbs: 9.9 }
+nutrition_per_100g: { kcal: 77, protein: 7.3, fat: 4.1, carbs: 2.7 }
 cooked_g_est: 363
 nutrition_status: повний
 status: спробувати

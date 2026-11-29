@@ -21,8 +21,8 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: спеції, qty: null, unit: "", note: "за смаком" }
 photo: img/miasnyi-rulet.jpg
-nutrition_per_serving: { kcal: 770, protein: 115.8, fat: 24.3, carbs: 25.9 }
-nutrition_per_100g: { kcal: 151, protein: 22.7, fat: 4.8, carbs: 5.1 }
+nutrition_per_serving: { kcal: 801, protein: 116.4, fat: 28.1, carbs: 24.2 }
+nutrition_per_100g: { kcal: 157, protein: 22.8, fat: 5.5, carbs: 4.7 }
 nutrition_status: повний
 status: спробувати
 rating: null

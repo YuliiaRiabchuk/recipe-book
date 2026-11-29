@@ -19,8 +19,8 @@ ingredients:
   - { name: бальзамічний крем, qty: 5, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/nasinnievi-krekery-z-fetoiu-buriakom-i-horikhamy.jpg
-nutrition_per_serving: { kcal: 397, protein: 15.5, fat: 25.7, carbs: 28.0 }
-nutrition_per_100g: { kcal: 189, protein: 7.4, fat: 12.3, carbs: 13.3 }
+nutrition_per_serving: { kcal: 393, protein: 15.7, fat: 25.1, carbs: 28.0 }
+nutrition_per_100g: { kcal: 187, protein: 7.5, fat: 12.0, carbs: 13.3 }
 cooked_g_est: 210
 nutrition_status: повний
 status: спробувати

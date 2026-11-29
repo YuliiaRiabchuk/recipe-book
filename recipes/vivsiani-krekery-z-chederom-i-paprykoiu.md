@@ -22,9 +22,10 @@ ingredients:
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/vivsiani-krekery-z-chederom-i-paprykoiu.jpg
 nutrition_per_serving: { kcal: 412, protein: 17.8, fat: 18.3, carbs: 45.6 }
-nutrition_per_100g: { kcal: 382, protein: 16.4, fat: 16.9, carbs: 42.2 }
-cooked_g_est: 108
+nutrition_per_100g: { kcal: 474, protein: 20.4, fat: 21.0, carbs: 52.4 }
+cooked_g_est: 87
 nutrition_status: повний
+nutrition_notes: ["хрумка випічка: вага готового — суха речовина інгредієнтів"]
 status: спробувати
 rating: null
 added: 2026-11-15

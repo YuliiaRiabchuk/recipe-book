@@ -23,8 +23,8 @@ ingredients:
   - { name: зелена цибуля, qty: 5, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/nori-roly-z-krabovym-miasom-avokado-ta-morkvoiu.jpg
-nutrition_per_serving: { kcal: 285, protein: 24.6, fat: 14.8, carbs: 16.3 }
-nutrition_per_100g: { kcal: 84, protein: 7.3, fat: 4.4, carbs: 4.8 }
+nutrition_per_serving: { kcal: 289, protein: 14.7, fat: 13.5, carbs: 31.3 }
+nutrition_per_100g: { kcal: 85, protein: 4.3, fat: 4.0, carbs: 9.2 }
 cooked_g_est: 339
 nutrition_status: повний
 status: спробувати

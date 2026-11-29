@@ -24,8 +24,8 @@ ingredients:
   - { name: кокосовий цукор, qty: 5, unit: г, note: "для покриття" }
   - { name: кориця, qty: 0.3, unit: г, note: "мелена, для покриття" }
 photo: img/iabluchno-korychni-ponchyk-baitsy.jpg
-nutrition_per_serving: { kcal: 410, protein: 16.0, fat: 14.6, carbs: 56.4 }
-nutrition_per_100g: { kcal: 203, protein: 7.9, fat: 7.3, carbs: 27.9 }
+nutrition_per_serving: { kcal: 400, protein: 16.4, fat: 13.4, carbs: 56.3 }
+nutrition_per_100g: { kcal: 198, protein: 8.1, fat: 6.6, carbs: 27.9 }
 cooked_g_est: 202
 nutrition_status: повний
 status: спробувати

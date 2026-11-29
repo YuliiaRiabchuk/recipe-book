@@ -25,8 +25,8 @@ ingredients:
   - { name: лимон, qty: 10, unit: г, note: "" }
   - { name: зелень, qty: 6, unit: г, note: "" }
 photo: img/krem-sup-tsvitna-kapusta-kurka-parmezan.jpg
-nutrition_per_serving: { kcal: 426, protein: 49.8, fat: 15.8, carbs: 23.0 }
-nutrition_per_100g: { kcal: 59, protein: 6.9, fat: 2.2, carbs: 3.2 }
+nutrition_per_serving: { kcal: 438, protein: 49.3, fat: 17.3, carbs: 23.0 }
+nutrition_per_100g: { kcal: 61, protein: 6.8, fat: 2.4, carbs: 3.2 }
 cooked_g_est: 720
 nutrition_status: повний
 status: спробувати

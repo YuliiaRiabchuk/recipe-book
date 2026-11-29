@@ -16,8 +16,8 @@ ingredients:
   - { name: еритритол, qty: 40, unit: г, note: "" }
   - { name: молоко, qty: 100, unit: мл, note: "2,5 %" }
 photo: img/morozyvo-iohurtove-shokoladne.jpg
-nutrition_per_serving: { kcal: 82, protein: 7.2, fat: 4.2, carbs: 6.8 }
-nutrition_per_100g: { kcal: 87, protein: 7.7, fat: 4.5, carbs: 7.3 }
+nutrition_per_serving: { kcal: 67, protein: 7.8, fat: 2.4, carbs: 6.8 }
+nutrition_per_100g: { kcal: 72, protein: 8.3, fat: 2.5, carbs: 7.2 }
 cooked_g_est: 470
 nutrition_status: повний
 status: спробувати

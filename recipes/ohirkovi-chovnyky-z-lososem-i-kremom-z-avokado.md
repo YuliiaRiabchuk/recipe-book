@@ -20,8 +20,8 @@ ingredients:
   - { name: каперси, qty: 8, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/ohirkovi-chovnyky-z-lososem-i-kremom-z-avokado.jpg
-nutrition_per_serving: { kcal: 253, protein: 20.6, fat: 13.4, carbs: 15.9 }
-nutrition_per_100g: { kcal: 66, protein: 5.4, fat: 3.5, carbs: 4.2 }
+nutrition_per_serving: { kcal: 251, protein: 19.4, fat: 14.2, carbs: 14.8 }
+nutrition_per_100g: { kcal: 66, protein: 5.1, fat: 3.7, carbs: 3.9 }
 cooked_g_est: 383
 nutrition_status: повний
 status: спробувати

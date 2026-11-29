@@ -25,8 +25,8 @@ ingredients:
   - { name: грецький йогурт, qty: 20, unit: г, note: "2%, для соусу" }
   - { name: діжонська гірчиця, qty: 3, unit: г, note: "для соусу" }
 photo: img/kuriachi-nahetsy-u-vivsianii-panirovtsi-z-syrnym-sousom.jpg
-nutrition_per_serving: { kcal: 507, protein: 49.0, fat: 21.6, carbs: 27.5 }
-nutrition_per_100g: { kcal: 205, protein: 19.8, fat: 8.8, carbs: 11.1 }
+nutrition_per_serving: { kcal: 503, protein: 49.2, fat: 21.0, carbs: 27.5 }
+nutrition_per_100g: { kcal: 203, protein: 19.9, fat: 8.5, carbs: 11.1 }
 cooked_g_est: 247
 nutrition_status: повний
 status: спробувати

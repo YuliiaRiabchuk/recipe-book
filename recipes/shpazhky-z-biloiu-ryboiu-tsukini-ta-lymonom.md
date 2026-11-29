@@ -26,8 +26,8 @@ ingredients:
   - { name: лимонний сік, qty: 4, unit: г, note: "для соусу" }
   - { name: сіль, qty: null, unit: "", note: "за смаком, для соусу" }
 photo: img/shpazhky-z-biloiu-ryboiu-tsukini-ta-lymonom.jpg
-nutrition_per_serving: { kcal: 270, protein: 34.6, fat: 9.1, carbs: 13.1 }
-nutrition_per_100g: { kcal: 69, protein: 8.9, fat: 2.3, carbs: 3.3 }
+nutrition_per_serving: { kcal: 255, protein: 35.2, fat: 7.2, carbs: 13.1 }
+nutrition_per_100g: { kcal: 65, protein: 9.0, fat: 1.9, carbs: 3.3 }
 cooked_g_est: 391
 nutrition_status: повний
 status: спробувати

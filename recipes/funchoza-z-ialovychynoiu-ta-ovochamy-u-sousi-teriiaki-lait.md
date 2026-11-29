@@ -25,8 +25,8 @@ ingredients:
   - { name: перець, qty: null, unit: "", note: "за смаком" }
 photo: img/funchoza-z-ialovychynoiu-ta-ovochamy-u-sousi-teriiaki-lait.jpg
 nutrition_per_serving: { kcal: 569, protein: 37.9, fat: 15.3, carbs: 73.7 }
-nutrition_per_100g: { kcal: 113, protein: 7.5, fat: 3.0, carbs: 14.6 }
-cooked_g_est: 506
+nutrition_per_100g: { kcal: 94, protein: 6.3, fat: 2.5, carbs: 12.2 }
+cooked_g_est: 605
 nutrition_status: повний
 status: спробувати
 rating: null

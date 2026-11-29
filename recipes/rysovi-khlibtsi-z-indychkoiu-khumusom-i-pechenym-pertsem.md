@@ -20,10 +20,11 @@ ingredients:
   - { name: копчена паприка, qty: 0.3, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/rysovi-khlibtsi-z-indychkoiu-khumusom-i-pechenym-pertsem.jpg
-nutrition_per_serving: { kcal: 336, protein: 28.3, fat: 11.3, carbs: 31.7 }
-nutrition_per_100g: { kcal: 130, protein: 10.9, fat: 4.4, carbs: 12.3 }
+nutrition_per_serving: { kcal: 371, protein: 35.4, fat: 11.7, carbs: 31.8 }
+nutrition_per_100g: { kcal: 143, protein: 13.7, fat: 4.5, carbs: 12.3 }
 cooked_g_est: 259
 nutrition_status: повний
+nutrition_notes: ["філе індички: вага готового продукту, пораховано як 120 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15

@@ -23,8 +23,8 @@ ingredients:
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
   - { name: сіль, qty: 1, unit: дрібка, note: "" }
 photo: img/shokoladni-brauni-baitsy-iz-tsukini.jpg
-nutrition_per_serving: { kcal: 436, protein: 17.1, fat: 20.4, carbs: 53.3 }
-nutrition_per_100g: { kcal: 206, protein: 8.0, fat: 9.6, carbs: 25.2 }
+nutrition_per_serving: { kcal: 427, protein: 17.4, fat: 19.3, carbs: 53.3 }
+nutrition_per_100g: { kcal: 202, protein: 8.2, fat: 9.1, carbs: 25.2 }
 cooked_g_est: 212
 nutrition_status: повний
 status: спробувати

@@ -18,11 +18,11 @@ ingredients:
   - { name: мед, qty: 30, unit: г, note: "або еритритол" }
   - { name: розпушувач, qty: 3, unit: г, note: "" }
   - { name: темний шоколад, qty: 40, unit: г, note: "85 %" }
-  - { name: маршмелоу, qty: null, unit: "", note: "4 шт.; 4–5 шт." }
+  - { name: маршмелоу, qty: 4, unit: шт, note: "4 шт.; 4–5 шт." }
 photo: img/protein-pechyvo-z-marshmelou.jpg
-nutrition_per_serving: { kcal: 105, protein: 6.2, fat: 3.1, carbs: 13.3 }
-nutrition_per_100g: { kcal: 358, protein: 21.3, fat: 10.4, carbs: 45.3 }
-cooked_g_est: 264
+nutrition_per_serving: { kcal: 115, protein: 6.3, fat: 3.1, carbs: 15.8 }
+nutrition_per_100g: { kcal: 358, protein: 19.6, fat: 9.6, carbs: 49.3 }
+cooked_g_est: 289
 nutrition_status: повний
 status: спробувати
 rating: null

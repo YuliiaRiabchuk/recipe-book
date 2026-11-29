@@ -23,10 +23,11 @@ ingredients:
   - { name: морква, qty: 80, unit: г, note: "" }
   - { name: огірок, qty: 100, unit: г, note: "" }
 photo: img/khumus-iz-chervonoi-sochevytsi-ta-pechenoho-pertsiu.jpg
-nutrition_per_serving: { kcal: 707, protein: 40.0, fat: 14.3, carbs: 113.1 }
-nutrition_per_100g: { kcal: 152, protein: 8.6, fat: 3.1, carbs: 24.4 }
+nutrition_per_serving: { kcal: 412, protein: 19.3, fat: 13.4, carbs: 59.9 }
+nutrition_per_100g: { kcal: 89, protein: 4.2, fat: 2.9, carbs: 12.9 }
 cooked_g_est: 464
 nutrition_status: повний
+nutrition_notes: ["червона сочевиця: вага готового продукту, пораховано як 56 г сухого"]
 status: спробувати
 rating: null
 added: 2026-11-15

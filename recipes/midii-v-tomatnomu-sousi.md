@@ -24,8 +24,8 @@ ingredients:
   - { name: чилі, qty: 1, unit: г, note: "за бажанням" }
 photo: img/midii-v-tomatnomu-sousi.jpg
 nutrition_per_serving: { kcal: 366, protein: 29.8, fat: 15.7, carbs: 28.0 }
-nutrition_per_100g: { kcal: 68, protein: 5.5, fat: 2.9, carbs: 5.2 }
-cooked_g_est: 542
+nutrition_per_100g: { kcal: 72, protein: 5.9, fat: 3.1, carbs: 5.5 }
+cooked_g_est: 509
 nutrition_status: повний
 status: спробувати
 rating: null

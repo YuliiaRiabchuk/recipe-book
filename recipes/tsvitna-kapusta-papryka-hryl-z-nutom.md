@@ -22,8 +22,8 @@ ingredients:
   - { name: часник, qty: 2, unit: г, note: "" }
   - { name: зелень, qty: 8, unit: г, note: "" }
 photo: img/tsvitna-kapusta-papryka-hryl-z-nutom.jpg
-nutrition_per_serving: { kcal: 529, protein: 30.6, fat: 17.9, carbs: 68.5 }
-nutrition_per_100g: { kcal: 85, protein: 4.9, fat: 2.9, carbs: 11.0 }
+nutrition_per_serving: { kcal: 553, protein: 29.7, fat: 21.0, carbs: 68.5 }
+nutrition_per_100g: { kcal: 89, protein: 4.8, fat: 3.4, carbs: 11.0 }
 cooked_g_est: 624
 nutrition_status: повний
 status: спробувати

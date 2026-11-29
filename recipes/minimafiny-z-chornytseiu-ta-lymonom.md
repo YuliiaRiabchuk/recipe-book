@@ -23,8 +23,8 @@ ingredients:
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
   - { name: сіль, qty: 1, unit: дрібка, note: "" }
 photo: img/minimafiny-z-chornytseiu-ta-lymonom.jpg
-nutrition_per_serving: { kcal: 379, protein: 15.9, fat: 12.5, carbs: 55.4 }
-nutrition_per_100g: { kcal: 182, protein: 7.6, fat: 6.0, carbs: 26.7 }
+nutrition_per_serving: { kcal: 366, protein: 16.4, fat: 10.8, carbs: 55.4 }
+nutrition_per_100g: { kcal: 176, protein: 7.9, fat: 5.2, carbs: 26.6 }
 cooked_g_est: 208
 nutrition_status: повний
 status: спробувати

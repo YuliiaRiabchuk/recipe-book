@@ -23,8 +23,8 @@ ingredients:
   - { name: пластівці чилі, qty: 0.2, unit: г, note: "" }
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
 photo: img/nori-roly-z-krevetkamy-manho-ta-laimovym-iohurtom.jpg
-nutrition_per_serving: { kcal: 253, protein: 30.2, fat: 6.4, carbs: 21.5 }
-nutrition_per_100g: { kcal: 70, protein: 8.4, fat: 1.8, carbs: 6.0 }
+nutrition_per_serving: { kcal: 242, protein: 30.6, fat: 5.0, carbs: 21.5 }
+nutrition_per_100g: { kcal: 67, protein: 8.5, fat: 1.4, carbs: 6.0 }
 cooked_g_est: 361
 nutrition_status: повний
 status: спробувати

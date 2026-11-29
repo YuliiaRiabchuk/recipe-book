@@ -19,8 +19,8 @@ ingredients:
   - { name: чорний перець, qty: 0.12, unit: ч.л., note: "мелений, за бажанням" }
   - { name: базилік, qty: 0.25, unit: ч.л., note: "сушений, або орегано, за бажанням" }
 photo: img/iaiechni-mafiny-z-ovochamy-u-dukhovtsi.jpg
-nutrition_per_serving: { kcal: 283, protein: 23.5, fat: 17.7, carbs: 7.6 }
-nutrition_per_100g: { kcal: 131, protein: 10.9, fat: 8.2, carbs: 3.5 }
+nutrition_per_serving: { kcal: 308, protein: 24.0, fat: 20.8, carbs: 6.3 }
+nutrition_per_100g: { kcal: 143, protein: 11.1, fat: 9.6, carbs: 2.9 }
 cooked_g_est: 216
 nutrition_status: повний
 status: спробувати

@@ -25,8 +25,8 @@ ingredients:
   - { name: сіль, qty: 3, unit: г, note: "" }
   - { name: перець, qty: null, unit: "", note: "за смаком" }
 photo: img/zapikanka-tako-z-indychkoiu-kvasoleiu-ta-kukurudzoiu.jpg
-nutrition_per_serving: { kcal: 639, protein: 58.5, fat: 14.7, carbs: 78.5 }
-nutrition_per_100g: { kcal: 86, protein: 7.9, fat: 2.0, carbs: 10.6 }
+nutrition_per_serving: { kcal: 655, protein: 58.8, fat: 16.6, carbs: 77.7 }
+nutrition_per_100g: { kcal: 88, protein: 7.9, fat: 2.2, carbs: 10.5 }
 cooked_g_est: 742
 nutrition_status: повний
 status: спробувати

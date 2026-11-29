@@ -22,8 +22,8 @@ ingredients:
   - { name: часник, qty: null, unit: "", note: "за бажанням" }
   - { name: паприка копчена, qty: null, unit: "", note: "за бажанням" }
 nutrition_per_serving: { kcal: 299, protein: 23.4, fat: 12.3, carbs: 26.1 }
-nutrition_per_100g: { kcal: 63, protein: 4.9, fat: 2.6, carbs: 5.5 }
-cooked_g_est: 475
+nutrition_per_100g: { kcal: 66, protein: 5.2, fat: 2.7, carbs: 5.8 }
+cooked_g_est: 452
 nutrition_status: повний
 status: спробувати
 rating: null

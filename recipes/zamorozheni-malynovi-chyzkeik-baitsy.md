@@ -21,8 +21,8 @@ ingredients:
   - { name: лимонна цедра, qty: 0.5, unit: г, note: "" }
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
 photo: img/zamorozheni-malynovi-chyzkeik-baitsy.jpg
-nutrition_per_serving: { kcal: 394, protein: 25.2, fat: 11.5, carbs: 50.3 }
-nutrition_per_100g: { kcal: 128, protein: 8.2, fat: 3.7, carbs: 16.3 }
+nutrition_per_serving: { kcal: 388, protein: 21.1, fat: 14.5, carbs: 46.4 }
+nutrition_per_100g: { kcal: 126, protein: 6.9, fat: 4.7, carbs: 15.1 }
 cooked_g_est: 308
 nutrition_status: повний
 status: спробувати

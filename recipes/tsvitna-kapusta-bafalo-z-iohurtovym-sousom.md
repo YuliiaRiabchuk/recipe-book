@@ -26,8 +26,8 @@ ingredients:
   - { name: сушений часник, qty: 0.3, unit: г, note: "для соусу" }
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
 photo: img/tsvitna-kapusta-bafalo-z-iohurtovym-sousom.jpg
-nutrition_per_serving: { kcal: 313, protein: 14.3, fat: 10.9, carbs: 42.9 }
-nutrition_per_100g: { kcal: 83, protein: 3.8, fat: 2.9, carbs: 11.3 }
+nutrition_per_serving: { kcal: 296, protein: 14.9, fat: 8.8, carbs: 42.8 }
+nutrition_per_100g: { kcal: 78, protein: 4.0, fat: 2.3, carbs: 11.3 }
 cooked_g_est: 378
 nutrition_status: повний
 status: спробувати

@@ -22,8 +22,8 @@ ingredients:
   - { name: перець, qty: null, unit: "", note: "за смаком" }
 photo: img/tomatno-sochevychnyi-krem-sup.jpg
 nutrition_per_serving: { kcal: 392, protein: 20.3, fat: 6.5, carbs: 68.0 }
-nutrition_per_100g: { kcal: 43, protein: 2.2, fat: 0.7, carbs: 7.4 }
-cooked_g_est: 914
+nutrition_per_100g: { kcal: 42, protein: 2.2, fat: 0.7, carbs: 7.4 }
+cooked_g_est: 924
 nutrition_status: повний
 status: спробувати
 rating: null

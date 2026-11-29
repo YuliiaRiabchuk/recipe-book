@@ -24,8 +24,8 @@ ingredients:
   - { name: пластівці чилі, qty: 0.2, unit: г, note: "" }
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
 photo: img/salatni-chovnyky-z-krevetkamy-ta-avokadovym-kremom.jpg
-nutrition_per_serving: { kcal: 321, protein: 32.1, fat: 16.1, carbs: 16.4 }
-nutrition_per_100g: { kcal: 79, protein: 7.9, fat: 4.0, carbs: 4.0 }
+nutrition_per_serving: { kcal: 314, protein: 32.4, fat: 15.2, carbs: 16.3 }
+nutrition_per_100g: { kcal: 77, protein: 8.0, fat: 3.7, carbs: 4.0 }
 cooked_g_est: 407
 nutrition_status: повний
 status: спробувати

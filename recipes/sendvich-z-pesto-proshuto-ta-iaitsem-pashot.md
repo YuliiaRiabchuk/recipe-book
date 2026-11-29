@@ -16,14 +16,14 @@ ingredients:
   - { name: прошуто, qty: 60, unit: г, note: "або хамон" }
   - { name: яйце, qty: 1, unit: шт, note: "55–60 г" }
   - { name: рукола, qty: 60, unit: г, note: "" }
-  - { name: лимон, qty: null, unit: "", note: "1 часточка (10 г)" }
+  - { name: лимон, qty: 10, unit: г, note: "1 часточка (10 г)" }
   - { name: оцет, qty: 5, unit: г, note: "9%, для пашот, 1 ч. л." }
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: перець, qty: null, unit: "", note: "за смаком" }
 photo: img/sendvich-z-pesto-proshuto-ta-iaitsem-pashot.jpg
-nutrition_per_serving: { kcal: 481, protein: 27.3, fat: 25.2, carbs: 35.7 }
-nutrition_per_100g: { kcal: 189, protein: 10.7, fat: 9.9, carbs: 14.0 }
-cooked_g_est: 255
+nutrition_per_serving: { kcal: 483, protein: 27.4, fat: 25.3, carbs: 36.4 }
+nutrition_per_100g: { kcal: 182, protein: 10.3, fat: 9.5, carbs: 13.7 }
+cooked_g_est: 265
 nutrition_status: повний
 status: спробувати
 rating: null

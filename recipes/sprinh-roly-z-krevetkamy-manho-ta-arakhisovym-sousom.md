@@ -11,7 +11,7 @@ tags: [перекус, з-рибою, на-сковороді, високобі�
 servings: 1
 time: { prep: null, cook: 25 }
 ingredients:
-  - { name: рисовий папір, qty: null, unit: "", note: "4 листи" }
+  - { name: рисовий папір, qty: 4, unit: шт, note: "4 листи" }
   - { name: креветки, qty: 130, unit: г, note: "очищені, сирі" }
   - { name: манго, qty: 80, unit: г, note: "" }
   - { name: огірок, qty: 80, unit: г, note: "" }
@@ -28,9 +28,9 @@ ingredients:
   - { name: вода, qty: 15, unit: г, note: "тепла, 15–20 г, для соусу" }
   - { name: імбир, qty: 1, unit: г, note: "для соусу" }
 photo: img/sprinh-roly-z-krevetkamy-manho-ta-arakhisovym-sousom.jpg
-nutrition_per_serving: { kcal: 365, protein: 33.5, fat: 14.6, carbs: 30.5 }
-nutrition_per_100g: { kcal: 88, protein: 8.1, fat: 3.5, carbs: 7.4 }
-cooked_g_est: 414
+nutrition_per_serving: { kcal: 496, protein: 35.7, fat: 14.8, carbs: 59.4 }
+nutrition_per_100g: { kcal: 98, protein: 7.1, fat: 2.9, carbs: 11.8 }
+cooked_g_est: 505
 nutrition_status: повний
 status: спробувати
 rating: null

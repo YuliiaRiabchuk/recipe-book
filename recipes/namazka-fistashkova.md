@@ -15,8 +15,8 @@ ingredients:
   - { name: густий йогурт, qty: 80, unit: г, note: "3 %" }
   - { name: еритритол, qty: 20, unit: г, note: "" }
 photo: img/namazka-fistashkova.jpg
-nutrition_per_serving: { kcal: 153, protein: 6.2, fat: 12.0, carbs: 7.3 }
-nutrition_per_100g: { kcal: 367, protein: 15.0, fat: 28.8, carbs: 17.6 }
+nutrition_per_serving: { kcal: 150, protein: 6.4, fat: 11.6, carbs: 7.3 }
+nutrition_per_100g: { kcal: 359, protein: 15.3, fat: 27.8, carbs: 17.6 }
 cooked_g_est: 250
 nutrition_status: повний
 status: спробувати

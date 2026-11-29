@@ -27,8 +27,8 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/minivafli-z-nutovoho-boroshna-z-prianym-iohurtom.jpg
-nutrition_per_serving: { kcal: 370, protein: 23.7, fat: 14.5, carbs: 35.7 }
-nutrition_per_100g: { kcal: 139, protein: 8.9, fat: 5.5, carbs: 13.5 }
+nutrition_per_serving: { kcal: 355, protein: 24.3, fat: 12.7, carbs: 35.7 }
+nutrition_per_100g: { kcal: 134, protein: 9.2, fat: 4.8, carbs: 13.5 }
 cooked_g_est: 265
 nutrition_status: повний
 status: спробувати

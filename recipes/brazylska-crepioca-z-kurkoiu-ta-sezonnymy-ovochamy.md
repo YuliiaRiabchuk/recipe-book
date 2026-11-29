@@ -27,8 +27,8 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/brazylska-crepioca-z-kurkoiu-ta-sezonnymy-ovochamy.jpg
-nutrition_per_serving: { kcal: 344, protein: 27.2, fat: 13.5, carbs: 29.4 }
-nutrition_per_100g: { kcal: 104, protein: 8.3, fat: 4.1, carbs: 8.9 }
+nutrition_per_serving: { kcal: 338, protein: 27.4, fat: 12.7, carbs: 29.4 }
+nutrition_per_100g: { kcal: 103, protein: 8.3, fat: 3.9, carbs: 8.9 }
 cooked_g_est: 329
 nutrition_status: повний
 status: спробувати

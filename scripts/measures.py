@@ -60,6 +60,21 @@ def product_of(name, products):
     return products.get(n, n)
 
 
+FAT_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*%")
+
+
+def entry_for(ing, mapping):
+    """Запис словника для інгредієнта. Жирність із примітки («33 %») шукається першою: «вершки 33%», потім «вершки»."""
+    n = norm(ing["name"])
+    m = FAT_RE.search(ing.get("note") or "")
+    if m:
+        fat = m.group(1).replace(",", ".").rstrip("0").rstrip(".") if "." in m.group(1).replace(",", ".") else m.group(1)
+        entry = mapping.get(f"{n} {fat}%")
+        if entry:
+            return entry
+    return mapping.get(n)
+
+
 def to_grams(ing, entry, density=None, piece=None):
     """Вага інгредієнта за словником → (грами, None) або (None, причина).
 
@@ -94,7 +109,7 @@ def grams(ing, mapping):
     qty = ing.get("qty")
     if not isinstance(qty, (int, float)) or isinstance(qty, bool):
         return None
-    entry = mapping.get(norm(ing["name"]))
+    entry = entry_for(ing, mapping)
     if entry and not entry.get("ignore"):
         g, _ = to_grams(ing, entry)
         if g is not None:

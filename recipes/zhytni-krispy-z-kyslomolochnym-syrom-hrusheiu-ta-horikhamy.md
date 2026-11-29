@@ -19,8 +19,8 @@ ingredients:
   - { name: лимонний сік, qty: 4, unit: г, note: "" }
   - { name: кориця, qty: 0.3, unit: г, note: "" }
 photo: img/zhytni-krispy-z-kyslomolochnym-syrom-hrusheiu-ta-horikhamy.jpg
-nutrition_per_serving: { kcal: 292, protein: 13.2, fat: 7.3, carbs: 46.7 }
-nutrition_per_100g: { kcal: 125, protein: 5.7, fat: 3.1, carbs: 20.1 }
+nutrition_per_serving: { kcal: 315, protein: 13.9, fat: 10.9, carbs: 43.8 }
+nutrition_per_100g: { kcal: 135, protein: 6.0, fat: 4.7, carbs: 18.8 }
 cooked_g_est: 233
 nutrition_status: повний
 status: спробувати

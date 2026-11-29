@@ -25,8 +25,8 @@ ingredients:
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
   - { name: сіль, qty: 1, unit: дрібка, note: "" }
 photo: img/harbuzovo-vivsiani-kvadraty-z-prianoshchamy.jpg
-nutrition_per_serving: { kcal: 499, protein: 18.5, fat: 24.0, carbs: 55.8 }
-nutrition_per_100g: { kcal: 210, protein: 7.8, fat: 10.1, carbs: 23.5 }
+nutrition_per_serving: { kcal: 490, protein: 18.8, fat: 22.9, carbs: 55.8 }
+nutrition_per_100g: { kcal: 206, protein: 7.9, fat: 9.6, carbs: 23.4 }
 cooked_g_est: 238
 nutrition_status: повний
 status: спробувати

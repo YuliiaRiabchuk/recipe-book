@@ -24,8 +24,8 @@ ingredients:
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/sochevytsia-z-tomatamy-shpynatom-i-iohurtovoiu-zapravkoiu.jpg
 nutrition_per_serving: { kcal: 577, protein: 39.9, fat: 12.9, carbs: 81.2 }
-nutrition_per_100g: { kcal: 89, protein: 6.2, fat: 2.0, carbs: 12.5 }
-cooked_g_est: 647
+nutrition_per_100g: { kcal: 83, protein: 5.8, fat: 1.9, carbs: 11.7 }
+cooked_g_est: 692
 nutrition_status: повний
 status: спробувати
 rating: null

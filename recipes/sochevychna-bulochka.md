@@ -22,8 +22,8 @@ ingredients:
   - { name: кунжут, qty: 3, unit: г, note: "для прикраси" }
 photo: img/sochevychna-bulochka.jpg
 nutrition_per_serving: { kcal: 361, protein: 13.4, fat: 9.3, carbs: 55.9 }
-nutrition_per_100g: { kcal: 335, protein: 12.4, fat: 8.6, carbs: 51.7 }
-cooked_g_est: 108
+nutrition_per_100g: { kcal: 301, protein: 11.2, fat: 7.7, carbs: 46.6 }
+cooked_g_est: 120
 nutrition_status: повний
 status: спробувати
 rating: null

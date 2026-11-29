@@ -20,8 +20,8 @@ ingredients:
   - { name: лимонний сік, qty: 4, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/roly-z-rostbifu-vershkovoho-syru-ta-rukoly-na-shpazhkakh.jpg
-nutrition_per_serving: { kcal: 237, protein: 29.7, fat: 7.5, carbs: 13.7 }
-nutrition_per_100g: { kcal: 84, protein: 10.5, fat: 2.6, carbs: 4.8 }
+nutrition_per_serving: { kcal: 233, protein: 27.1, fat: 9.3, carbs: 11.3 }
+nutrition_per_100g: { kcal: 82, protein: 9.6, fat: 3.3, carbs: 4.0 }
 cooked_g_est: 283
 nutrition_status: повний
 status: спробувати

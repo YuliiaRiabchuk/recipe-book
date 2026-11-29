@@ -22,8 +22,8 @@ ingredients:
   - { name: сушений часник, qty: 0.25, unit: ч.л., note: "або сушена цибуля, за бажанням" }
   - { name: лимонний сік, qty: 0.5, unit: ч.л., note: "або лайм, за бажанням" }
 photo: img/snidankovyi-burito-z-iaitsem-ta-ovochamy.jpg
-nutrition_per_serving: { kcal: 502, protein: 27.6, fat: 27.2, carbs: 36.9 }
-nutrition_per_100g: { kcal: 188, protein: 10.3, fat: 10.2, carbs: 13.8 }
+nutrition_per_serving: { kcal: 527, protein: 28.0, fat: 30.2, carbs: 35.6 }
+nutrition_per_100g: { kcal: 197, protein: 10.5, fat: 11.3, carbs: 13.3 }
 cooked_g_est: 267
 nutrition_status: повний
 status: спробувати

@@ -26,8 +26,8 @@ ingredients:
   - { name: часник, qty: 1, unit: г, note: "для соусу" }
   - { name: анчоуси, qty: 5, unit: г, note: "для соусу" }
 photo: img/salatni-chovnyky-z-kurkoiu-parmezanom-i-sousom-tsezar.jpg
-nutrition_per_serving: { kcal: 321, protein: 36.9, fat: 14.2, carbs: 11.4 }
-nutrition_per_100g: { kcal: 105, protein: 12.1, fat: 4.6, carbs: 3.7 }
+nutrition_per_serving: { kcal: 310, protein: 37.3, fat: 12.8, carbs: 11.4 }
+nutrition_per_100g: { kcal: 102, protein: 12.2, fat: 4.2, carbs: 3.7 }
 cooked_g_est: 305
 nutrition_status: повний
 status: спробувати

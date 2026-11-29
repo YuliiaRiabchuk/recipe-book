@@ -20,8 +20,8 @@ ingredients:
   - { name: сіль, qty: 2, unit: г, note: "" }
   - { name: чорний перець, qty: 1, unit: г, note: "" }
 photo: img/omlet-z-syrom-ta-tomatamy.jpg
-nutrition_per_serving: { kcal: 297, protein: 22.2, fat: 18.5, carbs: 11.2 }
-nutrition_per_100g: { kcal: 92, protein: 6.9, fat: 5.8, carbs: 3.5 }
+nutrition_per_serving: { kcal: 312, protein: 22.5, fat: 20.5, carbs: 10.4 }
+nutrition_per_100g: { kcal: 97, protein: 7.0, fat: 6.4, carbs: 3.2 }
 cooked_g_est: 322
 nutrition_status: повний
 status: спробувати

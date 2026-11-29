@@ -23,8 +23,8 @@ ingredients:
   - { name: сіль, qty: 1, unit: г, note: "" }
   - { name: перець чорний, qty: null, unit: "", note: "до смаку" }
 photo: img/boul-iz-kyslomolochnym-syrom-iaitsiamy-avokado-ta-ovochamy.jpg
-nutrition_per_serving: { kcal: 557, protein: 38.1, fat: 33.5, carbs: 30.7 }
-nutrition_per_100g: { kcal: 95, protein: 6.5, fat: 5.7, carbs: 5.2 }
+nutrition_per_serving: { kcal: 604, protein: 39.5, fat: 40.7, carbs: 24.8 }
+nutrition_per_100g: { kcal: 103, protein: 6.7, fat: 6.9, carbs: 4.2 }
 cooked_g_est: 588
 nutrition_status: повний
 status: спробувати

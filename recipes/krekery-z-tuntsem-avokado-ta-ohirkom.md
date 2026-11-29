@@ -21,8 +21,8 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/krekery-z-tuntsem-avokado-ta-ohirkom.jpg
-nutrition_per_serving: { kcal: 294, protein: 21.6, fat: 13.4, carbs: 25.8 }
-nutrition_per_100g: { kcal: 118, protein: 8.7, fat: 5.4, carbs: 10.3 }
+nutrition_per_serving: { kcal: 290, protein: 21.8, fat: 12.8, carbs: 25.8 }
+nutrition_per_100g: { kcal: 116, protein: 8.7, fat: 5.2, carbs: 10.3 }
 cooked_g_est: 249
 nutrition_status: повний
 status: спробувати

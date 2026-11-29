@@ -23,8 +23,8 @@ ingredients:
   - { name: кориця, qty: 0.3, unit: г, note: "мелена" }
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
 photo: img/persykovi-minikrambly.jpg
-nutrition_per_serving: { kcal: 520, protein: 18.2, fat: 25.2, carbs: 59.6 }
-nutrition_per_100g: { kcal: 177, protein: 6.2, fat: 8.6, carbs: 20.3 }
+nutrition_per_serving: { kcal: 506, protein: 18.7, fat: 23.4, carbs: 59.6 }
+nutrition_per_100g: { kcal: 172, protein: 6.4, fat: 7.9, carbs: 20.3 }
 cooked_g_est: 294
 nutrition_status: повний
 status: спробувати

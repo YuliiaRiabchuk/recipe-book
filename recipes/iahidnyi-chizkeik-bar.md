@@ -17,8 +17,8 @@ ingredients:
   - { name: фініки, qty: 40, unit: г, note: "для основи" }
   - { name: ягоди, qty: 60, unit: г, note: "" }
 photo: img/iahidnyi-chizkeik-bar.jpg
-nutrition_per_serving: { kcal: 326, protein: 27.1, fat: 13.8, carbs: 27.6 }
-nutrition_per_100g: { kcal: 198, protein: 16.5, fat: 8.4, carbs: 16.7 }
+nutrition_per_serving: { kcal: 346, protein: 27.7, fat: 16.8, carbs: 25.1 }
+nutrition_per_100g: { kcal: 210, protein: 16.8, fat: 10.2, carbs: 15.2 }
 cooked_g_est: 330
 nutrition_status: повний
 status: спробувати

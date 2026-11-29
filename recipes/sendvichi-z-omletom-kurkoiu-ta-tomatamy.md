@@ -20,10 +20,11 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/sendvichi-z-omletom-kurkoiu-ta-tomatamy.jpg
-nutrition_per_serving: { kcal: 514, protein: 45.3, fat: 19.9, carbs: 37.2 }
-nutrition_per_100g: { kcal: 133, protein: 11.7, fat: 5.2, carbs: 9.6 }
-cooked_g_est: 386
+nutrition_per_serving: { kcal: 554, protein: 52.8, fat: 20.8, carbs: 37.2 }
+nutrition_per_100g: { kcal: 135, protein: 12.8, fat: 5.1, carbs: 9.0 }
+cooked_g_est: 411
 nutrition_status: повний
+nutrition_notes: ["куряче філе: вага готового продукту, пораховано як 133 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15

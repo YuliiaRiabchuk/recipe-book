@@ -25,8 +25,8 @@ ingredients:
   - { name: часник, qty: 2, unit: г, note: "" }
   - { name: петрушка, qty: 8, unit: г, note: "" }
 photo: img/ovochi-hryl-z-tofu-ta-takhini.jpg
-nutrition_per_serving: { kcal: 635, protein: 51.3, fat: 37.1, carbs: 38.2 }
-nutrition_per_100g: { kcal: 84, protein: 6.8, fat: 4.9, carbs: 5.1 }
+nutrition_per_serving: { kcal: 657, protein: 50.4, fat: 39.9, carbs: 38.3 }
+nutrition_per_100g: { kcal: 87, protein: 6.7, fat: 5.3, carbs: 5.1 }
 cooked_g_est: 757
 nutrition_status: повний
 status: спробувати

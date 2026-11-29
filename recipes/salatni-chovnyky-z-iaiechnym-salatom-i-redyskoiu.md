@@ -23,8 +23,8 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/salatni-chovnyky-z-iaiechnym-salatom-i-redyskoiu.jpg
-nutrition_per_serving: { kcal: 210, protein: 17.5, fat: 11.7, carbs: 8.8 }
-nutrition_per_100g: { kcal: 65, protein: 5.5, fat: 3.7, carbs: 2.7 }
+nutrition_per_serving: { kcal: 201, protein: 17.9, fat: 10.7, carbs: 8.8 }
+nutrition_per_100g: { kcal: 63, protein: 5.6, fat: 3.3, carbs: 2.7 }
 cooked_g_est: 320
 nutrition_status: повний
 status: спробувати

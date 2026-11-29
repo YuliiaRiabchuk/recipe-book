@@ -25,8 +25,8 @@ ingredients:
   - { name: кріп, qty: 4, unit: г, note: "для соусу" }
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
 photo: img/lososevi-kulky-z-kunzhutom-i-ohirkovym-iohurtom.jpg
-nutrition_per_serving: { kcal: 426, protein: 36.1, fat: 23.9, carbs: 16.1 }
-nutrition_per_100g: { kcal: 167, protein: 14.1, fat: 9.3, carbs: 6.3 }
+nutrition_per_serving: { kcal: 412, protein: 36.6, fat: 22.1, carbs: 16.1 }
+nutrition_per_100g: { kcal: 161, protein: 14.3, fat: 8.6, carbs: 6.3 }
 cooked_g_est: 256
 nutrition_status: повний
 status: спробувати

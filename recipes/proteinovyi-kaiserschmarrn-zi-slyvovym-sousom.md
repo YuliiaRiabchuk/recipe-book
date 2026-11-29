@@ -26,8 +26,8 @@ ingredients:
   - { name: кориця, qty: null, unit: "", note: "за смаком" }
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
 photo: img/proteinovyi-kaiserschmarrn-zi-slyvovym-sousom.jpg
-nutrition_per_serving: { kcal: 331, protein: 24.3, fat: 12.8, carbs: 30.1 }
-nutrition_per_100g: { kcal: 108, protein: 8.0, fat: 4.2, carbs: 9.8 }
+nutrition_per_serving: { kcal: 324, protein: 24.6, fat: 11.8, carbs: 30.0 }
+nutrition_per_100g: { kcal: 106, protein: 8.0, fat: 3.9, carbs: 9.8 }
 cooked_g_est: 306
 nutrition_status: повний
 status: спробувати

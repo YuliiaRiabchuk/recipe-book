@@ -21,10 +21,11 @@ ingredients:
   - { name: діжонська гірчиця, qty: 3, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/kruasan-z-iaitsem-ta-indychkoiu.jpg
-nutrition_per_serving: { kcal: 605, protein: 39.7, fat: 32.5, carbs: 37.6 }
-nutrition_per_100g: { kcal: 198, protein: 13.0, fat: 10.6, carbs: 12.3 }
-cooked_g_est: 306
+nutrition_per_serving: { kcal: 625, protein: 45.5, fat: 31.9, carbs: 37.6 }
+nutrition_per_100g: { kcal: 193, protein: 14.0, fat: 9.8, carbs: 11.6 }
+cooked_g_est: 324
 nutrition_status: повний
+nutrition_notes: ["філе індички: вага готового продукту, пораховано як 93 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15

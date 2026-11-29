@@ -25,8 +25,8 @@ ingredients:
   - { name: часник, qty: 1, unit: г, note: "для соусу" }
   - { name: сіль, qty: null, unit: "", note: "за смаком, для соусу" }
 photo: img/kuriachi-minikotletky-z-tsukini-ta-kropovym-iohurtom.jpg
-nutrition_per_serving: { kcal: 286, protein: 37.3, fat: 9.4, carbs: 14.1 }
-nutrition_per_100g: { kcal: 112, protein: 14.6, fat: 3.7, carbs: 5.5 }
+nutrition_per_serving: { kcal: 271, protein: 37.9, fat: 7.6, carbs: 14.1 }
+nutrition_per_100g: { kcal: 106, protein: 14.8, fat: 3.0, carbs: 5.5 }
 cooked_g_est: 256
 nutrition_status: повний
 status: спробувати

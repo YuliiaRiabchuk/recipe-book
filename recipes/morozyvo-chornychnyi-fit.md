@@ -16,8 +16,8 @@ ingredients:
   - { name: сік лимона, qty: 10, unit: мл, note: "" }
   - { name: еритритол, qty: 40, unit: г, note: "" }
 photo: img/morozyvo-chornychnyi-fit.jpg
-nutrition_per_serving: { kcal: 68, protein: 4.0, fat: 2.2, carbs: 9.0 }
-nutrition_per_100g: { kcal: 68, protein: 4.0, fat: 2.2, carbs: 9.0 }
+nutrition_per_serving: { kcal: 58, protein: 4.4, fat: 0.9, carbs: 9.0 }
+nutrition_per_100g: { kcal: 58, protein: 4.4, fat: 0.9, carbs: 9.0 }
 cooked_g_est: 500
 nutrition_status: повний
 status: спробувати

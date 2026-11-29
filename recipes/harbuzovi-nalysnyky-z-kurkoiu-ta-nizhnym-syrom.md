@@ -25,8 +25,8 @@ ingredients:
   - { name: сіль, qty: 2.5, unit: г, note: "" }
   - { name: перець чорний, qty: 0.2, unit: г, note: "" }
 photo: img/harbuzovi-nalysnyky-z-kurkoiu-ta-nizhnym-syrom.jpg
-nutrition_per_serving: { kcal: 539, protein: 47.5, fat: 17.6, carbs: 45.3 }
-nutrition_per_100g: { kcal: 120, protein: 10.6, fat: 3.9, carbs: 10.1 }
+nutrition_per_serving: { kcal: 549, protein: 48.5, fat: 19.4, carbs: 42.9 }
+nutrition_per_100g: { kcal: 122, protein: 10.8, fat: 4.3, carbs: 9.5 }
 nutrition_status: повний
 status: спробувати
 rating: null

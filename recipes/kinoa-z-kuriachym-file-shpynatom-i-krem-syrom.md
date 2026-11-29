@@ -19,10 +19,11 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: перець, qty: null, unit: "", note: "за смаком" }
 photo: img/kinoa-z-kuriachym-file-shpynatom-i-krem-syrom.jpg
-nutrition_per_serving: { kcal: 640, protein: 42.6, fat: 32.9, carbs: 43.3 }
-nutrition_per_100g: { kcal: 170, protein: 11.3, fat: 8.7, carbs: 11.5 }
-cooked_g_est: 376
+nutrition_per_serving: { kcal: 692, protein: 52.3, fat: 34.0, carbs: 43.3 }
+nutrition_per_100g: { kcal: 169, protein: 12.8, fat: 8.3, carbs: 10.6 }
+cooked_g_est: 409
 nutrition_status: повний
+nutrition_notes: ["куряче філе: вага готового продукту, пораховано як 173 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15

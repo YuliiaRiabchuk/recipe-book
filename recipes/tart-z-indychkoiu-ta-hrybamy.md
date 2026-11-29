@@ -24,10 +24,11 @@ ingredients:
   - { name: яйце, qty: 0.5, unit: шт, note: "25 г" }
   - { name: перець, qty: null, unit: "", note: "за смаком" }
 photo: img/tart-z-indychkoiu-ta-hrybamy.jpg
-nutrition_per_serving: { kcal: 425, protein: 21.3, fat: 17.1, carbs: 47.8 }
-nutrition_per_100g: { kcal: 200, protein: 10.0, fat: 8.0, carbs: 22.5 }
-cooked_g_est: 213
+nutrition_per_serving: { kcal: 438, protein: 24.0, fat: 17.2, carbs: 47.8 }
+nutrition_per_100g: { kcal: 202, protein: 11.1, fat: 7.9, carbs: 22.1 }
+cooked_g_est: 217
 nutrition_status: повний
+nutrition_notes: ["індичка: вага готового продукту, пораховано як 47 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15

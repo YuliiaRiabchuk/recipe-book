@@ -16,11 +16,10 @@ ingredients:
   - { name: нерафінована олія, qty: 7, unit: мл, note: "" }
   - { name: петрушка, qty: null, unit: "", note: "кілька гілочок" }
 photo: img/marynovani-hryby-z-tsybulkoiu.jpg
-nutrition_per_serving: { kcal: 59, protein: 4.9, fat: 2.1, carbs: 7.6 }
-nutrition_per_100g: { kcal: 33, protein: 2.7, fat: 1.2, carbs: 4.3 }
-cooked_g_est: 179
+nutrition_per_serving: { kcal: 102, protein: 4.9, fat: 7.0, carbs: 7.6 }
+nutrition_per_100g: { kcal: 55, protein: 2.7, fat: 3.8, carbs: 4.1 }
+cooked_g_est: 184
 nutrition_status: повний
-nutrition_notes: ["нерафінована олія: у розсолі, враховано 25 %"]
 status: спробувати
 rating: null
 added: 2026-11-15

@@ -23,8 +23,8 @@ ingredients:
   - { name: паприка, qty: 2, unit: г, note: "" }
   - { name: перець, qty: null, unit: "", note: "за смаком" }
 photo: img/zapikanka-z-tsvitnoiu-kapustoiu-ta-farshem.jpg
-nutrition_per_serving: { kcal: 633, protein: 47.5, fat: 39.3, carbs: 27.5 }
-nutrition_per_100g: { kcal: 115, protein: 8.6, fat: 7.1, carbs: 5.0 }
+nutrition_per_serving: { kcal: 652, protein: 47.8, fat: 41.6, carbs: 26.5 }
+nutrition_per_100g: { kcal: 118, protein: 8.7, fat: 7.5, carbs: 4.8 }
 cooked_g_est: 552
 nutrition_status: повний
 nutrition_notes: ["фарш індички: −20 % жиру (стікає)"]

@@ -23,8 +23,8 @@ ingredients:
   - { name: ванільний екстракт, qty: 2, unit: мл, note: "½ ч.л." }
   - { name: сіль, qty: 2, unit: г, note: "" }
 photo: img/harbuzovi-bulochky-z-korytseiu-ta-iohurtovym-kremom.jpg
-nutrition_per_serving: { kcal: 262, protein: 9.2, fat: 6.2, carbs: 42.0 }
-nutrition_per_100g: { kcal: 201, protein: 7.1, fat: 4.7, carbs: 32.3 }
+nutrition_per_serving: { kcal: 252, protein: 9.6, fat: 4.9, carbs: 42.0 }
+nutrition_per_100g: { kcal: 194, protein: 7.4, fat: 3.8, carbs: 32.3 }
 nutrition_status: повний
 status: спробувати
 rating: null

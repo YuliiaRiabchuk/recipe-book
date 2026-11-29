@@ -23,8 +23,8 @@ ingredients:
   - { name: перець, qty: null, unit: "", note: "за смаком" }
   - { name: кріп, qty: 5, unit: г, note: "" }
 photo: img/zapikanka-z-tuntsem-i-kartopleiu-v-vershkovo-smetannomu.jpg
-nutrition_per_serving: { kcal: 666, protein: 42.1, fat: 30.6, carbs: 58.6 }
-nutrition_per_100g: { kcal: 117, protein: 7.4, fat: 5.4, carbs: 10.3 }
+nutrition_per_serving: { kcal: 682, protein: 42.4, fat: 32.5, carbs: 57.8 }
+nutrition_per_100g: { kcal: 119, protein: 7.4, fat: 5.7, carbs: 10.1 }
 cooked_g_est: 572
 nutrition_status: повний
 status: спробувати

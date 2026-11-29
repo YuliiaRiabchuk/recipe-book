@@ -19,8 +19,8 @@ ingredients:
   - { name: темний шоколад, qty: 8, unit: г, note: "70%" }
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
 photo: img/zhytni-krispy-z-shokoladnym-syrnym-kremom-i-vyshneiu.jpg
-nutrition_per_serving: { kcal: 280, protein: 13.9, fat: 4.7, carbs: 50.1 }
-nutrition_per_100g: { kcal: 124, protein: 6.2, fat: 2.1, carbs: 22.3 }
+nutrition_per_serving: { kcal: 303, protein: 14.6, fat: 8.4, carbs: 47.2 }
+nutrition_per_100g: { kcal: 135, protein: 6.5, fat: 3.7, carbs: 21.0 }
 cooked_g_est: 225
 nutrition_status: повний
 status: спробувати

@@ -21,8 +21,8 @@ ingredients:
   - { name: пластівці чилі, qty: 0.2, unit: г, note: "" }
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
 photo: img/ohirkovi-roly-z-krabovym-miasom-ta-avokado.jpg
-nutrition_per_serving: { kcal: 248, protein: 23.9, fat: 11.2, carbs: 15.4 }
-nutrition_per_100g: { kcal: 67, protein: 6.4, fat: 3.0, carbs: 4.2 }
+nutrition_per_serving: { kcal: 256, protein: 13.3, fat: 12.0, carbs: 27.6 }
+nutrition_per_100g: { kcal: 69, protein: 3.6, fat: 3.2, carbs: 7.4 }
 cooked_g_est: 371
 nutrition_status: повний
 status: спробувати

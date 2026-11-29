@@ -17,8 +17,8 @@ ingredients:
   - { name: еритритол, qty: 60, unit: г, note: "" }
   - { name: ванільний екстракт, qty: 2, unit: мл, note: "" }
 photo: img/chyzkeik-niu-iork-fit.jpg
-nutrition_per_serving: { kcal: 207, protein: 6.5, fat: 18.8, carbs: 3.6 }
-nutrition_per_100g: { kcal: 259, protein: 8.1, fat: 23.4, carbs: 4.5 }
+nutrition_per_serving: { kcal: 81, protein: 9.0, fat: 3.7, carbs: 2.5 }
+nutrition_per_100g: { kcal: 101, protein: 11.2, fat: 4.6, carbs: 3.2 }
 cooked_g_est: 641
 nutrition_status: повний
 status: спробувати

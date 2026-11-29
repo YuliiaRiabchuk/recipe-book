@@ -25,7 +25,7 @@ ingredients:
 photo: img/tomatno-sochevychnyi-krem-sup-z-kurkoiu.jpg
 nutrition_per_serving: { kcal: 531, protein: 53.2, fat: 10.5, carbs: 57.8 }
 nutrition_per_100g: { kcal: 58, protein: 5.8, fat: 1.1, carbs: 6.3 }
-cooked_g_est: 914
+cooked_g_est: 922
 nutrition_status: повний
 status: спробувати
 rating: null

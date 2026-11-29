@@ -21,8 +21,8 @@ ingredients:
   - { name: сушений орегано, qty: 0.5, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/pecherytsi-farshyrovani-shpynatom-i-fetoiu.jpg
-nutrition_per_serving: { kcal: 281, protein: 20.8, fat: 17.1, carbs: 16.0 }
-nutrition_per_100g: { kcal: 81, protein: 6.0, fat: 4.9, carbs: 4.6 }
+nutrition_per_serving: { kcal: 280, protein: 19.7, fat: 17.9, carbs: 14.9 }
+nutrition_per_100g: { kcal: 80, protein: 5.6, fat: 5.1, carbs: 4.3 }
 cooked_g_est: 349
 nutrition_status: повний
 status: спробувати

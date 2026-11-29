@@ -19,10 +19,11 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/lavash-rulet-z-indychkoiu-ta-krem-syrom.jpg
-nutrition_per_serving: { kcal: 541, protein: 41.9, fat: 23.9, carbs: 42.5 }
-nutrition_per_100g: { kcal: 147, protein: 11.4, fat: 6.5, carbs: 11.5 }
-cooked_g_est: 368
+nutrition_per_serving: { kcal: 590, protein: 52.1, fat: 24.6, carbs: 42.5 }
+nutrition_per_100g: { kcal: 148, protein: 13.0, fat: 6.1, carbs: 10.6 }
+cooked_g_est: 400
 nutrition_status: повний
+nutrition_notes: ["філе індички: вага готового продукту, пораховано як 173 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15

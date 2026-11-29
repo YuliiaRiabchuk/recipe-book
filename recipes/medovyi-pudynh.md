@@ -17,8 +17,8 @@ ingredients:
   - { name: мед, qty: 15, unit: г, note: "" }
   - { name: мигдалеві пластівці, qty: 5, unit: г, note: "або волоський горіх" }
   - { name: насіння чіа, qty: 5, unit: г, note: "можна мак або льон" }
-nutrition_per_serving: { kcal: 272, protein: 10.1, fat: 8.3, carbs: 43.6 }
-nutrition_per_100g: { kcal: 121, protein: 4.5, fat: 3.7, carbs: 19.4 }
+nutrition_per_serving: { kcal: 253, protein: 10.9, fat: 5.9, carbs: 43.6 }
+nutrition_per_100g: { kcal: 112, protein: 4.8, fat: 2.6, carbs: 19.4 }
 cooked_g_est: 225
 nutrition_status: повний
 status: спробувати

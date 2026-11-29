@@ -17,8 +17,8 @@ ingredients:
   - { name: желатин, qty: 8, unit: г, note: "" }
   - { name: вода, qty: 40, unit: мл, note: "" }
 photo: img/chornychnyi-chyzkeik.jpg
-nutrition_per_serving: { kcal: 169, protein: 4.0, fat: 14.5, carbs: 7.1 }
-nutrition_per_100g: { kcal: 189, protein: 4.4, fat: 16.1, carbs: 8.0 }
+nutrition_per_serving: { kcal: 64, protein: 6.0, fat: 1.9, carbs: 6.2 }
+nutrition_per_100g: { kcal: 72, protein: 6.7, fat: 2.1, carbs: 7.0 }
 cooked_g_est: 538
 nutrition_status: повний
 status: спробувати

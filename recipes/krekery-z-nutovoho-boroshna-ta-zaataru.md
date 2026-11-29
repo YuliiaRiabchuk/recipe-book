@@ -19,9 +19,10 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
 photo: img/krekery-z-nutovoho-boroshna-ta-zaataru.jpg
 nutrition_per_serving: { kcal: 309, protein: 13.4, fat: 13.7, carbs: 33.2 }
-nutrition_per_100g: { kcal: 329, protein: 14.2, fat: 14.5, carbs: 35.3 }
-cooked_g_est: 94
+nutrition_per_100g: { kcal: 468, protein: 20.3, fat: 20.7, carbs: 50.3 }
+cooked_g_est: 66
 nutrition_status: повний
+nutrition_notes: ["хрумка випічка: вага готового — суха речовина інгредієнтів"]
 status: спробувати
 rating: null
 added: 2026-11-15

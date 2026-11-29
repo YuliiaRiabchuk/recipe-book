@@ -18,8 +18,8 @@ ingredients:
   - { name: псиліум, qty: 5, unit: г, note: "" }
   - { name: сіль, qty: 2, unit: г, note: "" }
 photo: img/vysokoproteinova-pitsa-osnova.jpg
-nutrition_per_serving: { kcal: 58, protein: 4.5, fat: 1.3, carbs: 7.0 }
-nutrition_per_100g: { kcal: 268, protein: 20.7, fat: 6.1, carbs: 32.2 }
+nutrition_per_serving: { kcal: 59, protein: 4.4, fat: 1.5, carbs: 7.0 }
+nutrition_per_100g: { kcal: 273, protein: 20.5, fat: 6.8, carbs: 32.2 }
 cooked_g_est: 173
 nutrition_status: повний
 status: спробувати

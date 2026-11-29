@@ -25,8 +25,8 @@ ingredients:
   - { name: зелень, qty: 5, unit: г, note: "" }
 photo: img/kroketky-z-chervonoi-sochevytsi-v-tomatnomu-sousi.jpg
 nutrition_per_serving: { kcal: 540, protein: 30.0, fat: 11.8, carbs: 84.4 }
-nutrition_per_100g: { kcal: 116, protein: 6.5, fat: 2.5, carbs: 18.1 }
-cooked_g_est: 465
+nutrition_per_100g: { kcal: 95, protein: 5.3, fat: 2.1, carbs: 14.8 }
+cooked_g_est: 570
 nutrition_status: повний
 status: спробувати
 rating: null

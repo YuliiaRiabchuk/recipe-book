@@ -22,8 +22,8 @@ ingredients:
   - { name: кунжут, qty: 5, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/nori-roly-z-omletom-shpynatom-i-morkvoiu.jpg
-nutrition_per_serving: { kcal: 281, protein: 22.7, fat: 14.8, carbs: 15.4 }
-nutrition_per_100g: { kcal: 89, protein: 7.2, fat: 4.7, carbs: 4.9 }
+nutrition_per_serving: { kcal: 278, protein: 20.9, fat: 16.2, carbs: 13.7 }
+nutrition_per_100g: { kcal: 88, protein: 6.6, fat: 5.1, carbs: 4.3 }
 cooked_g_est: 316
 nutrition_status: повний
 status: спробувати

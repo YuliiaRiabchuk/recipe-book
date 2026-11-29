@@ -20,8 +20,8 @@ ingredients:
   - { name: кріп, qty: 4, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/zhytni-krispy-z-kopchenym-lososem-ta-ohirkom.jpg
-nutrition_per_serving: { kcal: 258, protein: 23.1, fat: 4.0, carbs: 32.4 }
-nutrition_per_100g: { kcal: 100, protein: 8.9, fat: 1.6, carbs: 12.6 }
+nutrition_per_serving: { kcal: 254, protein: 21.0, fat: 5.5, carbs: 30.5 }
+nutrition_per_100g: { kcal: 99, protein: 8.1, fat: 2.1, carbs: 11.8 }
 cooked_g_est: 258
 nutrition_status: повний
 status: спробувати

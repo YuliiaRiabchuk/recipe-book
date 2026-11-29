@@ -25,8 +25,8 @@ ingredients:
   - { name: імбир, qty: 0.2, unit: г, note: "мелений" }
   - { name: сіль, qty: 1, unit: дрібка, note: "" }
 photo: img/morkviano-apelsynovi-mafiny-z-voloskymy-horikhamy.jpg
-nutrition_per_serving: { kcal: 460, protein: 17.6, fat: 21.9, carbs: 53.8 }
-nutrition_per_100g: { kcal: 217, protein: 8.3, fat: 10.3, carbs: 25.4 }
+nutrition_per_serving: { kcal: 450, protein: 18.0, fat: 20.7, carbs: 53.7 }
+nutrition_per_100g: { kcal: 212, protein: 8.5, fat: 9.7, carbs: 25.4 }
 cooked_g_est: 212
 nutrition_status: повний
 status: спробувати

@@ -26,8 +26,8 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/caesar-mcmuffin-z-kotletkoiu-z-indychky.jpg
-nutrition_per_serving: { kcal: 321, protein: 26.8, fat: 14.0, carbs: 23.8 }
-nutrition_per_100g: { kcal: 123, protein: 10.3, fat: 5.3, carbs: 9.1 }
+nutrition_per_serving: { kcal: 315, protein: 27.0, fat: 13.2, carbs: 23.7 }
+nutrition_per_100g: { kcal: 121, protein: 10.4, fat: 5.1, carbs: 9.1 }
 cooked_g_est: 261
 nutrition_status: повний
 nutrition_notes: ["фарш з індички: −20 % жиру (стікає)"]

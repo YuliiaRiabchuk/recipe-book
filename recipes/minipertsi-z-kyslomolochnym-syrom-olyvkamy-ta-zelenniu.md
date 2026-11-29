@@ -21,8 +21,8 @@ ingredients:
   - { name: сушений орегано, qty: 0.5, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/minipertsi-z-kyslomolochnym-syrom-olyvkamy-ta-zelenniu.jpg
-nutrition_per_serving: { kcal: 179, protein: 15.4, fat: 4.6, carbs: 21.6 }
-nutrition_per_100g: { kcal: 51, protein: 4.4, fat: 1.3, carbs: 6.1 }
+nutrition_per_serving: { kcal: 203, protein: 16.5, fat: 8.4, carbs: 18.0 }
+nutrition_per_100g: { kcal: 58, protein: 4.7, fat: 2.4, carbs: 5.1 }
 cooked_g_est: 352
 nutrition_status: повний
 status: спробувати

@@ -24,8 +24,8 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "для дукки, за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "для дукки, за смаком" }
 photo: img/solona-iohurtova-chashka-z-ohirkom-nutom-i-dukkoiu.jpg
-nutrition_per_serving: { kcal: 458, protein: 26.0, fat: 23.7, carbs: 39.4 }
-nutrition_per_100g: { kcal: 103, protein: 5.8, fat: 5.3, carbs: 8.8 }
+nutrition_per_serving: { kcal: 417, protein: 27.6, fat: 18.5, carbs: 39.4 }
+nutrition_per_100g: { kcal: 94, protein: 6.2, fat: 4.1, carbs: 8.8 }
 cooked_g_est: 446
 nutrition_status: повний
 status: спробувати

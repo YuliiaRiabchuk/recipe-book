@@ -19,8 +19,8 @@ ingredients:
   - { name: кориця, qty: 0.3, unit: г, note: "мелена" }
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
 photo: img/persyk-hryl-iz-iohurtovym-kremom-ta-voloskymy-horikhamy.jpg
-nutrition_per_serving: { kcal: 360, protein: 16.7, fat: 17.0, carbs: 41.1 }
-nutrition_per_100g: { kcal: 88, protein: 4.1, fat: 4.2, carbs: 10.0 }
+nutrition_per_serving: { kcal: 329, protein: 18.0, fat: 13.0, carbs: 41.0 }
+nutrition_per_100g: { kcal: 80, protein: 4.4, fat: 3.2, carbs: 10.0 }
 cooked_g_est: 410
 nutrition_status: повний
 status: спробувати

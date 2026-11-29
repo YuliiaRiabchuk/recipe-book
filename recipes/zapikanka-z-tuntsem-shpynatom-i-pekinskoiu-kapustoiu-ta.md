@@ -25,8 +25,8 @@ ingredients:
   - { name: сушений часник, qty: 1, unit: г, note: "" }
   - { name: сушений кріп, qty: 0.5, unit: г, note: "" }
 photo: img/zapikanka-z-tuntsem-shpynatom-i-pekinskoiu-kapustoiu-ta.jpg
-nutrition_per_serving: { kcal: 445, protein: 39.5, fat: 22.2, carbs: 23.6 }
-nutrition_per_100g: { kcal: 100, protein: 8.9, fat: 5.0, carbs: 5.3 }
+nutrition_per_serving: { kcal: 457, protein: 39.7, fat: 23.7, carbs: 22.9 }
+nutrition_per_100g: { kcal: 102, protein: 8.9, fat: 5.3, carbs: 5.1 }
 cooked_g_est: 446
 nutrition_status: повний
 status: спробувати

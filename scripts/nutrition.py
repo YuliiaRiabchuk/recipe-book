@@ -23,7 +23,7 @@ from recipe_lib import (
 )
 import cooking
 import usda_local
-from measures import MAP_FILE, WEIGHT_ONLY_UNITS, norm, to_grams
+from measures import MAP_FILE, WEIGHT_ONLY_UNITS, entry_for, norm, to_grams
 
 API = "https://api.nal.usda.gov/fdc/v1"
 DATA_TYPES = ["Foundation", "SR Legacy"]
@@ -179,13 +179,19 @@ def piece_from_portions(food_data):
 
 # ---------- розрахунок ----------
 
-def is_skipped(ing, mapping):
+# без кількості й без калорій для розрахунку: приправити, прикрасити, змастити
+OPTIONAL_RE = re.compile(r"за смаком|на смак|до смаку|за бажанням|по бажанню|за потреб|для подачі|до подачі|для прикрас|для посипа|"
+                         r"для декор|не обовʼязков|необовʼязков|опційн|для змащ|змастити|збризн|для смаж|для форми|для пари|для обкач|"
+                         r"для присип|для панір|для підпил|кілька (крапель|гілоч|листк)")
+# дрібниці, які без кількості розрахунок не псують, хоч самі й калорійні
+TRACE_NAMES = {"часник", "ванільний екстракт", "ванільна паста"}
+MIN_KCAL_WITHOUT_QTY = 80  # ккал/100 г: калорійніший продукт без кількості робить розрахунок неповним
+
+
+def is_skipped(ing, entry):
+    """Не рахується зовсім: сіль, спеції, вода та позначені ignore у словнику."""
     name = norm(ing["name"])
-    if ing["qty"] is None or "за смаком" in (ing.get("note") or "").lower():
-        return True
-    if name in SKIP_NAMES or (mapping.get(name) or {}).get("ignore"):
-        return True
-    return False
+    return name in SKIP_NAMES or bool((entry or {}).get("ignore")) or "за смаком" in (ing.get("note") or "").lower()
 
 
 def rounded(totals, div):
@@ -198,15 +204,27 @@ def compute(meta, mapping, key, pending):
     """→ (на порцію, статус, чого бракує, на 100 г, оцінена вага готової страви або None, поправки)."""
     rows, missing = [], []
     zero = dict.fromkeys(NUTRIENT_NUMBERS, 0.0)
+    adjusted = []
     for ing in meta["ingredients"]:
         name = norm(ing["name"])
-        if is_skipped(ing, mapping):
+        entry = entry_for(ing, mapping)
+        note = ing.get("note") or ""
+        if is_skipped(ing, entry):
             # вода, сіль тощо: калорій немає, але в супах і кашах вони дають вагу готової страви
             if ing["qty"] is not None and ing["unit"] in WEIGHT_ONLY_UNITS:
-                rows.append({"name": ing["name"], "note": ing.get("note") or "", "desc": "water" if name == "вода" else name,
-                             "grams": ing["qty"] * WEIGHT_ONLY_UNITS[ing["unit"]], "values": zero})
+                grams = ing["qty"] * WEIGHT_ONLY_UNITS[ing["unit"]]
+                is_water = name == "вода" or name.startswith("вода ")
+                rows.append({"name": ing["name"], "note": note, "desc": "water" if is_water else name,
+                             "grams": cooking.kept_water(grams, note) if is_water else grams, "values": zero})
             continue
-        entry = mapping.get(name)
+        if ing["qty"] is None:
+            # «зелень для подачі» можна не рахувати; «житній хліб, 2 скибки» без числа в qty — це дірка в розрахунку
+            if OPTIONAL_RE.search(note.lower()) or name in TRACE_NAMES:
+                continue
+            kcal = per_100g(food(entry["fdc_id"], key))["kcal"] if entry else None
+            if kcal is None or kcal >= MIN_KCAL_WITHOUT_QTY:
+                missing.append(f"{ing['name']} (немає кількості" + (f": «{note}»" if note else "") + ")")
+            continue
         if not entry:
             pending.setdefault(name, set()).add(meta["id"])
             missing.append(f"{ing['name']} (немає у словнику)")
@@ -216,6 +234,10 @@ def compute(meta, mapping, key, pending):
         if grams is None:
             missing.append(f"{ing['name']} ({reason})")
             continue
+        served = grams
+        grams, why = cooking.raw_equivalent(food_data.get("description", ""), ing["name"], note, grams)
+        if why:
+            adjusted.append(why)
         values = per_100g(food_data)
         # share: яка частка інгредієнта — цей продукт (закваска 100 % = половина борошна, решта вода)
         share = entry.get("share") or 1
@@ -224,12 +246,13 @@ def compute(meta, mapping, key, pending):
             gaps = ", ".join(k for k, v in values.items() if v is None)
             missing.append(f"{ing['name']} (у USDA немає: {gaps})")
             continue
-        rows.append({"name": ing["name"], "note": ing.get("note") or "", "desc": food_data.get("description", ""),
-                     "grams": grams, "values": values})
+        rows.append({"name": ing["name"], "note": note, "desc": food_data.get("description", ""),
+                     "grams": grams, "values": values, **({"served_g": served} if why else {})})
 
     if not any(r["values"] is not zero for r in rows):
         return {k: None for k in NUTRIENT_NUMBERS}, "немає", missing, {k: None for k in NUTRIENT_NUMBERS}, None, []
     totals, weight_est, notes = cooking.adjust(meta, rows)
+    notes = sorted(set(notes) | set(adjusted))
     weight = meta.get("cooked_g") or weight_est
     per = rounded(totals, meta["servings"])
     per100 = rounded(totals, weight / 100) if weight else {k: None for k in NUTRIENT_NUMBERS}

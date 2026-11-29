@@ -27,9 +27,9 @@ ingredients:
 photo: img/manho-tiramisu.jpg
 videos:
   - { title: "Відео рецепта в Instagram", url: "https://www.instagram.com/p/DX4vJTLMl-p/" }
-nutrition_per_serving: { kcal: 495, protein: 10.8, fat: 31.2, carbs: 45.2 }
-nutrition_per_100g: { kcal: 211, protein: 4.6, fat: 13.3, carbs: 19.3 }
-cooked_g_est: 1409
+nutrition_per_serving: { kcal: 491, protein: 12.2, fat: 30.5, carbs: 44.1 }
+nutrition_per_100g: { kcal: 209, protein: 5.2, fat: 13.0, carbs: 18.7 }
+cooked_g_est: 1412
 nutrition_status: повний
 status: спробувати
 rating: null

@@ -22,8 +22,8 @@ ingredients:
   - { name: перець, qty: null, unit: "", note: "за смаком" }
   - { name: італійські трави, qty: 2, unit: г, note: "" }
 photo: img/baklazhan-parmidzhana-lait-z-kurkoiu.jpg
-nutrition_per_serving: { kcal: 518, protein: 44.3, fat: 22.5, carbs: 39.1 }
-nutrition_per_100g: { kcal: 86, protein: 7.3, fat: 3.7, carbs: 6.5 }
+nutrition_per_serving: { kcal: 536, protein: 44.7, fat: 24.8, carbs: 38.1 }
+nutrition_per_100g: { kcal: 89, protein: 7.4, fat: 4.1, carbs: 6.3 }
 cooked_g_est: 605
 nutrition_status: повний
 status: спробувати

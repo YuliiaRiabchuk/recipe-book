@@ -21,10 +21,11 @@ ingredients:
   - { name: копчена паприка, qty: 0.25, unit: ч.л., note: "або мелений кумин, за бажанням" }
   - { name: зелень, qty: 5, unit: г, note: "5–10 г, петрушка або зелена цибуля, за бажанням" }
 photo: img/kinoa-z-avokado-ta-iaitsem.jpg
-nutrition_per_serving: { kcal: 680, protein: 24.9, fat: 28.1, carbs: 84.2 }
-nutrition_per_100g: { kcal: 136, protein: 5.0, fat: 5.6, carbs: 16.9 }
-cooked_g_est: 498
+nutrition_per_serving: { kcal: 385, protein: 13.6, fat: 23.2, carbs: 32.9 }
+nutrition_per_100g: { kcal: 149, protein: 5.3, fat: 9.0, carbs: 12.8 }
+cooked_g_est: 258
 nutrition_status: повний
+nutrition_notes: ["кіноа: вага готового продукту, пораховано як 40 г сухого"]
 status: спробувати
 rating: null
 added: 2026-11-15

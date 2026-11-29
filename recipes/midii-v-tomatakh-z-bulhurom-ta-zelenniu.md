@@ -28,8 +28,8 @@ ingredients:
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/midii-v-tomatakh-z-bulhurom-ta-zelenniu.jpg
 nutrition_per_serving: { kcal: 530, protein: 34.2, fat: 16.0, carbs: 67.2 }
-nutrition_per_100g: { kcal: 83, protein: 5.4, fat: 2.5, carbs: 10.6 }
-cooked_g_est: 636
+nutrition_per_100g: { kcal: 87, protein: 5.6, fat: 2.6, carbs: 11.1 }
+cooked_g_est: 606
 nutrition_status: повний
 status: спробувати
 rating: null

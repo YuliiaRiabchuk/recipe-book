@@ -15,8 +15,8 @@ ingredients:
   - { name: густий йогурт, qty: 200, unit: г, note: "3 %" }
   - { name: еритритол, qty: 40, unit: г, note: "" }
 photo: img/frozen-iohurt-polunychnyi.jpg
-nutrition_per_serving: { kcal: 55, protein: 3.9, fat: 2.1, carbs: 5.4 }
-nutrition_per_100g: { kcal: 56, protein: 4.0, fat: 2.2, carbs: 5.5 }
+nutrition_per_serving: { kcal: 45, protein: 4.3, fat: 0.9, carbs: 5.4 }
+nutrition_per_100g: { kcal: 46, protein: 4.4, fat: 0.9, carbs: 5.5 }
 cooked_g_est: 490
 nutrition_status: повний
 status: спробувати

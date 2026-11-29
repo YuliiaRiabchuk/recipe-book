@@ -25,8 +25,8 @@ ingredients:
   - { name: зелень, qty: 5, unit: г, note: "" }
   - { name: грецький йогурт, qty: 50, unit: г, note: "2%, ≈3 ст.л., опційно" }
 photo: img/hustyi-tomatnyi-sup-z-frykadelkamy.jpg
-nutrition_per_serving: { kcal: 570, protein: 51.3, fat: 23.6, carbs: 42.2 }
-nutrition_per_100g: { kcal: 68, protein: 6.2, fat: 2.8, carbs: 5.1 }
+nutrition_per_serving: { kcal: 558, protein: 51.7, fat: 22.1, carbs: 42.2 }
+nutrition_per_100g: { kcal: 67, protein: 6.2, fat: 2.7, carbs: 5.1 }
 cooked_g_est: 832
 nutrition_status: повний
 status: спробувати

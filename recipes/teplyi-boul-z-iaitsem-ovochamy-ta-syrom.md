@@ -21,10 +21,11 @@ ingredients:
   - { name: сушений базилік, qty: 0.25, unit: ч.л., note: "або орегано, за бажанням" }
   - { name: свіжа зелень, qty: 5, unit: г, note: "5–10 г, петрушка, базилік, за бажанням" }
 photo: img/teplyi-boul-z-iaitsem-ovochamy-ta-syrom.jpg
-nutrition_per_serving: { kcal: 678, protein: 21.9, fat: 19.5, carbs: 101.2 }
-nutrition_per_100g: { kcal: 131, protein: 4.2, fat: 3.8, carbs: 19.5 }
-cooked_g_est: 519
+nutrition_per_serving: { kcal: 397, protein: 16.4, fat: 19.0, carbs: 39.5 }
+nutrition_per_100g: { kcal: 131, protein: 5.4, fat: 6.3, carbs: 13.0 }
+cooked_g_est: 303
 nutrition_status: повний
+nutrition_notes: ["рис: вага готового продукту, пораховано як 43 г сухого"]
 status: спробувати
 rating: null
 added: 2026-11-15

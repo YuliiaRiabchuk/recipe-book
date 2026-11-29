@@ -21,8 +21,8 @@ ingredients:
   - { name: кріп, qty: 5, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/zhytni-krispy-z-oseledtsem-iablukom-i-kropovym-kremom.jpg
-nutrition_per_serving: { kcal: 298, protein: 19.9, fat: 9.4, carbs: 34.5 }
-nutrition_per_100g: { kcal: 109, protein: 7.3, fat: 3.5, carbs: 12.6 }
+nutrition_per_serving: { kcal: 288, protein: 20.2, fat: 8.2, carbs: 34.5 }
+nutrition_per_100g: { kcal: 106, protein: 7.4, fat: 3.0, carbs: 12.6 }
 cooked_g_est: 273
 nutrition_status: повний
 status: спробувати

@@ -31,8 +31,8 @@ ingredients:
   - { name: чилі, qty: null, unit: "", note: "за смаком" }
 photo: img/rankovyi-vietnamskyi-sup-ph-g.jpg
 nutrition_per_serving: { kcal: 506, protein: 41.4, fat: 8.3, carbs: 66.4 }
-nutrition_per_100g: { kcal: 55, protein: 4.5, fat: 0.9, carbs: 7.2 }
-cooked_g_est: 917
+nutrition_per_100g: { kcal: 61, protein: 5.0, fat: 1.0, carbs: 8.0 }
+cooked_g_est: 827
 nutrition_status: повний
 status: спробувати
 rating: null

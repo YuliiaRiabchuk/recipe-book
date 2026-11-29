@@ -26,8 +26,8 @@ ingredients:
   - { name: огірок, qty: 120, unit: г, note: "" }
   - { name: помідор, qty: 130, unit: г, note: "" }
 photo: img/nutovi-kotletky-falafel-lait-z-sousom-takhini-iohurt.jpg
-nutrition_per_serving: { kcal: 648, protein: 34.9, fat: 26.1, carbs: 73.3 }
-nutrition_per_100g: { kcal: 101, protein: 5.4, fat: 4.0, carbs: 11.4 }
+nutrition_per_serving: { kcal: 624, protein: 35.8, fat: 23.0, carbs: 73.3 }
+nutrition_per_100g: { kcal: 97, protein: 5.6, fat: 3.6, carbs: 11.4 }
 cooked_g_est: 644
 nutrition_status: повний
 status: спробувати

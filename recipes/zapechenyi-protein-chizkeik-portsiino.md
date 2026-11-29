@@ -16,8 +16,8 @@ ingredients:
   - { name: яйце, qty: 1, unit: шт, note: "" }
   - { name: ягоди, qty: 60, unit: г, note: "" }
 photo: img/zapechenyi-protein-chizkeik-portsiino.jpg
-nutrition_per_serving: { kcal: 352, protein: 51.1, fat: 6.2, carbs: 22.7 }
-nutrition_per_100g: { kcal: 115, protein: 16.7, fat: 2.0, carbs: 7.4 }
+nutrition_per_serving: { kcal: 404, protein: 52.7, fat: 14.2, carbs: 16.2 }
+nutrition_per_100g: { kcal: 132, protein: 17.2, fat: 4.6, carbs: 5.3 }
 cooked_g_est: 306
 nutrition_status: повний
 status: спробувати

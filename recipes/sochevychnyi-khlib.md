@@ -23,8 +23,8 @@ ingredients:
   - { name: кунжут, qty: 20, unit: г, note: "" }
 photo: img/sochevychnyi-khlib.jpg
 nutrition_per_serving: { kcal: 116, protein: 5.1, fat: 3.6, carbs: 15.9 }
-nutrition_per_100g: { kcal: 186, protein: 8.2, fat: 5.8, carbs: 25.7 }
-cooked_g_est: 868
+nutrition_per_100g: { kcal: 182, protein: 8.0, fat: 5.7, carbs: 25.0 }
+cooked_g_est: 891
 nutrition_status: повний
 status: спробувати
 rating: null

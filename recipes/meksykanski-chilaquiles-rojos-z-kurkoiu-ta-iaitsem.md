@@ -28,8 +28,8 @@ ingredients:
   - { name: чилі, qty: null, unit: "", note: "за смаком" }
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
 photo: img/meksykanski-chilaquiles-rojos-z-kurkoiu-ta-iaitsem.jpg
-nutrition_per_serving: { kcal: 334, protein: 25.5, fat: 13.0, carbs: 31.1 }
-nutrition_per_100g: { kcal: 84, protein: 6.4, fat: 3.3, carbs: 7.8 }
+nutrition_per_serving: { kcal: 328, protein: 25.8, fat: 12.2, carbs: 31.0 }
+nutrition_per_100g: { kcal: 82, protein: 6.5, fat: 3.1, carbs: 7.8 }
 cooked_g_est: 399
 nutrition_status: повний
 status: спробувати

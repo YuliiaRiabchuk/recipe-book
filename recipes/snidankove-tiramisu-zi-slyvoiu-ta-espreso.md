@@ -23,8 +23,8 @@ ingredients:
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
   - { name: кориця, qty: null, unit: "", note: "за смаком" }
 photo: img/snidankove-tiramisu-zi-slyvoiu-ta-espreso.jpg
-nutrition_per_serving: { kcal: 379, protein: 21.1, fat: 13.5, carbs: 47.3 }
-nutrition_per_100g: { kcal: 107, protein: 5.9, fat: 3.8, carbs: 13.4 }
+nutrition_per_serving: { kcal: 360, protein: 21.8, fat: 11.0, carbs: 47.3 }
+nutrition_per_100g: { kcal: 102, protein: 6.2, fat: 3.1, carbs: 13.3 }
 cooked_g_est: 354
 nutrition_status: повний
 status: спробувати

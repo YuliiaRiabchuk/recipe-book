@@ -20,10 +20,11 @@ ingredients:
   - { name: зелень, qty: 10, unit: г, note: "" }
   - { name: чорний перець, qty: 1, unit: г, note: "" }
 photo: img/nimetskyi-snidanok-light.jpg
-nutrition_per_serving: { kcal: 425, protein: 31.0, fat: 14.6, carbs: 42.8 }
-nutrition_per_100g: { kcal: 115, protein: 8.4, fat: 3.9, carbs: 11.5 }
+nutrition_per_serving: { kcal: 459, protein: 38.1, fat: 15.1, carbs: 42.9 }
+nutrition_per_100g: { kcal: 124, protein: 10.3, fat: 4.1, carbs: 11.6 }
 cooked_g_est: 371
 nutrition_status: повний
+nutrition_notes: ["філе індички: вага готового продукту, пораховано як 120 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15

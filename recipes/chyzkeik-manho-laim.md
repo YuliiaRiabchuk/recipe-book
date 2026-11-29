@@ -18,8 +18,8 @@ ingredients:
   - { name: желатин, qty: 8, unit: г, note: "" }
   - { name: вода, qty: 40, unit: мл, note: "" }
 photo: img/chyzkeik-manho-laim.jpg
-nutrition_per_serving: { kcal: 176, protein: 4.1, fat: 14.5, carbs: 8.8 }
-nutrition_per_100g: { kcal: 174, protein: 4.0, fat: 14.3, carbs: 8.7 }
+nutrition_per_serving: { kcal: 71, protein: 6.1, fat: 2.0, carbs: 7.9 }
+nutrition_per_100g: { kcal: 70, protein: 6.0, fat: 1.9, carbs: 7.8 }
 cooked_g_est: 608
 nutrition_status: повний
 status: спробувати

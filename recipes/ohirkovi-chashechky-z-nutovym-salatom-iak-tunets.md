@@ -18,14 +18,14 @@ ingredients:
   - { name: грецький йогурт, qty: 35, unit: г, note: "2%" }
   - { name: діжонська гірчиця, qty: 4, unit: г, note: "" }
   - { name: лимонний сік, qty: 6, unit: г, note: "" }
-  - { name: лист норі, qty: null, unit: "", note: "0.25 шт." }
+  - { name: лист норі, qty: 0.25, unit: шт, note: "0.25 шт." }
   - { name: кріп, qty: 4, unit: г, note: "" }
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/ohirkovi-chashechky-z-nutovym-salatom-iak-tunets.jpg
-nutrition_per_serving: { kcal: 280, protein: 15.9, fat: 5.4, carbs: 45.6 }
-nutrition_per_100g: { kcal: 65, protein: 3.7, fat: 1.2, carbs: 10.5 }
-cooked_g_est: 434
+nutrition_per_serving: { kcal: 272, protein: 16.2, fat: 4.3, carbs: 45.6 }
+nutrition_per_100g: { kcal: 62, protein: 3.7, fat: 1.0, carbs: 10.5 }
+cooked_g_est: 435
 nutrition_status: повний
 status: спробувати
 rating: null

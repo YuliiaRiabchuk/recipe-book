@@ -26,8 +26,8 @@ ingredients:
   - { name: копчена паприка, qty: 0.5, unit: г, note: "для трикутників" }
   - { name: сіль, qty: null, unit: "", note: "для трикутників, за смаком" }
 photo: img/syrnyi-huakamole-z-domashnimy-kukurudzianymy-trykutnykamy.jpg
-nutrition_per_serving: { kcal: 378, protein: 16.1, fat: 16.9, carbs: 44.9 }
-nutrition_per_100g: { kcal: 121, protein: 5.2, fat: 5.4, carbs: 14.3 }
+nutrition_per_serving: { kcal: 404, protein: 16.9, fat: 20.9, carbs: 41.6 }
+nutrition_per_100g: { kcal: 129, protein: 5.4, fat: 6.7, carbs: 13.3 }
 cooked_g_est: 313
 nutrition_status: повний
 status: спробувати

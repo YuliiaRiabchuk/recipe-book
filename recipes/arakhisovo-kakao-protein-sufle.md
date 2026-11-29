@@ -13,14 +13,14 @@ time: { prep: null, cook: 20 }
 ingredients:
   - { name: протеїн, qty: 20, unit: г, note: "" }
   - { name: какао-порошок, qty: 10, unit: г, note: "" }
-  - { name: яєчний білок, qty: null, unit: "", note: "2 шт." }
+  - { name: яєчний білок, qty: 2, unit: шт, note: "2 шт." }
   - { name: йогурт густий, qty: 40, unit: г, note: "3 %" }
   - { name: арахісова паста, qty: 15, unit: г, note: "" }
   - { name: підсолоджувач, qty: null, unit: "", note: "за смаком" }
 photo: img/arakhisovo-kakao-protein-sufle.jpg
-nutrition_per_serving: { kcal: 212, protein: 24.9, fat: 10.2, carbs: 12.0 }
-nutrition_per_100g: { kcal: 279, protein: 32.8, fat: 13.4, carbs: 15.7 }
-cooked_g_est: 76
+nutrition_per_serving: { kcal: 246, protein: 32.1, fat: 10.3, carbs: 12.4 }
+nutrition_per_100g: { kcal: 181, protein: 23.6, fat: 7.5, carbs: 9.2 }
+cooked_g_est: 136
 nutrition_status: повний
 status: спробувати
 rating: null

@@ -27,8 +27,8 @@ ingredients:
   - { name: часник, qty: 1, unit: г, note: "для соусу" }
   - { name: сіль, qty: null, unit: "", note: "за смаком, для соусу" }
 photo: img/minikiufta-z-ialovychyny-z-miatnym-iohurtom.jpg
-nutrition_per_serving: { kcal: 326, protein: 32.7, fat: 17.0, carbs: 10.1 }
-nutrition_per_100g: { kcal: 124, protein: 12.4, fat: 6.5, carbs: 3.8 }
+nutrition_per_serving: { kcal: 312, protein: 33.2, fat: 15.2, carbs: 10.0 }
+nutrition_per_100g: { kcal: 119, protein: 12.6, fat: 5.8, carbs: 3.8 }
 cooked_g_est: 263
 nutrition_status: повний
 nutrition_notes: ["яловичий фарш: −20 % жиру (стікає)"]

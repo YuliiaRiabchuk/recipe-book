@@ -17,8 +17,8 @@ ingredients:
   - { name: ягоди, qty: 60, unit: г, note: "для соусу" }
   - { name: ванілін, qty: 1, unit: дрібка, note: "" }
 photo: img/syrnyky-kulky-na-shpazhtsi.jpg
-nutrition_per_serving: { kcal: 398, protein: 32.9, fat: 8.3, carbs: 47.9 }
-nutrition_per_100g: { kcal: 126, protein: 10.5, fat: 2.6, carbs: 15.2 }
+nutrition_per_serving: { kcal: 450, protein: 34.5, fat: 16.4, carbs: 41.4 }
+nutrition_per_100g: { kcal: 143, protein: 11.0, fat: 5.2, carbs: 13.1 }
 cooked_g_est: 315
 nutrition_status: повний
 status: спробувати

@@ -24,8 +24,8 @@ ingredients:
   - { name: перець, qty: null, unit: "", note: "за смаком" }
   - { name: італійські трави, qty: 2, unit: г, note: "" }
 photo: img/zapikanka-z-kabachkom-i-kurkoiu-seredzemnomorska.jpg
-nutrition_per_serving: { kcal: 587, protein: 49.2, fat: 31.7, carbs: 28.2 }
-nutrition_per_100g: { kcal: 92, protein: 7.7, fat: 4.9, carbs: 4.4 }
+nutrition_per_serving: { kcal: 602, protein: 49.5, fat: 33.6, carbs: 27.3 }
+nutrition_per_100g: { kcal: 94, protein: 7.7, fat: 5.2, carbs: 4.3 }
 cooked_g_est: 641
 nutrition_status: повний
 status: спробувати

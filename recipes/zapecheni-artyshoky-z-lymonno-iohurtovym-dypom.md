@@ -25,8 +25,8 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/zapecheni-artyshoky-z-lymonno-iohurtovym-dypom.jpg
-nutrition_per_serving: { kcal: 398, protein: 23.0, fat: 15.5, carbs: 45.4 }
-nutrition_per_100g: { kcal: 118, protein: 6.9, fat: 4.6, carbs: 13.5 }
+nutrition_per_serving: { kcal: 381, protein: 23.7, fat: 13.4, carbs: 45.4 }
+nutrition_per_100g: { kcal: 113, protein: 7.0, fat: 4.0, carbs: 13.5 }
 cooked_g_est: 336
 nutrition_status: повний
 status: спробувати

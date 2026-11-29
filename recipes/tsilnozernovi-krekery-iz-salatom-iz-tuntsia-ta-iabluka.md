@@ -22,8 +22,8 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/tsilnozernovi-krekery-iz-salatom-iz-tuntsia-ta-iabluka.jpg
-nutrition_per_serving: { kcal: 306, protein: 25.4, fat: 8.1, carbs: 36.1 }
-nutrition_per_100g: { kcal: 114, protein: 9.5, fat: 3.0, carbs: 13.4 }
+nutrition_per_serving: { kcal: 297, protein: 25.8, fat: 6.9, carbs: 36.0 }
+nutrition_per_100g: { kcal: 110, protein: 9.6, fat: 2.6, carbs: 13.4 }
 cooked_g_est: 269
 nutrition_status: повний
 status: спробувати

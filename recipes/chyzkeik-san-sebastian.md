@@ -21,8 +21,8 @@ photo: img/chyzkeik-san-sebastian.jpg
 form_cm: 18
 videos:
   - { title: "Урок 13. Чизкейк Сан-Себастьян: золотава скоринка і ніжна текстура", file: "sources/telegram/chizkeik-intensyv/video_files/IMG_9440.MOV", url: "https://drive.google.com/file/d/189tlfYK4vOHCDVrmwvN3N06GFACchH0R/view" }
-nutrition_per_serving: { kcal: 259, protein: 5.4, fat: 19.9, carbs: 15.6 }
-nutrition_per_100g: { kcal: 311, protein: 6.5, fat: 23.9, carbs: 18.7 }
+nutrition_per_serving: { kcal: 302, protein: 5.3, fat: 25.0, carbs: 15.2 }
+nutrition_per_100g: { kcal: 363, protein: 6.4, fat: 30.0, carbs: 18.3 }
 nutrition_status: повний
 status: спробувати
 rating: null

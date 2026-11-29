@@ -20,10 +20,11 @@ ingredients:
   - { name: сіль, qty: 2, unit: г, note: "" }
   - { name: чорний перець, qty: 1, unit: г, note: "" }
 photo: img/hrechka-z-iaitsiamy-ta-ovochamy.jpg
-nutrition_per_serving: { kcal: 778, protein: 34.1, fat: 17.4, carbs: 132.9 }
-nutrition_per_100g: { kcal: 89, protein: 3.9, fat: 2.0, carbs: 15.1 }
-cooked_g_est: 878
+nutrition_per_serving: { kcal: 409, protein: 21.6, fat: 14.5, carbs: 52.9 }
+nutrition_per_100g: { kcal: 73, protein: 3.9, fat: 2.6, carbs: 9.5 }
+cooked_g_est: 558
 nutrition_status: повний
+nutrition_notes: ["гречка: вага готового продукту, пораховано як 53 г сухого"]
 status: спробувати
 rating: null
 added: 2026-11-15

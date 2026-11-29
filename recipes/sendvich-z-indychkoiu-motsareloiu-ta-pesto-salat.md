@@ -22,10 +22,11 @@ ingredients:
   - { name: чорний перець, qty: 0.5, unit: г, note: "" }
   - { name: орегано, qty: 0.5, unit: г, note: "" }
 photo: img/sendvich-z-indychkoiu-motsareloiu-ta-pesto-salat.jpg
-nutrition_per_serving: { kcal: 535, protein: 48.6, fat: 18.3, carbs: 45.4 }
-nutrition_per_100g: { kcal: 101, protein: 9.1, fat: 3.4, carbs: 8.5 }
-cooked_g_est: 532
+nutrition_per_serving: { kcal: 577, protein: 57.3, fat: 18.9, carbs: 45.4 }
+nutrition_per_100g: { kcal: 103, protein: 10.2, fat: 3.4, carbs: 8.1 }
+cooked_g_est: 559
 nutrition_status: повний
+nutrition_notes: ["філе індички: вага готового продукту, пораховано як 147 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15

@@ -24,8 +24,8 @@ ingredients:
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
   - { name: сіль, qty: 1, unit: дрібка, note: "" }
 photo: img/minipyrohy-z-hrusheiu-ta-myhdalem.jpg
-nutrition_per_serving: { kcal: 605, protein: 24.4, fat: 29.7, carbs: 67.3 }
-nutrition_per_100g: { kcal: 238, protein: 9.6, fat: 11.7, carbs: 26.5 }
+nutrition_per_serving: { kcal: 596, protein: 24.8, fat: 28.6, carbs: 67.2 }
+nutrition_per_100g: { kcal: 235, protein: 9.7, fat: 11.3, carbs: 26.5 }
 cooked_g_est: 254
 nutrition_status: повний
 status: спробувати

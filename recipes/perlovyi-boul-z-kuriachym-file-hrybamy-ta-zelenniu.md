@@ -29,8 +29,8 @@ ingredients:
   - { name: чебрець, qty: 0.5, unit: г, note: "або орегано" }
 photo: img/perlovyi-boul-z-kuriachym-file-hrybamy-ta-zelenniu.jpg
 nutrition_per_serving: { kcal: 527, protein: 52.8, fat: 14.0, carbs: 51.5 }
-nutrition_per_100g: { kcal: 52, protein: 5.2, fat: 1.4, carbs: 5.1 }
-cooked_g_est: 1017
+nutrition_per_100g: { kcal: 62, protein: 6.2, fat: 1.6, carbs: 6.0 }
+cooked_g_est: 856
 nutrition_status: повний
 status: спробувати
 rating: null

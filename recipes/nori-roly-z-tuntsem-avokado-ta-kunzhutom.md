@@ -22,8 +22,8 @@ ingredients:
   - { name: зелена цибуля, qty: 5, unit: г, note: "" }
   - { name: пластівці чилі, qty: null, unit: "", note: "за смаком" }
 photo: img/nori-roly-z-tuntsem-avokado-ta-kunzhutom.jpg
-nutrition_per_serving: { kcal: 286, protein: 26.4, fat: 16.1, carbs: 13.1 }
-nutrition_per_100g: { kcal: 92, protein: 8.5, fat: 5.2, carbs: 4.2 }
+nutrition_per_serving: { kcal: 278, protein: 26.7, fat: 15.0, carbs: 13.0 }
+nutrition_per_100g: { kcal: 89, protein: 8.6, fat: 4.8, carbs: 4.2 }
 cooked_g_est: 312
 nutrition_status: повний
 status: спробувати

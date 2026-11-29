@@ -18,8 +18,8 @@ ingredients:
   - { name: желатин, qty: 8, unit: г, note: "" }
   - { name: вода, qty: 40, unit: мл, note: "" }
 photo: img/chyzkeik-vanil-iahody.jpg
-nutrition_per_serving: { kcal: 193, protein: 4.5, fat: 17.4, carbs: 5.8 }
-nutrition_per_100g: { kcal: 215, protein: 5.0, fat: 19.3, carbs: 6.4 }
+nutrition_per_serving: { kcal: 67, protein: 7.0, fat: 2.3, carbs: 4.7 }
+nutrition_per_100g: { kcal: 75, protein: 7.8, fat: 2.6, carbs: 5.2 }
 cooked_g_est: 540
 nutrition_status: повний
 status: спробувати

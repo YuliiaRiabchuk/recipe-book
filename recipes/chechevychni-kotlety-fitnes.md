@@ -28,8 +28,8 @@ ingredients:
   - { name: часник, qty: 2, unit: г, note: "" }
 photo: img/chechevychni-kotlety-fitnes.jpg
 nutrition_per_serving: { kcal: 673, protein: 39.5, fat: 18.6, carbs: 92.3 }
-nutrition_per_100g: { kcal: 104, protein: 6.1, fat: 2.9, carbs: 14.3 }
-cooked_g_est: 645
+nutrition_per_100g: { kcal: 88, protein: 5.2, fat: 2.4, carbs: 12.1 }
+cooked_g_est: 765
 nutrition_status: повний
 status: спробувати
 rating: null

@@ -23,8 +23,8 @@ ingredients:
 photo: img/harbuzovyi-khlib.jpg
 related: [pshenychna-zakvaska-100-volohosti, dodatkovi-inhredienty, metody-vypikannia]
 nutrition_per_serving: { kcal: 1464, protein: 38.1, fat: 21.2, carbs: 275.4 }
-nutrition_per_100g: { kcal: 246, protein: 6.4, fat: 3.6, carbs: 46.3 }
-cooked_g_est: 1190
+nutrition_per_100g: { kcal: 250, protein: 6.5, fat: 3.6, carbs: 47.0 }
+cooked_g_est: 1172
 nutrition_status: повний
 status: спробувати
 rating: null

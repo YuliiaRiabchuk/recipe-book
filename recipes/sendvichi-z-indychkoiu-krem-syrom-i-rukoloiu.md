@@ -19,10 +19,11 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/sendvichi-z-indychkoiu-krem-syrom-i-rukoloiu.jpg
-nutrition_per_serving: { kcal: 575, protein: 41.6, fat: 30.1, carbs: 34.5 }
-nutrition_per_100g: { kcal: 225, protein: 16.3, fat: 11.8, carbs: 13.5 }
-cooked_g_est: 255
+nutrition_per_serving: { kcal: 620, protein: 51.0, fat: 30.7, carbs: 34.5 }
+nutrition_per_100g: { kcal: 218, protein: 17.9, fat: 10.8, carbs: 12.1 }
+cooked_g_est: 285
 nutrition_status: повний
+nutrition_notes: ["філе індички: вага готового продукту, пораховано як 160 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15

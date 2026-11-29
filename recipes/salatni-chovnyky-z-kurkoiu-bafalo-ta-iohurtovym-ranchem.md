@@ -27,8 +27,8 @@ ingredients:
   - { name: зелена цибуля, qty: 5, unit: г, note: "для ранчу" }
   - { name: сушений часник, qty: 0.3, unit: г, note: "для ранчу" }
 photo: img/salatni-chovnyky-z-kurkoiu-bafalo-ta-iohurtovym-ranchem.jpg
-nutrition_per_serving: { kcal: 310, protein: 36.7, fat: 10.0, carbs: 18.1 }
-nutrition_per_100g: { kcal: 82, protein: 9.7, fat: 2.6, carbs: 4.8 }
+nutrition_per_serving: { kcal: 296, protein: 37.3, fat: 8.2, carbs: 18.1 }
+nutrition_per_100g: { kcal: 78, protein: 9.8, fat: 2.1, carbs: 4.8 }
 cooked_g_est: 380
 nutrition_status: повний
 status: спробувати

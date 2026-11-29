@@ -28,8 +28,8 @@ ingredients:
   - { name: часник, qty: 1, unit: г, note: "для соусу" }
   - { name: сіль, qty: null, unit: "", note: "за смаком, для соусу" }
 photo: img/shpazhky-z-falafelem-ohirkom-i-tomatamy.jpg
-nutrition_per_serving: { kcal: 443, protein: 22.6, fat: 13.3, carbs: 62.4 }
-nutrition_per_100g: { kcal: 95, protein: 4.8, fat: 2.8, carbs: 13.3 }
+nutrition_per_serving: { kcal: 428, protein: 23.1, fat: 11.4, carbs: 62.4 }
+nutrition_per_100g: { kcal: 91, protein: 4.9, fat: 2.4, carbs: 13.3 }
 cooked_g_est: 468
 nutrition_status: повний
 status: спробувати

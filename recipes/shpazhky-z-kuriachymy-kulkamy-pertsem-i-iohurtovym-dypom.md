@@ -27,8 +27,8 @@ ingredients:
   - { name: діжонська гірчиця, qty: 3, unit: г, note: "для дипу" }
   - { name: сіль, qty: null, unit: "", note: "за смаком, для дипу" }
 photo: img/shpazhky-z-kuriachymy-kulkamy-pertsem-i-iohurtovym-dypom.jpg
-nutrition_per_serving: { kcal: 316, protein: 39.8, fat: 9.8, carbs: 19.1 }
-nutrition_per_100g: { kcal: 104, protein: 13.2, fat: 3.2, carbs: 6.3 }
+nutrition_per_serving: { kcal: 302, protein: 40.4, fat: 7.9, carbs: 19.1 }
+nutrition_per_100g: { kcal: 100, protein: 13.3, fat: 2.6, carbs: 6.3 }
 cooked_g_est: 303
 nutrition_status: повний
 status: спробувати

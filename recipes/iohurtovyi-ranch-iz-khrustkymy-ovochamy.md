@@ -25,8 +25,8 @@ ingredients:
   - { name: солодкий перець, qty: 90, unit: г, note: "" }
   - { name: стебла селери, qty: 70, unit: г, note: "" }
 photo: img/iohurtovyi-ranch-iz-khrustkymy-ovochamy.jpg
-nutrition_per_serving: { kcal: 241, protein: 17.0, fat: 8.5, carbs: 27.7 }
-nutrition_per_100g: { kcal: 46, protein: 3.2, fat: 1.6, carbs: 5.3 }
+nutrition_per_serving: { kcal: 205, protein: 18.4, fat: 3.9, carbs: 27.6 }
+nutrition_per_100g: { kcal: 39, protein: 3.5, fat: 0.7, carbs: 5.2 }
 cooked_g_est: 527
 nutrition_status: повний
 status: спробувати

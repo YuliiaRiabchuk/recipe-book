@@ -20,8 +20,8 @@ ingredients:
   - { name: лимонний сік, qty: 4, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/krekery-z-rostbifom-i-hirchychnym-kremom.jpg
-nutrition_per_serving: { kcal: 268, protein: 26.5, fat: 7.4, carbs: 24.4 }
-nutrition_per_100g: { kcal: 115, protein: 11.4, fat: 3.2, carbs: 10.5 }
+nutrition_per_serving: { kcal: 264, protein: 24.5, fat: 8.9, carbs: 22.5 }
+nutrition_per_100g: { kcal: 113, protein: 10.5, fat: 3.8, carbs: 9.7 }
 cooked_g_est: 233
 nutrition_status: повний
 status: спробувати

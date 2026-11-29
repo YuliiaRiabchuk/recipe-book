@@ -22,8 +22,8 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/farshyrovani-iaitsia-z-avokado-ta-zelenniu.jpg
-nutrition_per_serving: { kcal: 248, protein: 15.7, fat: 18.0, carbs: 6.9 }
-nutrition_per_100g: { kcal: 133, protein: 8.4, fat: 9.7, carbs: 3.7 }
+nutrition_per_serving: { kcal: 243, protein: 15.9, fat: 17.4, carbs: 6.9 }
+nutrition_per_100g: { kcal: 131, protein: 8.5, fat: 9.3, carbs: 3.7 }
 cooked_g_est: 186
 nutrition_status: повний
 status: спробувати

@@ -24,8 +24,8 @@ ingredients:
   - { name: мед, qty: 4, unit: г, note: "для соусу" }
   - { name: лимонний сік, qty: 5, unit: г, note: "для соусу" }
 photo: img/shpazhky-z-indychkoiu-vynohradom-i-seleroiu.jpg
-nutrition_per_serving: { kcal: 323, protein: 37.1, fat: 8.1, carbs: 26.4 }
-nutrition_per_100g: { kcal: 98, protein: 11.3, fat: 2.5, carbs: 8.0 }
+nutrition_per_serving: { kcal: 309, protein: 37.6, fat: 6.4, carbs: 26.4 }
+nutrition_per_100g: { kcal: 94, protein: 11.4, fat: 1.9, carbs: 8.0 }
 cooked_g_est: 329
 nutrition_status: повний
 status: спробувати

@@ -25,8 +25,8 @@ ingredients:
   - { name: цибуля, qty: null, unit: "", note: "свіжа, трішки, за бажанням" }
 related: [sous-tsezar]
 nutrition_per_serving: { kcal: 434, protein: 41.0, fat: 10.9, carbs: 44.1 }
-nutrition_per_100g: { kcal: 130, protein: 12.3, fat: 3.3, carbs: 13.3 }
-cooked_g_est: 333
+nutrition_per_100g: { kcal: 122, protein: 11.5, fat: 3.1, carbs: 12.4 }
+cooked_g_est: 356
 nutrition_status: повний
 status: спробувати
 rating: null

@@ -21,8 +21,8 @@ ingredients:
   - { name: кунжут, qty: 3, unit: г, note: "" }
   - { name: зелена цибуля, qty: 5, unit: г, note: "" }
 photo: img/nori-roly-z-tuntsem-ohirkom-ta-avokado.jpg
-nutrition_per_serving: { kcal: 201, protein: 21.8, fat: 10.1, carbs: 8.6 }
-nutrition_per_100g: { kcal: 86, protein: 9.3, fat: 4.3, carbs: 3.7 }
+nutrition_per_serving: { kcal: 196, protein: 22.0, fat: 9.4, carbs: 8.6 }
+nutrition_per_100g: { kcal: 84, protein: 9.4, fat: 4.0, carbs: 3.7 }
 cooked_g_est: 235
 nutrition_status: повний
 status: спробувати

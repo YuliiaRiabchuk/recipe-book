@@ -23,8 +23,8 @@ ingredients:
   - { name: сіль, qty: 3, unit: г, note: "" }
   - { name: перець чорний, qty: 1, unit: г, note: "" }
 photo: img/kinoa-z-nutom-i-takhini-seredzemnomorskyi-boul.jpg
-nutrition_per_serving: { kcal: 785, protein: 36.4, fat: 25.1, carbs: 110.6 }
-nutrition_per_100g: { kcal: 91, protein: 4.2, fat: 2.9, carbs: 12.8 }
+nutrition_per_serving: { kcal: 805, protein: 35.6, fat: 27.6, carbs: 110.7 }
+nutrition_per_100g: { kcal: 93, protein: 4.1, fat: 3.2, carbs: 12.8 }
 cooked_g_est: 866
 nutrition_status: повний
 status: спробувати

@@ -16,8 +16,8 @@ ingredients:
   - { name: какао-порошок, qty: 10, unit: г, note: "" }
   - { name: підсолоджувач, qty: 5, unit: г, note: "за бажанням" }
 photo: img/shokoladnyi-miakkeik-u-chashtsi.jpg
-nutrition_per_serving: { kcal: 131, protein: 13.2, fat: 7.1, carbs: 8.1 }
-nutrition_per_100g: { kcal: 126, protein: 12.7, fat: 6.8, carbs: 7.8 }
+nutrition_per_serving: { kcal: 143, protein: 12.7, fat: 8.6, carbs: 8.1 }
+nutrition_per_100g: { kcal: 137, protein: 12.3, fat: 8.3, carbs: 7.8 }
 cooked_g_est: 104
 nutrition_status: повний
 status: спробувати

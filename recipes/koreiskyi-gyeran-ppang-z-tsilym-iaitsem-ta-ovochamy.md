@@ -28,8 +28,8 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/koreiskyi-gyeran-ppang-z-tsilym-iaitsem-ta-ovochamy.jpg
-nutrition_per_serving: { kcal: 348, protein: 24.3, fat: 13.8, carbs: 33.0 }
-nutrition_per_100g: { kcal: 122, protein: 8.5, fat: 4.8, carbs: 11.6 }
+nutrition_per_serving: { kcal: 341, protein: 24.6, fat: 12.9, carbs: 33.0 }
+nutrition_per_100g: { kcal: 120, protein: 8.6, fat: 4.5, carbs: 11.6 }
 cooked_g_est: 285
 nutrition_status: повний
 status: спробувати

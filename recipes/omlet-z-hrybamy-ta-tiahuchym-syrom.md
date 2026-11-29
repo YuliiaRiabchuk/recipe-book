@@ -24,8 +24,8 @@ ingredients:
   - { name: лимонний сік, qty: 0.5, unit: ч.л., note: "або бальзамічний крем, за бажанням" }
   - { name: соєвий соус, qty: 0.5, unit: ч.л., note: "за бажанням, можна замість частини солі" }
 photo: img/omlet-z-hrybamy-ta-tiahuchym-syrom.jpg
-nutrition_per_serving: { kcal: 426, protein: 33.3, fat: 28.9, carbs: 9.0 }
-nutrition_per_100g: { kcal: 131, protein: 10.3, fat: 8.9, carbs: 2.8 }
+nutrition_per_serving: { kcal: 450, protein: 33.8, fat: 31.9, carbs: 7.6 }
+nutrition_per_100g: { kcal: 139, protein: 10.4, fat: 9.8, carbs: 2.3 }
 cooked_g_est: 325
 nutrition_status: повний
 status: спробувати

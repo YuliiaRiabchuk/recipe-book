@@ -20,8 +20,8 @@ ingredients:
   - { name: перець, qty: null, unit: "", note: "за смаком" }
   - { name: кріп, qty: null, unit: "", note: "за смаком" }
 photo: img/sendvich-svizhist-z-redysom-i-zelenniu.jpg
-nutrition_per_serving: { kcal: 271, protein: 23.5, fat: 2.6, carbs: 38.3 }
-nutrition_per_100g: { kcal: 99, protein: 8.6, fat: 1.0, carbs: 14.0 }
+nutrition_per_serving: { kcal: 310, protein: 24.7, fat: 8.6, carbs: 33.4 }
+nutrition_per_100g: { kcal: 113, protein: 9.0, fat: 3.2, carbs: 12.2 }
 cooked_g_est: 273
 nutrition_status: повний
 status: спробувати

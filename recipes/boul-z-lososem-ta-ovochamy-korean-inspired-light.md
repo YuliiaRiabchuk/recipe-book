@@ -20,10 +20,11 @@ ingredients:
   - { name: лимонний сік, qty: 5, unit: г, note: "" }
   - { name: кунжут, qty: 5, unit: г, note: "" }
 photo: img/boul-z-lososem-ta-ovochamy-korean-inspired-light.jpg
-nutrition_per_serving: { kcal: 853, protein: 37.2, fat: 27.1, carbs: 114.3 }
-nutrition_per_100g: { kcal: 120, protein: 5.2, fat: 3.8, carbs: 16.0 }
-cooked_g_est: 712
+nutrition_per_serving: { kcal: 571, protein: 31.7, fat: 26.6, carbs: 52.6 }
+nutrition_per_100g: { kcal: 115, protein: 6.4, fat: 5.4, carbs: 10.6 }
+cooked_g_est: 496
 nutrition_status: повний
+nutrition_notes: ["рис: вага готового продукту, пораховано як 43 г сухого"]
 status: спробувати
 rating: null
 added: 2026-11-15

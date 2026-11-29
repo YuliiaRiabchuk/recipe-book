@@ -31,8 +31,8 @@ form_cm: 18
 videos:
   - { title: "Урок 23, перше відео. Основа з готового печива", file: "sources/telegram/chizkeik-intensyv/video_files/IMG_1136.MP4", url: "https://drive.google.com/file/d/1IS2XiOtRpPUPw7WNxov7awhmdD3Bb7y4/view" }
   - { title: "Урок 23, друге відео. Печиво для основи самостійно", file: "sources/telegram/chizkeik-intensyv/video_files/IMG_1137.MP4", url: "https://drive.google.com/file/d/1JaWOqME4Iu8u2H_tiP1AKFbR4pdQ14AW/view" }
-nutrition_per_serving: { kcal: 397, protein: 6.6, fat: 26.8, carbs: 33.4 }
-nutrition_per_100g: { kcal: 476, protein: 7.9, fat: 32.1, carbs: 40.1 }
+nutrition_per_serving: { kcal: 418, protein: 6.6, fat: 29.2, carbs: 33.2 }
+nutrition_per_100g: { kcal: 501, protein: 7.9, fat: 35.1, carbs: 39.9 }
 nutrition_status: повний
 status: спробувати
 rating: null

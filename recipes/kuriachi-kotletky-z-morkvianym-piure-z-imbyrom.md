@@ -24,8 +24,8 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком, для пюре" }
   - { name: грецький йогурт, qty: 40, unit: г, note: "2%, ≈2–3 ст.л., опційно" }
 photo: img/kuriachi-kotletky-z-morkvianym-piure-z-imbyrom.jpg
-nutrition_per_serving: { kcal: 502, protein: 54.5, fat: 16.4, carbs: 36.6 }
-nutrition_per_100g: { kcal: 104, protein: 11.3, fat: 3.4, carbs: 7.6 }
+nutrition_per_serving: { kcal: 493, protein: 54.9, fat: 15.2, carbs: 36.6 }
+nutrition_per_100g: { kcal: 102, protein: 11.3, fat: 3.1, carbs: 7.6 }
 cooked_g_est: 484
 nutrition_status: повний
 status: спробувати

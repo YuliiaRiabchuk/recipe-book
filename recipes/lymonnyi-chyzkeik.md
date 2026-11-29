@@ -18,8 +18,8 @@ ingredients:
   - { name: желатин, qty: 8, unit: г, note: "" }
   - { name: вода, qty: 40, unit: мл, note: "" }
 photo: img/lymonnyi-chyzkeik.jpg
-nutrition_per_serving: { kcal: 152, protein: 3.7, fat: 14.4, carbs: 2.8 }
-nutrition_per_100g: { kcal: 244, protein: 6.0, fat: 23.0, carbs: 4.5 }
+nutrition_per_serving: { kcal: 47, protein: 5.8, fat: 1.8, carbs: 1.9 }
+nutrition_per_100g: { kcal: 75, protein: 9.3, fat: 2.9, carbs: 3.0 }
 cooked_g_est: 374
 nutrition_status: повний
 status: спробувати

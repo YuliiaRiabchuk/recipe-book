@@ -26,8 +26,8 @@ ingredients:
   - { name: перець, qty: null, unit: "", note: "або чилі; за смаком" }
 photo: img/funchoza-z-tofu-ta-ovochamy-u-soievo-arakhisovomu-sousi-lait.jpg
 nutrition_per_serving: { kcal: 652, protein: 37.2, fat: 27.8, carbs: 73.2 }
-nutrition_per_100g: { kcal: 117, protein: 6.7, fat: 5.0, carbs: 13.2 }
-cooked_g_est: 555
+nutrition_per_100g: { kcal: 100, protein: 5.7, fat: 4.2, carbs: 11.2 }
+cooked_g_est: 654
 nutrition_status: повний
 status: спробувати
 rating: null

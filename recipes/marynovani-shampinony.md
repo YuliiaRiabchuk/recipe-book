@@ -21,11 +21,10 @@ ingredients:
   - { name: перець чорний, qty: null, unit: "", note: "за смаком" }
   - { name: кріп, qty: 10, unit: г, note: "свіжий" }
 photo: img/marynovani-shampinony.jpg
-nutrition_per_serving: { kcal: 178, protein: 16.5, fat: 6.9, carbs: 21.7 }
-nutrition_per_100g: { kcal: 36, protein: 3.3, fat: 1.4, carbs: 4.4 }
-cooked_g_est: 498
+nutrition_per_serving: { kcal: 310, protein: 16.5, fat: 21.9, carbs: 21.7 }
+nutrition_per_100g: { kcal: 60, protein: 3.2, fat: 4.3, carbs: 4.2 }
+cooked_g_est: 514
 nutrition_status: повний
-nutrition_notes: ["оливкова олія: у розсолі, враховано 25 %"]
 status: спробувати
 rating: null
 added: 2026-10-16

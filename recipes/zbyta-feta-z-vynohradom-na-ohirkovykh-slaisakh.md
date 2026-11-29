@@ -21,8 +21,8 @@ ingredients:
   - { name: лимонна цедра, qty: 0.5, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/zbyta-feta-z-vynohradom-na-ohirkovykh-slaisakh.jpg
-nutrition_per_serving: { kcal: 388, protein: 16.6, fat: 21.7, carbs: 35.6 }
-nutrition_per_100g: { kcal: 95, protein: 4.1, fat: 5.3, carbs: 8.7 }
+nutrition_per_serving: { kcal: 377, protein: 17.1, fat: 20.4, carbs: 35.6 }
+nutrition_per_100g: { kcal: 92, protein: 4.2, fat: 5.0, carbs: 8.7 }
 cooked_g_est: 408
 nutrition_status: повний
 status: спробувати

@@ -24,8 +24,8 @@ ingredients:
   - { name: лимонний сік, qty: 6, unit: г, note: "для соусу" }
   - { name: сіль, qty: null, unit: "", note: "за смаком, для соусу" }
 photo: img/oladky-iz-zelenoho-horoshku-ta-fety-z-miatnym-sousom.jpg
-nutrition_per_serving: { kcal: 438, protein: 25.8, fat: 20.6, carbs: 39.2 }
-nutrition_per_100g: { kcal: 138, protein: 8.2, fat: 6.5, carbs: 12.4 }
+nutrition_per_serving: { kcal: 423, protein: 26.4, fat: 18.8, carbs: 39.2 }
+nutrition_per_100g: { kcal: 134, protein: 8.4, fat: 5.9, carbs: 12.4 }
 cooked_g_est: 316
 nutrition_status: повний
 status: спробувати

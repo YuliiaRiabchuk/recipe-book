@@ -19,9 +19,10 @@ ingredients:
   - { name: оливкова олія, qty: 20, unit: мл, note: "" }
 photo: img/myhdalno-kokosova-hranola.jpg
 nutrition_per_serving: { kcal: 332, protein: 9.7, fat: 19.5, carbs: 33.2 }
-nutrition_per_100g: { kcal: 477, protein: 13.9, fat: 27.9, carbs: 47.7 }
-cooked_g_est: 418
+nutrition_per_100g: { kcal: 506, protein: 14.8, fat: 29.6, carbs: 50.6 }
+cooked_g_est: 394
 nutrition_status: повний
+nutrition_notes: ["хрумка випічка: вага готового — суха речовина інгредієнтів"]
 status: спробувати
 rating: null
 added: 2026-11-15

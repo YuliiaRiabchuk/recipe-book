@@ -20,8 +20,8 @@ ingredients:
   - { name: сіль, qty: 1, unit: г, note: "" }
   - { name: білий перець, qty: null, unit: "", note: "до смаку" }
 photo: img/tamaho-sando-iaponskyi-sendvich.jpg
-nutrition_per_serving: { kcal: 575, protein: 30.2, fat: 30.8, carbs: 42.3 }
-nutrition_per_100g: { kcal: 199, protein: 10.5, fat: 10.6, carbs: 14.6 }
+nutrition_per_serving: { kcal: 565, protein: 30.6, fat: 29.5, carbs: 42.3 }
+nutrition_per_100g: { kcal: 196, protein: 10.6, fat: 10.2, carbs: 14.6 }
 cooked_g_est: 289
 nutrition_status: повний
 status: спробувати

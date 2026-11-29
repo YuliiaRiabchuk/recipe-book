@@ -11,7 +11,7 @@ tags: [перекус, з-рибою, без-випікання, високоб�
 servings: 1
 time: { prep: null, cook: 20 }
 ingredients:
-  - { name: рисовий папір, qty: null, unit: "", note: "4 листи" }
+  - { name: рисовий папір, qty: 4, unit: шт, note: "4 листи" }
   - { name: лосось, qty: 100, unit: г, note: "слабосолений" }
   - { name: авокадо, qty: 75, unit: г, note: "" }
   - { name: огірок, qty: 90, unit: г, note: "" }
@@ -25,9 +25,9 @@ ingredients:
   - { name: мед, qty: 3, unit: г, note: "для соусу" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/sprinh-roly-z-lososem-avokado-ta-ohirkom.jpg
-nutrition_per_serving: { kcal: 436, protein: 28.8, fat: 27.6, carbs: 21.2 }
-nutrition_per_100g: { kcal: 102, protein: 6.7, fat: 6.5, carbs: 5.0 }
-cooked_g_est: 428
+nutrition_per_serving: { kcal: 553, protein: 31.5, fat: 26.1, carbs: 50.1 }
+nutrition_per_100g: { kcal: 119, protein: 6.8, fat: 5.6, carbs: 10.8 }
+cooked_g_est: 464
 nutrition_status: повний
 status: спробувати
 rating: null

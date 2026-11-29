@@ -21,8 +21,8 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/ohirkovi-slaisy-z-iaiechnym-salatom-i-shnit-tsybuleiu.jpg
-nutrition_per_serving: { kcal: 209, protein: 17.2, fat: 11.6, carbs: 9.4 }
-nutrition_per_100g: { kcal: 64, protein: 5.2, fat: 3.5, carbs: 2.9 }
+nutrition_per_serving: { kcal: 201, protein: 17.6, fat: 10.6, carbs: 9.4 }
+nutrition_per_100g: { kcal: 61, protein: 5.3, fat: 3.2, carbs: 2.9 }
 cooked_g_est: 329
 nutrition_status: повний
 status: спробувати

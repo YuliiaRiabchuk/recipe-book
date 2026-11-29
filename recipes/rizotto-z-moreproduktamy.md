@@ -23,8 +23,8 @@ ingredients:
   - { name: петрушка, qty: null, unit: "", note: "свіжа, для подачі" }
   - { name: лимон, qty: null, unit: "", note: "шматочок для смаку й прикраси" }
 nutrition_per_serving: { kcal: 537, protein: 25.9, fat: 25.7, carbs: 49.5 }
-nutrition_per_100g: { kcal: 149, protein: 7.2, fat: 7.2, carbs: 13.7 }
-cooked_g_est: 360
+nutrition_per_100g: { kcal: 159, protein: 7.7, fat: 7.6, carbs: 14.7 }
+cooked_g_est: 337
 nutrition_status: повний
 status: спробувати
 rating: null

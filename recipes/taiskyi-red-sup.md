@@ -24,8 +24,8 @@ ingredients:
   - { name: орегано, qty: null, unit: "", note: "" }
   - { name: лайм, qty: 0.25, unit: шт, note: "сік" }
 nutrition_per_serving: { kcal: 458, protein: 30.3, fat: 12.7, carbs: 54.5 }
-nutrition_per_100g: { kcal: 165, protein: 10.9, fat: 4.6, carbs: 19.6 }
-cooked_g_est: 278
+nutrition_per_100g: { kcal: 124, protein: 8.2, fat: 3.4, carbs: 14.8 }
+cooked_g_est: 368
 nutrition_status: повний
 status: спробувати
 rating: null

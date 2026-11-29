@@ -23,8 +23,8 @@ ingredients:
   - { name: перець чорний, qty: 2, unit: г, note: "мелений, 0,5 ч.л." }
   - { name: орегано, qty: 3, unit: г, note: "сушений, 1 ч.л." }
 photo: img/lazania-bez-tista.jpg
-nutrition_per_serving: { kcal: 1430, protein: 132.7, fat: 74.0, carbs: 64.3 }
-nutrition_per_100g: { kcal: 119, protein: 11.1, fat: 6.2, carbs: 5.4 }
+nutrition_per_serving: { kcal: 1521, protein: 134.5, fat: 85.5, carbs: 59.3 }
+nutrition_per_100g: { kcal: 127, protein: 11.2, fat: 7.1, carbs: 4.9 }
 nutrition_status: повний
 nutrition_notes: ["яловичий фарш: −20 % жиру (стікає)"]
 status: спробувати

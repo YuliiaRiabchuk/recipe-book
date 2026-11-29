@@ -19,8 +19,8 @@ ingredients:
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
   - { name: сіль, qty: 1, unit: дрібка, note: "" }
 photo: img/shokoladno-syrni-fadzh-kvadraty.jpg
-nutrition_per_serving: { kcal: 482, protein: 25.1, fat: 25.5, carbs: 45.0 }
-nutrition_per_100g: { kcal: 208, protein: 10.8, fat: 11.0, carbs: 19.4 }
+nutrition_per_serving: { kcal: 523, protein: 26.4, fat: 31.9, carbs: 39.8 }
+nutrition_per_100g: { kcal: 225, protein: 11.4, fat: 13.8, carbs: 17.1 }
 cooked_g_est: 232
 nutrition_status: повний
 status: спробувати

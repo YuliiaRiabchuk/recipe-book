@@ -21,8 +21,8 @@ ingredients:
   - { name: вода, qty: 10, unit: г, note: "" }
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
 photo: img/syrna-chashka-chornyi-lis-bez-vypikannia.jpg
-nutrition_per_serving: { kcal: 328, protein: 23.1, fat: 8.7, carbs: 44.9 }
-nutrition_per_100g: { kcal: 93, protein: 6.5, fat: 2.5, carbs: 12.7 }
+nutrition_per_serving: { kcal: 356, protein: 24.7, fat: 13.4, carbs: 40.0 }
+nutrition_per_100g: { kcal: 101, protein: 7.0, fat: 3.8, carbs: 11.3 }
 cooked_g_est: 354
 nutrition_status: повний
 status: спробувати

@@ -27,8 +27,8 @@ ingredients:
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/krevetky-z-ovochamy-ta-rysovoiu-lokshynoiu-v-tomatno.jpg
 nutrition_per_serving: { kcal: 560, protein: 52.0, fat: 10.2, carbs: 70.8 }
-nutrition_per_100g: { kcal: 52, protein: 4.9, fat: 0.9, carbs: 6.6 }
-cooked_g_est: 1072
+nutrition_per_100g: { kcal: 81, protein: 7.6, fat: 1.5, carbs: 10.3 }
+cooked_g_est: 688
 nutrition_status: повний
 status: спробувати
 rating: null

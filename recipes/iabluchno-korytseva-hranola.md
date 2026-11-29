@@ -19,9 +19,10 @@ ingredients:
   - { name: оливкова олія, qty: 20, unit: мл, note: "" }
 photo: img/iabluchno-korytseva-hranola.jpg
 nutrition_per_serving: { kcal: 195, protein: 5.0, fat: 6.3, carbs: 30.8 }
-nutrition_per_100g: { kcal: 343, protein: 8.8, fat: 11.1, carbs: 54.3 }
-cooked_g_est: 341
+nutrition_per_100g: { kcal: 435, protein: 11.1, fat: 14.0, carbs: 68.8 }
+cooked_g_est: 269
 nutrition_status: повний
+nutrition_notes: ["хрумка випічка: вага готового — суха речовина інгредієнтів"]
 status: спробувати
 rating: null
 added: 2026-11-15

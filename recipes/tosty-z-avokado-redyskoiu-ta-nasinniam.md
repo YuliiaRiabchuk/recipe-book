@@ -21,8 +21,8 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/tosty-z-avokado-redyskoiu-ta-nasinniam.jpg
-nutrition_per_serving: { kcal: 403, protein: 19.4, fat: 18.4, carbs: 44.0 }
-nutrition_per_100g: { kcal: 142, protein: 6.8, fat: 6.5, carbs: 15.5 }
+nutrition_per_serving: { kcal: 419, protein: 19.8, fat: 20.8, carbs: 42.1 }
+nutrition_per_100g: { kcal: 147, protein: 7.0, fat: 7.3, carbs: 14.8 }
 cooked_g_est: 284
 nutrition_status: повний
 status: спробувати

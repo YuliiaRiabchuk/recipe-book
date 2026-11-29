@@ -11,7 +11,7 @@ tags: [перекус, з-птицею, на-сковороді, високоб�
 servings: 1
 time: { prep: null, cook: 30 }
 ingredients:
-  - { name: рисовий папір, qty: null, unit: "", note: "3 листи" }
+  - { name: рисовий папір, qty: 3, unit: шт, note: "3 листи" }
   - { name: куряче філе, qty: 100, unit: г, note: "" }
   - { name: манго, qty: 70, unit: г, note: "" }
   - { name: огірок, qty: 60, unit: г, note: "" }
@@ -27,10 +27,11 @@ ingredients:
   - { name: солодкий чилі-соус, qty: 10, unit: г, note: "для соусу" }
   - { name: сік лайма, qty: 4, unit: г, note: "для соусу" }
 photo: img/miniroly-z-rysovoho-paperu-z-kurkoiu-ta-manho.jpg
-nutrition_per_serving: { kcal: 427, protein: 28.5, fat: 7.8, carbs: 60.1 }
-nutrition_per_100g: { kcal: 92, protein: 6.2, fat: 1.7, carbs: 13.0 }
-cooked_g_est: 462
+nutrition_per_serving: { kcal: 420, protein: 28.4, fat: 7.8, carbs: 58.6 }
+nutrition_per_100g: { kcal: 92, protein: 6.2, fat: 1.7, carbs: 12.8 }
+cooked_g_est: 457
 nutrition_status: повний
+nutrition_notes: ["рисова локшина: вага готового продукту, пораховано як 16 г сухого"]
 status: спробувати
 rating: null
 added: 2026-11-15

@@ -42,7 +42,65 @@ VEG = re.compile(r"vegetable|squash|pumpkin|carrot|onion|cabbage|broccoli|caulif
                  r"zucchini|eggplant|beet|spinach|mushroom|celery|leek|garlic|bean, snap|peas, green|corn, sweet|asparagus")
 LIQUID = re.compile(r"^(water|beverages|milk|cream|broth|soup|stock)|\bbroth\b|\bstock\b|milk, |^cream, ")
 FRYING_NOTE = re.compile(r"смаж|сковор|змаст|для форми|обсмаж", re.I)
-BRINE_DROP = re.compile(r"sugar|honey|vinegar|\boil\b|syrup")
+# у розсолі лишаються цукор, мед і оцет; олія в маринованих грибах чи оселедці — заправка, її їдять
+BRINE_DROP = re.compile(r"sugar|honey|vinegar|syrup")
+# назва чи примітка інгредієнта каже, що вага дана вже готового продукту
+PRECOOKED = re.compile(r"варен|відварен|готов|запечен|приготован")
+RAW_WORD = re.compile(r"\bсир(ий|а|е|і|ого|ої)\b")
+# вода, яку зливають: у вагу страви не йде
+DRAINED = re.compile(r"для (локшини|пасти|макарон|варіння|бланшування|замочування|пари)")
+# хрумке й сухе: після випікання лишається майже сама суха речовина
+CRISP = re.compile(r"крекер|гранол|чипс|кріспи|хлібц|меренг|безе|кластер")
+CRISP_MOISTURE = 0.05
+
+
+def grain_factor(desc):
+    """Скільки разів суха крупа, паста чи бобові важчають після варіння; None — це не суха крупа."""
+    d = (desc or "").lower()
+    if not DRY_HINT.search(d) or COOKED_HINT.search(d) or "sprouted" in d:
+        return None
+    return next((f for pat, f in GRAIN_YIELD if re.search(pat, d)), None)
+
+
+def meat_factor(desc):
+    """Яка частка ваги лишається від сирого мʼяса, птиці чи риби після готування; None — це не сире мʼясо."""
+    d = (desc or "").lower()
+    if "raw" not in d:
+        return None
+    return next((f for pat, f in MEAT if re.search(pat, d)), None)
+
+
+def is_precooked(name, note):
+    """Вага в рецепті — вже готового продукту: «рис, відварений». «Сире або запечене» і «слабосолений або запечений» — ні."""
+    first = f"{name} {(note or '').split(' або ')[0]}".lower()
+    return bool(PRECOOKED.search(first)) and not RAW_WORD.search(first)
+
+
+def raw_equivalent(desc, name, note, grams):
+    """Готовий продукт, який у словнику записано сирим або сухим → (вага в сирому вигляді, пояснення) або (grams, None).
+
+    «Гречка 150 г, варена» — це 50 г сухої; «філе індички 120 г, готове» — 160 г сирого.
+    """
+    if not is_precooked(name, note):
+        return grams, None
+    f = grain_factor(desc)
+    if f:
+        return grams / f, f"{name}: вага готового продукту, пораховано як {round(grams / f)} г сухого"
+    f = meat_factor(desc)
+    if f:
+        return grams / f, f"{name}: вага готового продукту, пораховано як {round(grams / f)} г сирого"
+    return grams, None
+
+
+def kept_water(grams, note):
+    """Скільки води лишається в страві: воду «для локшини», «для варіння», «для пари» зливають."""
+    note = (note or "").lower()
+    if not DRAINED.search(note):
+        return grams
+    parts = re.findall(r"(\d+(?:[.,]\d+)?)\s*(?:мл|г)\s+(для [а-яіїєґʼ]+|на [а-яіїєґʼ]+|у [а-яіїєґʼ]+|в [а-яіїєґʼ]+)", note)
+    if not parts:
+        return 0.0
+    return min(grams, sum(float(n.replace(",", ".")) for n, what in parts if not DRAINED.search(what)))
 
 
 def method(meta):
@@ -73,11 +131,9 @@ def adjust(meta, rows):
     solids = sum(r["grams"] for r in rows if not OIL.search(r["desc"].lower()) and not LIQUID.search(r["desc"].lower()))
     grain_absorb = 0.0
     for r in rows:
-        d = r["desc"].lower()
-        for pat, f in GRAIN_YIELD:
-            if re.search(pat, d) and DRY_HINT.search(d) and not COOKED_HINT.search(d) and m != "raw":
-                grain_absorb += r["grams"] * (f - 1)
-                break
+        f = grain_factor(r["desc"])
+        if f and m != "raw" and "served_g" not in r:
+            grain_absorb += r["grams"] * (f - 1)
 
     for r in rows:
         d, g, v = r["desc"].lower(), r["grams"], dict(r["values"])
@@ -107,12 +163,24 @@ def adjust(meta, rows):
             totals["fat"] -= drip
             totals["kcal"] -= drip * 9
             notes.append(f"{r['name']}: −20 % жиру (стікає)")
-        weight += yield_weight(d, g_weight, m)
+        # продукт, який поклали вже готовим, важить стільки, скільки написано в рецепті
+        weight += r["served_g"] if "served_g" in r else yield_weight(d, g_weight, m)
 
     # вода на варіння круп/пасти: замінюється на воду, яку вони вбирають
     water = sum(r["grams"] for r in rows if r["desc"].lower().startswith("water"))
     if grain_absorb:
         weight += grain_absorb - min(water, grain_absorb) * (0.7 if m == "cooked" else 0.9)
+    if m != "raw" and CRISP.search(meta.get("title", "").lower()):
+        # крекери, гранола, хлібці власного випікання: вода випаровується майже вся, лишається суха речовина.
+        # Не стосується страв НА готових крекерах і овочевих чипсів: там тісто не з сухих продуктів.
+        solid = lambda r: sum(r["values"][k] for k in ("protein", "fat", "carbs")) / 100
+        food_rows = [r for r in rows if any(r["values"].values())]
+        ready_made = any(CRISP.search(r["name"].lower()) for r in rows)
+        dry_share = sum(r["grams"] for r in food_rows if solid(r) >= 0.6) / (sum(r["grams"] for r in food_rows) or 1)
+        if not ready_made and dry_share >= 0.5:
+            other = sum(r["grams"] for r in rows if not any(r["values"].values()) and not r["desc"].lower().startswith("water"))
+            weight = (sum(r["grams"] * solid(r) for r in food_rows) + other) / (1 - CRISP_MOISTURE)
+            notes.append("хрумка випічка: вага готового — суха речовина інгредієнтів")
     return totals, round(weight), sorted(set(notes))
 
 
@@ -126,12 +194,15 @@ def yield_weight(d, g, m):
     for pat, f in MEAT:
         if re.search(pat, d) and "raw" in d:
             return g * f
-    for pat, f in GRAIN_YIELD:
-        if re.search(pat, d) and DRY_HINT.search(d) and not COOKED_HINT.search(d):
-            return g  # набрану воду додає adjust() через grain_absorb
+    if grain_factor(d):
+        return g  # набрану воду додає adjust() через grain_absorb
     if VEG.search(d) and "raw" in d:
         return g * (0.95 if m == "soup" else 0.85)
     return g
+
+
+# назва чи примітка інгредієнта каже, що продукт уже готовий: вага не змінюється
+ALREADY_COOKED = re.compile(r"варен|відварен|готов|запечен|консерв|у власному соку|солон|солен|копчен|вʼялен")
 
 
 # назва чи примітка інгредієнта каже, що продукт уже готовий: вага не змінюється
@@ -144,15 +215,12 @@ def plate_weight(desc, name, note, grams):
     Ті самі коефіцієнти виходу, що й для ваги готової страви: суха крупа, паста й бобові набирають воду,
     сире мʼясо, птиця й риба втрачають вагу. desc — назва продукту USDA зі словника.
     """
-    d = (desc or "").lower()
-    if ALREADY_COOKED.search(f"{name} {note}".lower()) or COOKED_HINT.search(d):
+    if ALREADY_COOKED.search(f"{name} {note}".lower()) or COOKED_HINT.search((desc or "").lower()):
         return grams, ""
-    if DRY_HINT.search(d):
-        for pat, f in GRAIN_YIELD:
-            if re.search(pat, d):
-                return grams * f, "після варіння"
-    if "raw" in d:
-        for pat, f in MEAT:
-            if re.search(pat, d):
-                return grams * f, "після готування"
+    f = grain_factor(desc)
+    if f:
+        return grams * f, "після варіння"
+    f = meat_factor(desc)
+    if f:
+        return grams * f, "після готування"
     return grams, ""

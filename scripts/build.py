@@ -14,7 +14,7 @@ from recipe_lib import (
 )
 
 import cooking
-from measures import grams, is_home, load_map, load_products, norm, product_of
+from measures import entry_for, grams, is_home, load_map, load_products, norm, product_of
 
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 TAG_RE = re.compile(r"^[a-zа-яіїєґʼ'0-9]+(-[a-zа-яіїєґʼ'0-9]+)*$")
@@ -262,7 +262,7 @@ def page_ingredient(ing, mapping, products):
     g = grams(ing, mapping)
     if g:
         out["grams"] = js_round(g, 1)
-        entry = mapping.get(norm(ing["name"])) or {}
+        entry = entry_for(ing, mapping) or {}
         cooked, how = cooking.plate_weight(entry.get("fdc_name"), ing["name"], ing.get("note") or "", g)
         if how:
             out["plate_grams"], out["plate_how"] = js_round(cooked, 1), how

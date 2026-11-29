@@ -18,8 +18,8 @@ ingredients:
   - { name: какао, qty: 2, unit: г, note: "" }
   - { name: кориця, qty: 0.3, unit: г, note: "" }
 photo: img/krekery-z-arakhisovoiu-pastoiu-bananom-i-kakao.jpg
-nutrition_per_serving: { kcal: 384, protein: 12.8, fat: 18.7, carbs: 48.4 }
-nutrition_per_100g: { kcal: 205, protein: 6.9, fat: 10.0, carbs: 25.9 }
+nutrition_per_serving: { kcal: 375, protein: 13.2, fat: 17.6, carbs: 48.3 }
+nutrition_per_100g: { kcal: 201, protein: 7.0, fat: 9.4, carbs: 25.9 }
 cooked_g_est: 187
 nutrition_status: повний
 status: спробувати

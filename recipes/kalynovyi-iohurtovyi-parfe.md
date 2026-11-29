@@ -16,8 +16,8 @@ ingredients:
   - { name: вівсяні пластівці, qty: 20, unit: г, note: "" }
   - { name: мед, qty: 5, unit: г, note: "" }
 photo: img/kalynovyi-iohurtovyi-parfe.jpg
-nutrition_per_serving: { kcal: 255, protein: 16.3, fat: 8.9, carbs: 28.4 }
-nutrition_per_100g: { kcal: 131, protein: 8.4, fat: 4.6, carbs: 14.6 }
+nutrition_per_serving: { kcal: 219, protein: 17.8, fat: 4.2, carbs: 28.4 }
+nutrition_per_100g: { kcal: 113, protein: 9.2, fat: 2.2, carbs: 14.6 }
 cooked_g_est: 194
 nutrition_status: повний
 status: спробувати

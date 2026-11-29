@@ -26,8 +26,8 @@ ingredients:
   - { name: кріп, qty: 5, unit: г, note: "" }
   - { name: лимонний сік, qty: 5, unit: г, note: "1 ч.л." }
 photo: img/ovochevi-kotletky-try-kolory-z-fetoiu-ta-iohurtovym-dypom.jpg
-nutrition_per_serving: { kcal: 466, protein: 26.2, fat: 23.3, carbs: 41.3 }
-nutrition_per_100g: { kcal: 82, protein: 4.6, fat: 4.1, carbs: 7.3 }
+nutrition_per_serving: { kcal: 442, protein: 27.2, fat: 20.2, carbs: 41.3 }
+nutrition_per_100g: { kcal: 78, protein: 4.8, fat: 3.6, carbs: 7.3 }
 cooked_g_est: 569
 nutrition_status: повний
 status: спробувати

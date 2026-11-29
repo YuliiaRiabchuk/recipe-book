@@ -30,8 +30,8 @@ ingredients:
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/ialovychyna-v-tomatakh-z-sochevytseiu-ta-zelenniu.jpg
 nutrition_per_serving: { kcal: 643, protein: 56.3, fat: 21.2, carbs: 62.1 }
-nutrition_per_100g: { kcal: 128, protein: 11.2, fat: 4.2, carbs: 12.4 }
-cooked_g_est: 502
+nutrition_per_100g: { kcal: 109, protein: 9.5, fat: 3.6, carbs: 10.5 }
+cooked_g_est: 592
 nutrition_status: повний
 status: спробувати
 rating: null

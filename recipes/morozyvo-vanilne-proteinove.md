@@ -16,8 +16,8 @@ ingredients:
   - { name: еритритол, qty: 40, unit: г, note: "" }
   - { name: ванільний екстракт, qty: 2, unit: мл, note: "" }
 photo: img/morozyvo-vanilne-proteinove.jpg
-nutrition_per_serving: { kcal: 94, protein: 13.2, fat: 3.2, carbs: 3.1 }
-nutrition_per_100g: { kcal: 120, protein: 16.9, fat: 4.0, carbs: 3.9 }
+nutrition_per_serving: { kcal: 80, protein: 13.8, fat: 1.3, carbs: 3.0 }
+nutrition_per_100g: { kcal: 102, protein: 17.6, fat: 1.7, carbs: 3.9 }
 cooked_g_est: 392
 nutrition_status: повний
 status: спробувати

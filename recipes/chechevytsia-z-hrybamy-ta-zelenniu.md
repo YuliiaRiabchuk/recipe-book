@@ -25,8 +25,8 @@ ingredients:
   - { name: петрушка, qty: 10, unit: г, note: "" }
 photo: img/chechevytsia-z-hrybamy-ta-zelenniu.jpg
 nutrition_per_serving: { kcal: 463, protein: 27.9, fat: 11.8, carbs: 68.3 }
-nutrition_per_100g: { kcal: 57, protein: 3.5, fat: 1.5, carbs: 8.5 }
-cooked_g_est: 805
+nutrition_per_100g: { kcal: 55, protein: 3.3, fat: 1.4, carbs: 8.1 }
+cooked_g_est: 841
 nutrition_status: повний
 status: спробувати
 rating: null

@@ -18,8 +18,8 @@ ingredients:
   - { name: желатин, qty: 8, unit: г, note: "" }
   - { name: вода, qty: 40, unit: мл, note: "" }
 photo: img/chyzkeik-shokolad-arakhis.jpg
-nutrition_per_serving: { kcal: 261, protein: 8.4, fat: 23.6, carbs: 8.9 }
-nutrition_per_100g: { kcal: 335, protein: 10.8, fat: 30.3, carbs: 11.4 }
+nutrition_per_serving: { kcal: 156, protein: 10.5, fat: 11.0, carbs: 8.0 }
+nutrition_per_100g: { kcal: 200, protein: 13.4, fat: 14.2, carbs: 10.3 }
 cooked_g_est: 468
 nutrition_status: повний
 status: спробувати

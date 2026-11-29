@@ -21,8 +21,8 @@ ingredients:
   - { name: кріп, qty: 4, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/rysovi-khlibtsi-z-kopchenoiu-skumbriieiu-ta-khrinovym.jpg
-nutrition_per_serving: { kcal: 368, protein: 25.7, fat: 17.2, carbs: 27.3 }
-nutrition_per_100g: { kcal: 133, protein: 9.3, fat: 6.2, carbs: 9.8 }
+nutrition_per_serving: { kcal: 359, protein: 26.1, fat: 15.9, carbs: 27.3 }
+nutrition_per_100g: { kcal: 129, protein: 9.4, fat: 5.7, carbs: 9.8 }
 cooked_g_est: 278
 nutrition_status: повний
 status: спробувати

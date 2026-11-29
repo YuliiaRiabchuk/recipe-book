@@ -22,8 +22,8 @@ ingredients:
   - { name: часник, qty: 2, unit: зубчик, note: "" }
   - { name: спеції, qty: null, unit: "", note: "сіль, перець, паприка, зелень за смаком" }
 photo: img/miaso-po-frantsuzky.jpg
-nutrition_per_serving: { kcal: 1276, protein: 159.2, fat: 53.6, carbs: 37.2 }
-nutrition_per_100g: { kcal: 142, protein: 17.7, fat: 6.0, carbs: 4.1 }
+nutrition_per_serving: { kcal: 1337, protein: 160.4, fat: 61.3, carbs: 33.8 }
+nutrition_per_100g: { kcal: 149, protein: 17.8, fat: 6.8, carbs: 3.8 }
 nutrition_status: повний
 status: спробувати
 rating: null

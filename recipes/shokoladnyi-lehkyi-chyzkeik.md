@@ -17,8 +17,8 @@ ingredients:
   - { name: какао-порошок, qty: 30, unit: г, note: "" }
   - { name: еритритол, qty: 60, unit: г, note: "" }
 photo: img/shokoladnyi-lehkyi-chyzkeik.jpg
-nutrition_per_serving: { kcal: 215, protein: 7.2, fat: 19.3, carbs: 5.8 }
-nutrition_per_100g: { kcal: 258, protein: 8.7, fat: 23.2, carbs: 6.9 }
+nutrition_per_serving: { kcal: 89, protein: 9.7, fat: 4.2, carbs: 4.7 }
+nutrition_per_100g: { kcal: 107, protein: 11.7, fat: 5.1, carbs: 5.6 }
 cooked_g_est: 666
 nutrition_status: повний
 status: спробувати

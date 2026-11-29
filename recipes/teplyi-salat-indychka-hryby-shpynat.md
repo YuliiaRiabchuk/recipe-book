@@ -24,8 +24,8 @@ ingredients:
   - { name: часник, qty: 2, unit: г, note: "" }
   - { name: петрушка, qty: 8, unit: г, note: "" }
 photo: img/teplyi-salat-indychka-hryby-shpynat.jpg
-nutrition_per_serving: { kcal: 442, protein: 58.4, fat: 15.3, carbs: 21.6 }
-nutrition_per_100g: { kcal: 68, protein: 8.9, fat: 2.3, carbs: 3.3 }
+nutrition_per_serving: { kcal: 461, protein: 57.6, fat: 17.8, carbs: 21.6 }
+nutrition_per_100g: { kcal: 70, protein: 8.8, fat: 2.7, carbs: 3.3 }
 cooked_g_est: 654
 nutrition_status: повний
 status: спробувати

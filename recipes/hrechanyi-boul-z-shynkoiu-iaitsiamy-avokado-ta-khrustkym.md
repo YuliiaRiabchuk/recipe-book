@@ -28,8 +28,8 @@ ingredients:
   - { name: орегано, qty: 0.5, unit: г, note: "" }
 photo: img/hrechanyi-boul-z-shynkoiu-iaitsiamy-avokado-ta-khrustkym.jpg
 nutrition_per_serving: { kcal: 810, protein: 42.2, fat: 45.0, carbs: 66.1 }
-nutrition_per_100g: { kcal: 93, protein: 4.8, fat: 5.2, carbs: 7.6 }
-cooked_g_est: 872
+nutrition_per_100g: { kcal: 111, protein: 5.8, fat: 6.2, carbs: 9.1 }
+cooked_g_est: 728
 nutrition_status: повний
 status: спробувати
 rating: null

@@ -19,10 +19,11 @@ ingredients:
   - { name: кунжут, qty: 5, unit: г, note: "" }
   - { name: лимонний сік, qty: 5, unit: г, note: "" }
 photo: img/losos-don-light-rysovyi-boul-z-lososem.jpg
-nutrition_per_serving: { kcal: 897, protein: 38.0, fat: 27.1, carbs: 123.6 }
-nutrition_per_100g: { kcal: 127, protein: 5.4, fat: 3.8, carbs: 17.5 }
-cooked_g_est: 708
+nutrition_per_serving: { kcal: 569, protein: 31.6, fat: 26.5, carbs: 51.6 }
+nutrition_per_100g: { kcal: 125, protein: 6.9, fat: 5.8, carbs: 11.3 }
+cooked_g_est: 456
 nutrition_status: повний
+nutrition_notes: ["рис: вага готового продукту, пораховано як 50 г сухого"]
 status: спробувати
 rating: null
 added: 2026-11-15

@@ -25,10 +25,11 @@ ingredients:
   - { name: сушений часник, qty: 1, unit: г, note: "" }
   - { name: орегано, qty: 0.5, unit: г, note: "" }
 photo: img/pita-z-oseledtsem-iohurtovo-kropovym-sousom-ta-ovochamy.jpg
-nutrition_per_serving: { kcal: 600, protein: 38.1, fat: 25.2, carbs: 62.1 }
-nutrition_per_100g: { kcal: 100, protein: 6.4, fat: 4.2, carbs: 10.4 }
-cooked_g_est: 599
+nutrition_per_serving: { kcal: 642, protein: 42.8, fat: 27.6, carbs: 62.1 }
+nutrition_per_100g: { kcal: 103, protein: 6.9, fat: 4.4, carbs: 10.0 }
+cooked_g_est: 621
 nutrition_status: повний
+nutrition_notes: ["філе оселедця: вага готового продукту, пораховано як 146 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15

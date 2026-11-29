@@ -17,8 +17,8 @@ ingredients:
   - { name: цільнозерновий хлібець, qty: 15, unit: г, note: "подрібнений" }
   - { name: молоко, qty: 40, unit: мл, note: "1,5%" }
 photo: img/laimovyi-chizkeik-u-skliantsi.jpg
-nutrition_per_serving: { kcal: 294, protein: 41.5, fat: 1.9, carbs: 28.0 }
-nutrition_per_100g: { kcal: 114, protein: 16.2, fat: 0.7, carbs: 10.9 }
+nutrition_per_serving: { kcal: 333, protein: 42.7, fat: 7.9, carbs: 23.0 }
+nutrition_per_100g: { kcal: 130, protein: 16.6, fat: 3.1, carbs: 9.0 }
 cooked_g_est: 257
 nutrition_status: повний
 status: спробувати

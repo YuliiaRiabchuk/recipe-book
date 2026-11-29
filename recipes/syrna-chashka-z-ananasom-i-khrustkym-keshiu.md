@@ -20,8 +20,8 @@ ingredients:
   - { name: сік лайма, qty: 4, unit: г, note: "" }
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
 photo: img/syrna-chashka-z-ananasom-i-khrustkym-keshiu.jpg
-nutrition_per_serving: { kcal: 371, protein: 24.2, fat: 14.4, carbs: 40.2 }
-nutrition_per_100g: { kcal: 114, protein: 7.4, fat: 4.4, carbs: 12.3 }
+nutrition_per_serving: { kcal: 403, protein: 25.8, fat: 19.5, carbs: 34.9 }
+nutrition_per_100g: { kcal: 124, protein: 7.9, fat: 6.0, carbs: 10.7 }
 cooked_g_est: 326
 nutrition_status: повний
 status: спробувати

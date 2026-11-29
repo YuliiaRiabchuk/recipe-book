@@ -19,8 +19,8 @@ ingredients:
   - { name: чорний мелений перець, qty: 0.12, unit: ч.л., note: "за бажанням" }
   - { name: сушений орегано, qty: 0.25, unit: ч.л., note: "або базилік, за бажанням" }
 photo: img/solona-vivsianka-z-iaitsem-i-syrom.jpg
-nutrition_per_serving: { kcal: 379, protein: 22.4, fat: 15.9, carbs: 36.4 }
-nutrition_per_100g: { kcal: 120, protein: 7.1, fat: 5.1, carbs: 11.6 }
+nutrition_per_serving: { kcal: 403, protein: 22.8, fat: 19.0, carbs: 35.1 }
+nutrition_per_100g: { kcal: 128, protein: 7.2, fat: 6.0, carbs: 11.1 }
 cooked_g_est: 315
 nutrition_status: повний
 status: спробувати

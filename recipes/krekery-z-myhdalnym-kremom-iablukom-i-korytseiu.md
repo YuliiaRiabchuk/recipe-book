@@ -19,8 +19,8 @@ ingredients:
   - { name: лимонний сік, qty: 4, unit: г, note: "" }
   - { name: кориця, qty: 0.4, unit: г, note: "" }
 photo: img/krekery-z-myhdalnym-kremom-iablukom-i-korytseiu.jpg
-nutrition_per_serving: { kcal: 389, protein: 12.4, fat: 20.2, carbs: 45.2 }
-nutrition_per_100g: { kcal: 179, protein: 5.7, fat: 9.3, carbs: 20.8 }
+nutrition_per_serving: { kcal: 380, protein: 12.7, fat: 19.1, carbs: 45.2 }
+nutrition_per_100g: { kcal: 175, protein: 5.9, fat: 8.8, carbs: 20.8 }
 cooked_g_est: 217
 nutrition_status: повний
 status: спробувати

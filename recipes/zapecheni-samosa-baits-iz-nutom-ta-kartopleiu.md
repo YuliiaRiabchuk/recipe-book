@@ -15,7 +15,7 @@ ingredients:
   - { name: нут, qty: 80, unit: г, note: "готовий, без рідини" }
   - { name: зелений горошок, qty: 40, unit: г, note: "" }
   - { name: цибуля, qty: 25, unit: г, note: "" }
-  - { name: рисовий папір, qty: null, unit: "", note: "3 листи" }
+  - { name: рисовий папір, qty: 3, unit: шт, note: "3 листи" }
   - { name: оливкова олія, qty: 4, unit: г, note: "" }
   - { name: карі, qty: 0.8, unit: г, note: "" }
   - { name: мелений кумин, qty: 0.4, unit: г, note: "" }
@@ -27,9 +27,9 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/zapecheni-samosa-baits-iz-nutom-ta-kartopleiu.jpg
-nutrition_per_serving: { kcal: 357, protein: 17.1, fat: 9.2, carbs: 53.9 }
-nutrition_per_100g: { kcal: 114, protein: 5.4, fat: 2.9, carbs: 17.2 }
-cooked_g_est: 314
+nutrition_per_serving: { kcal: 443, protein: 19.2, fat: 7.6, carbs: 75.5 }
+nutrition_per_100g: { kcal: 114, protein: 4.9, fat: 2.0, carbs: 19.4 }
+cooked_g_est: 389
 nutrition_status: повний
 status: спробувати
 rating: null

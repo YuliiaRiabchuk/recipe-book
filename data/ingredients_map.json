@@ -56,6 +56,9 @@
   "аквафаба": {
     "ignore": true
   },
+  "активоване вугілля": {
+    "ignore": true
+  },
   "ананас": {
     "fdc_id": 169124,
     "fdc_name": "Pineapple, raw, all varieties",
@@ -145,6 +148,9 @@
       "ч.л.": 2.8,
       "шт": 16.0
     }
+  },
+  "бадьян": {
+    "ignore": true
   },
   "базилік": {
     "fdc_id": 172232,
@@ -653,6 +659,30 @@
     "g_per_ml": 1.0,
     "grams_per": {}
   },
+  "вершки 20%": {
+    "fdc_id": 170857,
+    "fdc_name": "Cream, fluid, light (coffee cream or table cream)",
+    "g_per_ml": 1.014,
+    "grams_per": {}
+  },
+  "вершки 33%": {
+    "fdc_id": 170859,
+    "fdc_name": "Cream, fluid, heavy whipping",
+    "g_per_ml": 1.014,
+    "grams_per": {}
+  },
+  "вершки 35%": {
+    "fdc_id": 170859,
+    "fdc_name": "Cream, fluid, heavy whipping",
+    "g_per_ml": 1.014,
+    "grams_per": {}
+  },
+  "вершки 36%": {
+    "fdc_id": 170859,
+    "fdc_name": "Cream, fluid, heavy whipping",
+    "g_per_ml": 1.014,
+    "grams_per": {}
+  },
   "вершкове масло": {
     "fdc_id": 173430,
     "fdc_name": "Butter, without salt",
@@ -680,14 +710,10 @@
     }
   },
   "вершковий сир": {
-    "fdc_id": 172207,
-    "fdc_name": "Cheese, cream, fat free",
-    "g_per_ml": 1.217,
-    "grams_per": {
-      "ст.л.": 18.0,
-      "ч.л.": 6.0,
-      "шт": null
-    }
+    "fdc_id": 172179,
+    "fdc_name": "Cheese, cottage, creamed, large or small curd",
+    "g_per_ml": 0.888,
+    "grams_per": {}
   },
   "виноград": {
     "fdc_id": 174683,
@@ -1059,6 +1085,12 @@
       "шт": null
     }
   },
+  "грецький йогурт 2%": {
+    "fdc_id": 170903,
+    "fdc_name": "Yogurt, Greek, plain, lowfat",
+    "g_per_ml": null,
+    "grams_per": {}
+  },
   "грецький йогурт безлактозний": {
     "fdc_id": 170903,
     "fdc_name": "Yogurt, Greek, plain, lowfat",
@@ -1157,8 +1189,8 @@
     }
   },
   "густий йогурт": {
-    "fdc_id": 171304,
-    "fdc_name": "Yogurt, Greek, plain, whole milk",
+    "fdc_id": 170903,
+    "fdc_name": "Yogurt, Greek, plain, lowfat",
     "g_per_ml": null,
     "grams_per": {}
   },
@@ -1305,6 +1337,9 @@
       "ч.л.": 2.5,
       "шт": null
     }
+  },
+  "екстракт пандану": {
+    "ignore": true
   },
   "еритритол": {
     "ignore": true
@@ -1561,14 +1596,16 @@
     "grams_per": {}
   },
   "йогурт грецький": {
+    "fdc_id": 171304,
+    "fdc_name": "Yogurt, Greek, plain, whole milk",
+    "g_per_ml": null,
+    "grams_per": {}
+  },
+  "йогурт грецький 2%": {
     "fdc_id": 170903,
     "fdc_name": "Yogurt, Greek, plain, lowfat",
     "g_per_ml": null,
-    "grams_per": {
-      "ст.л.": null,
-      "ч.л.": null,
-      "шт": null
-    }
+    "grams_per": {}
   },
   "йогурт густий": {
     "fdc_id": 170903,
@@ -1966,9 +2003,9 @@
     }
   },
   "кисломолочний сир": {
-    "fdc_id": 172181,
-    "fdc_name": "Cheese, cottage, nonfat, uncreamed, dry, large or small curd",
-    "g_per_ml": null,
+    "fdc_id": 172179,
+    "fdc_name": "Cheese, cottage, creamed, large or small curd",
+    "g_per_ml": 0.888,
     "grams_per": {}
   },
   "кленовий сироп": {
@@ -2108,14 +2145,10 @@
     }
   },
   "крабове мʼясо": {
-    "fdc_id": 171966,
-    "fdc_name": "Crustaceans, crab, blue, canned",
-    "g_per_ml": 0.571,
-    "grams_per": {
-      "ст.л.": 8.4,
-      "ч.л.": 2.8,
-      "шт": null
-    }
+    "fdc_id": 174203,
+    "fdc_name": "Crustaceans, crab, alaska king, imitation, made from surimi",
+    "g_per_ml": null,
+    "grams_per": {}
   },
   "крабові палички": {
     "fdc_id": 174203,
@@ -2655,6 +2688,9 @@
       "шт": 0.5
     }
   },
+  "листя мʼяти": {
+    "ignore": true
+  },
   "листя радичіо": {
     "fdc_id": 168564,
     "fdc_name": "Radicchio, raw",
@@ -2769,6 +2805,9 @@
     "g_per_ml": null,
     "grams_per": {}
   },
+  "лід": {
+    "ignore": true
+  },
   "лісові гриби": {
     "fdc_id": 168422,
     "fdc_name": "Mushrooms, Chanterelle, raw",
@@ -2796,9 +2835,9 @@
     }
   },
   "мʼякий сир": {
-    "fdc_id": 173418,
-    "fdc_name": "Cheese, cream",
-    "g_per_ml": null,
+    "fdc_id": 172179,
+    "fdc_name": "Cheese, cottage, creamed, large or small curd",
+    "g_per_ml": 0.888,
     "grams_per": {}
   },
   "мʼякий тостовий хліб": {
@@ -2840,6 +2879,9 @@
       "ч.л.": 1.9,
       "шт": null
     }
+  },
+  "мʼятний екстракт": {
+    "ignore": true
   },
   "майонез": {
     "fdc_id": 171009,
@@ -2924,6 +2966,14 @@
     "fdc_name": "Pickles, cucumber, dill or kosher dill",
     "g_per_ml": null,
     "grams_per": {}
+  },
+  "маршмелоу": {
+    "fdc_id": 167995,
+    "fdc_name": "Candies, marshmallows",
+    "g_per_ml": 0.211,
+    "grams_per": {
+      "шт": 7
+    }
   },
   "маскарпоне": {
     "fdc_id": 173418,
@@ -3173,6 +3223,12 @@
       "ч.л.": 3.1,
       "шт": 16.0
     }
+  },
+  "мікрогрін": {
+    "ignore": true
+  },
+  "мікрозелень": {
+    "ignore": true
   },
   "мікс насіння": {
     "fdc_id": 170562,
@@ -4115,6 +4171,9 @@
   "порошок матча": {
     "ignore": true
   },
+  "приправа з білих грибів": {
+    "ignore": true
+  },
   "протеїн": {
     "fdc_id": 173180,
     "fdc_name": "Beverages, Protein powder whey based",
@@ -4399,6 +4458,14 @@
   },
   "рисовий оцет": {
     "ignore": true
+  },
+  "рисовий папір": {
+    "fdc_id": 169742,
+    "fdc_name": "Rice noodles, dry",
+    "g_per_ml": null,
+    "grams_per": {
+      "шт": 9
+    }
   },
   "рисові хлібці": {
     "fdc_id": 170250,
@@ -4733,14 +4800,10 @@
     "grams_per": {}
   },
   "сир мʼякий": {
-    "fdc_id": 173418,
-    "fdc_name": "Cheese, cream",
-    "g_per_ml": 0.981,
-    "grams_per": {
-      "ст.л.": 14.5,
-      "ч.л.": 4.8,
-      "шт": null
-    }
+    "fdc_id": 172179,
+    "fdc_name": "Cheese, cottage, creamed, large or small curd",
+    "g_per_ml": 0.888,
+    "grams_per": {}
   },
   "сир мʼякий вершковий": {
     "fdc_id": 173418,
@@ -5135,6 +5198,9 @@
       "шт": 40.0
     }
   },
+  "стевія рідка": {
+    "ignore": true
+  },
   "стейк телятини": {
     "fdc_id": 173840,
     "fdc_name": "Veal, sirloin, separable lean only, raw",
@@ -5356,8 +5422,8 @@
     }
   },
   "твердий сир": {
-    "fdc_id": 171244,
-    "fdc_name": "Cheese, mozzarella, low moisture, part-skim",
+    "fdc_id": 171241,
+    "fdc_name": "Cheese, gouda",
     "g_per_ml": null,
     "grams_per": {}
   },
@@ -5909,6 +5975,9 @@
       "ч.л.": 2.3,
       "шт": null
     }
+  },
+  "харчова плівка": {
+    "ignore": true
   },
   "харчові дріжджові пластівці": {
     "fdc_id": 175043,

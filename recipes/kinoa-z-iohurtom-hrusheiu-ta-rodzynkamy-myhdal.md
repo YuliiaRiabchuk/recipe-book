@@ -24,8 +24,8 @@ ingredients:
   - { name: сіль, qty: 0.5, unit: г, note: "" }
 photo: img/kinoa-z-iohurtom-hrusheiu-ta-rodzynkamy-myhdal.jpg
 nutrition_per_serving: { kcal: 682, protein: 26.9, fat: 24.1, carbs: 96.5 }
-nutrition_per_100g: { kcal: 98, protein: 3.9, fat: 3.5, carbs: 13.9 }
-cooked_g_est: 696
+nutrition_per_100g: { kcal: 121, protein: 4.8, fat: 4.3, carbs: 17.1 }
+cooked_g_est: 564
 nutrition_status: повний
 status: спробувати
 rating: null

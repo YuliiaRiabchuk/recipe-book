@@ -22,8 +22,8 @@ ingredients:
   - { name: журавлина сушена, qty: 70, unit: г, note: "" }
   - { name: гелевий барвник, qty: null, unit: "", note: "за бажанням" }
 photo: img/syrna-paska-iahidna.jpg
-nutrition_per_serving: { kcal: 1824, protein: 68.0, fat: 86.0, carbs: 206.6 }
-nutrition_per_100g: { kcal: 171, protein: 6.4, fat: 8.0, carbs: 19.3 }
+nutrition_per_serving: { kcal: 2033, protein: 67.7, fat: 110.6, carbs: 205.1 }
+nutrition_per_100g: { kcal: 190, protein: 6.3, fat: 10.3, carbs: 19.2 }
 cooked_g_est: 1070
 nutrition_status: повний
 status: спробувати

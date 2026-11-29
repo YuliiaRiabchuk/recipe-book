@@ -21,10 +21,11 @@ ingredients:
   - { name: сіль, qty: 1, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "до смаку" }
 photo: img/kesadylia-z-iaitsiamy-indychkoiu-shpynatom-ta-motsareloiu.jpg
-nutrition_per_serving: { kcal: 648, protein: 50.7, fat: 31.2, carbs: 40.6 }
-nutrition_per_100g: { kcal: 163, protein: 12.7, fat: 7.8, carbs: 10.2 }
-cooked_g_est: 398
+nutrition_per_serving: { kcal: 678, protein: 57.0, fat: 31.6, carbs: 40.7 }
+nutrition_per_100g: { kcal: 162, protein: 13.6, fat: 7.6, carbs: 9.7 }
+cooked_g_est: 418
 nutrition_status: повний
+nutrition_notes: ["філе індички: вага готового продукту, пораховано як 107 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15

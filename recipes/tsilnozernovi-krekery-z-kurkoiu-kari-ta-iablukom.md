@@ -22,8 +22,8 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/tsilnozernovi-krekery-z-kurkoiu-kari-ta-iablukom.jpg
-nutrition_per_serving: { kcal: 345, protein: 31.8, fat: 11.8, carbs: 28.7 }
-nutrition_per_100g: { kcal: 140, protein: 12.9, fat: 4.8, carbs: 11.6 }
+nutrition_per_serving: { kcal: 335, protein: 32.3, fat: 10.4, carbs: 28.7 }
+nutrition_per_100g: { kcal: 135, protein: 13.1, fat: 4.2, carbs: 11.6 }
 cooked_g_est: 247
 nutrition_status: повний
 status: спробувати

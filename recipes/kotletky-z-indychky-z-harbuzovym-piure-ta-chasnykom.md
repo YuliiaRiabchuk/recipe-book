@@ -24,8 +24,8 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком, для пюре" }
   - { name: грецький йогурт, qty: 50, unit: г, note: "2%, ≈3 ст.л., опційно" }
 photo: img/kotletky-z-indychky-z-harbuzovym-piure-ta-chasnykom.jpg
-nutrition_per_serving: { kcal: 543, protein: 48.7, fat: 27.1, carbs: 28.9 }
-nutrition_per_100g: { kcal: 112, protein: 10.1, fat: 5.6, carbs: 6.0 }
+nutrition_per_serving: { kcal: 531, protein: 49.2, fat: 25.5, carbs: 28.9 }
+nutrition_per_100g: { kcal: 110, protein: 10.2, fat: 5.3, carbs: 6.0 }
 cooked_g_est: 484
 nutrition_status: повний
 nutrition_notes: ["фарш індички: −20 % жиру (стікає)"]

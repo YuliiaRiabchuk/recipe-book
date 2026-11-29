@@ -22,8 +22,8 @@ ingredients:
   - { name: перець чорний, qty: 1, unit: г, note: "" }
   - { name: йогурт грецький, qty: 80, unit: г, note: "2–5%" }
 photo: img/batat-tunets-stik-z-salatom.jpg
-nutrition_per_serving: { kcal: 588, protein: 39.4, fat: 14.1, carbs: 81.2 }
-nutrition_per_100g: { kcal: 69, protein: 4.6, fat: 1.7, carbs: 9.5 }
+nutrition_per_serving: { kcal: 608, protein: 38.6, fat: 16.6, carbs: 81.3 }
+nutrition_per_100g: { kcal: 71, protein: 4.5, fat: 1.9, carbs: 9.5 }
 cooked_g_est: 852
 nutrition_status: повний
 status: спробувати

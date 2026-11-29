@@ -19,8 +19,8 @@ ingredients:
   - { name: кориця, qty: 0.5, unit: г, note: "мелена" }
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
 photo: img/syrna-chashka-z-persykom-myhdalem-i-korytseiu.jpg
-nutrition_per_serving: { kcal: 307, protein: 24.5, fat: 10.3, carbs: 32.0 }
-nutrition_per_100g: { kcal: 88, protein: 7.0, fat: 2.9, carbs: 9.1 }
+nutrition_per_serving: { kcal: 339, protein: 26.1, fat: 15.5, carbs: 26.7 }
+nutrition_per_100g: { kcal: 97, protein: 7.5, fat: 4.4, carbs: 7.6 }
 cooked_g_est: 350
 nutrition_status: повний
 status: спробувати
