@@ -8,7 +8,7 @@ import re
 import sys
 
 from recipe_lib import (
-    CATEGORIES, DATA_DIR, GUIDES_DIR, ROOT, NUTRIENT_KEYS, NUTRITION_STATUSES, SITE_FILE, SOURCE_TYPES,
+    CATEGORIES, DATA_DIR, GUIDES_DIR, ROOT, NUTRIENT_KEYS, NUTRITION_STATUSES, SCHEMA, SITE_FILE, SOURCE_TYPES,
     STATUSES, SUBCATEGORIES, UNITS, parse_stages, parse_steps, read_recipe, recipe_files, sections, utf8_stdout,
 )
 
@@ -342,7 +342,9 @@ def main():
         sys.exit(1)
     inline = json.dumps(records, ensure_ascii=False).replace("</", "<\\/")
     inline_g = json.dumps(guides, ensure_ascii=False).replace("</", "<\\/")
-    block = (f'\n<script id="recipes-data" type="application/json">{inline}</script>\n'
+    inline_s = json.dumps(SCHEMA, ensure_ascii=False).replace("</", "<\\/")
+    block = (f'\n<script id="schema-data" type="application/json">{inline_s}</script>\n'
+             f'<script id="recipes-data" type="application/json">{inline}</script>\n'
              f'<script id="guides-data" type="application/json">{inline_g}</script>\n')
     html = MARKER_RE.sub(lambda m: m.group(1) + block + m.group(3), html, count=1)
     SITE_FILE.write_text(html, encoding="utf-8", newline="\n")
