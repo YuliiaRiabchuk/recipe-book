@@ -95,3 +95,27 @@ def test_fish_canned_in_oil_is_not_frying_oil(page, book):
     pan, _ = kcal_per_100g(page, book, "Сардини на сковороді тестові", dish, sub="риба та морепродукти", tags="на-сковороді")
     oven, _ = kcal_per_100g(page, book, "Сардини в духовці тестові", dish, sub="риба та морепродукти", tags="в-духовці")
     assert pan >= oven * 0.95
+
+
+def test_smoked_fish_keeps_its_weight_in_a_hot_dish(page, book):
+    # сирий лосось у гарячій страві втрачає вагу, копчений — ні: та сама калорійність на більшу вагу
+    raw, _ = kcal_per_100g(page, book, "Лосось сирий у гарячому тестовий", [("лосось", 200, "г", "")], sub="риба та морепродукти", tags="в-духовці")
+    smoked, _ = kcal_per_100g(page, book, "Лосось копчений у гарячому тестовий", [("лосось", 200, "г", "копчений")], sub="риба та морепродукти", tags="в-духовці")
+    assert smoked < raw * 0.9
+
+
+def test_plate_and_nutrition_agree_on_what_is_already_cooked(page, book):
+    from conftest import seed_storage
+    import json
+    write_recipe(book, "test-plate-state", "Курка для тарілки тестова",
+                 [("куряче філе", 100, "г", "сире, або запечене 110 г"), ("філе індички", 100, "г", "готове"), ("лосось", 100, "г", "слабосолений або запечений")])
+    book.build()
+    cells = [[None, None, None] for _ in range(7)]
+    cells[0][1] = {"id": "test-plate-state", "servings": 1, "pinned": True, "portion": 1}
+    seed_storage(page, {"weekMenu": json.dumps({"start": "2026-11-23", "people": 1, "cells": cells, "short": 0})})
+    page.goto(book.url + "#menu")
+    page.locator('#sheet li[data-cell="0-1"] .mtitle').click()
+    rows = dict(page.locator(".qv-plate li").evaluate_all("els => els.map(e => [e.firstChild.firstChild.textContent.trim(), e.innerText.replace(/\\s+/g, ' ')])"))
+    assert rows["куряче філе"] == "куряче філе після готування ≈ 75 г"  # сире: на тарілці менше
+    assert rows["філе індички"] == "філе індички ≈ 100 г"                # готове: як у рецепті
+    assert rows["лосось"] == "лосось ≈ 100 г"                            # слабосолений: як у рецепті

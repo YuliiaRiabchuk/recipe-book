@@ -27,8 +27,8 @@ ingredients:
   - { name: зелень, qty: 8, unit: г, note: "" }
 photo: img/rahu-indychka-ovochi-v-tomati.jpg
 nutrition_per_serving: { kcal: 449, protein: 49.9, fat: 14.4, carbs: 34.0 }
-nutrition_per_100g: { kcal: 56, protein: 6.3, fat: 1.8, carbs: 4.3 }
-cooked_g_est: 798
+nutrition_per_100g: { kcal: 54, protein: 6.0, fat: 1.7, carbs: 4.1 }
+cooked_g_est: 836
 nutrition_status: повний
 status: спробувати
 rating: null

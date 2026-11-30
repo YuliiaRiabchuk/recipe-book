@@ -24,8 +24,8 @@ ingredients:
   - { name: петрушка, qty: 10, unit: г, note: "" }
 photo: img/baklazhan-tomat-chasnyk-z-zelenniu.jpg
 nutrition_per_serving: { kcal: 249, protein: 6.5, fat: 11.2, carbs: 36.9 }
-nutrition_per_100g: { kcal: 44, protein: 1.1, fat: 2.0, carbs: 6.4 }
-cooked_g_est: 572
+nutrition_per_100g: { kcal: 41, protein: 1.1, fat: 1.8, carbs: 6.0 }
+cooked_g_est: 610
 nutrition_status: повний
 status: спробувати
 rating: null

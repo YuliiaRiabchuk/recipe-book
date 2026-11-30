@@ -27,8 +27,8 @@ ingredients:
   - { name: зелень, qty: 8, unit: г, note: "" }
 photo: img/chyli-lait-z-ialovychynoiu-ta-pertsem.jpg
 nutrition_per_serving: { kcal: 669, protein: 54.0, fat: 24.3, carbs: 61.9 }
-nutrition_per_100g: { kcal: 86, protein: 7.0, fat: 3.1, carbs: 8.0 }
-cooked_g_est: 776
+nutrition_per_100g: { kcal: 82, protein: 6.6, fat: 3.0, carbs: 7.6 }
+cooked_g_est: 813
 nutrition_status: повний
 nutrition_notes: ["яловичий фарш: −20 % жиру (стікає)"]
 status: спробувати

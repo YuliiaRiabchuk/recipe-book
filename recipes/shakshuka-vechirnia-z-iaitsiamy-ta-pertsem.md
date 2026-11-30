@@ -24,8 +24,8 @@ ingredients:
   - { name: зелень, qty: 8, unit: г, note: "" }
 photo: img/shakshuka-vechirnia-z-iaitsiamy-ta-pertsem.jpg
 nutrition_per_serving: { kcal: 333, protein: 17.4, fat: 18.6, carbs: 27.5 }
-nutrition_per_100g: { kcal: 63, protein: 3.3, fat: 3.5, carbs: 5.2 }
-cooked_g_est: 525
+nutrition_per_100g: { kcal: 59, protein: 3.1, fat: 3.3, carbs: 4.9 }
+cooked_g_est: 563
 nutrition_status: повний
 status: спробувати
 rating: null

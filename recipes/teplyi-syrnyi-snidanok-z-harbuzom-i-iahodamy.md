@@ -20,8 +20,8 @@ ingredients:
   - { name: сіль, qty: 1, unit: дрібка, note: "" }
 photo: img/teplyi-syrnyi-snidanok-z-harbuzom-i-iahodamy.jpg
 nutrition_per_serving: { kcal: 426, protein: 37.6, fat: 18.7, carbs: 29.2 }
-nutrition_per_100g: { kcal: 83, protein: 7.3, fat: 3.6, carbs: 5.7 }
-cooked_g_est: 512
+nutrition_per_100g: { kcal: 80, protein: 7.0, fat: 3.5, carbs: 5.5 }
+cooked_g_est: 535
 nutrition_status: повний
 status: спробувати
 rating: null

@@ -26,8 +26,8 @@ ingredients:
   - { name: часник сушений, qty: null, unit: "", note: "за бажанням для посипання" }
 photo: img/beigl-z-kopchenoiu-paprykoiu.jpg
 nutrition_per_serving: { kcal: 225, protein: 8.4, fat: 4.4, carbs: 43.2 }
-nutrition_per_100g: { kcal: 232, protein: 8.7, fat: 4.6, carbs: 44.6 }
-cooked_g_est: 97
+nutrition_per_100g: { kcal: 230, protein: 8.6, fat: 4.5, carbs: 44.1 }
+cooked_g_est: 98
 nutrition_status: повний
 status: спробувати
 rating: null

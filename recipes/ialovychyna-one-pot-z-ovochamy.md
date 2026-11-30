@@ -27,8 +27,8 @@ ingredients:
   - { name: лимон, qty: 10, unit: г, note: "" }
 photo: img/ialovychyna-one-pot-z-ovochamy.jpg
 nutrition_per_serving: { kcal: 465, protein: 44.0, fat: 21.2, carbs: 28.4 }
-nutrition_per_100g: { kcal: 66, protein: 6.3, fat: 3.0, carbs: 4.0 }
-cooked_g_est: 703
+nutrition_per_100g: { kcal: 63, protein: 6.0, fat: 2.9, carbs: 3.9 }
+cooked_g_est: 736
 nutrition_status: повний
 status: спробувати
 rating: null

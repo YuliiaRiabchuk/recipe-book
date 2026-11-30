@@ -26,8 +26,8 @@ ingredients:
   - { name: петрушка, qty: 8, unit: г, note: "" }
 photo: img/ialovychyna-tushkovana-z-seleroiu.jpg
 nutrition_per_serving: { kcal: 479, protein: 44.4, fat: 21.3, carbs: 31.6 }
-nutrition_per_100g: { kcal: 66, protein: 6.2, fat: 3.0, carbs: 4.4 }
-cooked_g_est: 721
+nutrition_per_100g: { kcal: 64, protein: 5.9, fat: 2.8, carbs: 4.2 }
+cooked_g_est: 751
 nutrition_status: повний
 status: спробувати
 rating: null

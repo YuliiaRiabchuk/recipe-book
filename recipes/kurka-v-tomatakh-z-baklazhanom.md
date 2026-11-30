@@ -25,8 +25,8 @@ ingredients:
   - { name: базилік, qty: 8, unit: г, note: "або петрушка" }
 photo: img/kurka-v-tomatakh-z-baklazhanom.jpg
 nutrition_per_serving: { kcal: 438, protein: 44.2, fat: 15.6, carbs: 33.2 }
-nutrition_per_100g: { kcal: 67, protein: 6.8, fat: 2.4, carbs: 5.1 }
-cooked_g_est: 654
+nutrition_per_100g: { kcal: 63, protein: 6.4, fat: 2.3, carbs: 4.8 }
+cooked_g_est: 692
 nutrition_status: повний
 status: спробувати
 rating: null

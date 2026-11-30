@@ -21,8 +21,8 @@ ingredients:
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/sendvich-z-lososem-na-krem-syri.jpg
 nutrition_per_serving: { kcal: 463, protein: 27.8, fat: 22.5, carbs: 37.5 }
-nutrition_per_100g: { kcal: 175, protein: 10.5, fat: 8.5, carbs: 14.2 }
-cooked_g_est: 264
+nutrition_per_100g: { kcal: 168, protein: 10.1, fat: 8.2, carbs: 13.6 }
+cooked_g_est: 275
 nutrition_status: повний
 status: спробувати
 rating: null

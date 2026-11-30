@@ -46,8 +46,9 @@ LIQUID = re.compile(r"^(water|beverages|milk|cream|broth|soup|stock)|\bbroth\b|\
 FRYING_NOTE = re.compile(r"смаж|сковор|змаст|для форми|обсмаж", re.I)
 # у розсолі лишаються цукор, мед і оцет; олія в маринованих грибах чи оселедці — заправка, її їдять
 BRINE_DROP = re.compile(r"sugar|honey|vinegar|syrup")
-# назва чи примітка інгредієнта каже, що вага дана вже готового продукту
-PRECOOKED = re.compile(r"варен|відварен|готов|запечен|приготован")
+# стан продукту в рецепті: слова в назві або на початку примітки (див. ingredient_state)
+COOKED_WORD = re.compile(r"варен|відварен|готов|запечен|приготован")
+PRESERVED_WORD = re.compile(r"консерв|у власному соку|солон|солен|копчен|вʼялен")
 RAW_WORD = re.compile(r"\bсир(ий|а|е|і|ого|ої)\b")
 # вода, яку зливають: у вагу страви не йде
 DRAINED = re.compile(r"для (локшини|пасти|макарон|варіння|бланшування|замочування|пари)")
@@ -72,10 +73,23 @@ def meat_factor(desc):
     return next((f for pat, f in MEAT if re.search(pat, d)), None)
 
 
-def is_precooked(name, note):
-    """Вага в рецепті — вже готового продукту: «рис, відварений». «Сире або запечене» і «слабосолений або запечений» — ні."""
+def ingredient_state(name, note):
+    """У якому стані продукт покладено в рецепт — одна відповідь для КБЖВ, ваги страви й тарілки.
+
+    'cooked'    — вага дана вже готового: «рис, відварений», «філе індички, готове». Сухий чи сирий продукт зі словника
+                  перераховується назад на суху чи сиру вагу, а у страві важить стільки, скільки написано.
+    'preserved' — солений, копчений, вʼялений, консервований: вага не змінюється і не перераховується.
+    'raw'       — усе інше, зокрема «сире або запечене» та альтернатива на початку примітки («або запечена телятина»).
+    Дивиться на назву й першу частину примітки, до «або».
+    """
     first = f"{name} {re.split(r'(?:^|[\s,;(])або\s', (note or '').lower())[0]}".lower()
-    return bool(PRECOOKED.search(first)) and not RAW_WORD.search(first)
+    if RAW_WORD.search(first):
+        return "raw"
+    if COOKED_WORD.search(first):
+        return "cooked"
+    if PRESERVED_WORD.search(first):
+        return "preserved"
+    return "raw"
 
 
 def raw_equivalent(desc, name, note, grams):
@@ -83,7 +97,7 @@ def raw_equivalent(desc, name, note, grams):
 
     «Гречка 150 г, варена» — це 50 г сухої; «філе індички 120 г, готове» — 160 г сирого.
     """
-    if not is_precooked(name, note):
+    if ingredient_state(name, note) != "cooked":
         return grams, None
     f = grain_factor(desc)
     if f:
@@ -165,8 +179,13 @@ def adjust(meta, rows):
             totals["fat"] -= drip
             totals["kcal"] -= drip * 9
             notes.append(f"{r['name']}: −20 % жиру (стікає)")
-        # продукт, який поклали вже готовим, важить стільки, скільки написано в рецепті
-        weight += r["served_g"] if "served_g" in r else yield_weight(d, g_weight, m)
+        # продукт, який поклали вже готовим, солоним чи копченим, важить стільки, скільки написано в рецепті
+        if "served_g" in r:
+            weight += r["served_g"]
+        elif ingredient_state(r["name"], r["note"]) != "raw":
+            weight += g_weight
+        else:
+            weight += yield_weight(d, g_weight, m)
 
     # вода на варіння круп/пасти: замінюється на воду, яку вони вбирають
     water = sum(r["grams"] for r in rows if r["desc"].lower().startswith("water"))
@@ -203,19 +222,13 @@ def yield_weight(d, g, m):
     return g
 
 
-# назва чи примітка інгредієнта каже, що продукт уже готовий: вага не змінюється
-ALREADY_COOKED = re.compile(r"варен|відварен|готов|запечен|консерв|у власному соку|солон|солен|копчен|вʼялен")
-
-
-
-
 def plate_weight(desc, name, note, grams):
     """Вага одного інгредієнта на тарілці → (грами, пояснення).
 
     Ті самі коефіцієнти виходу, що й для ваги готової страви: суха крупа, паста й бобові набирають воду,
     сире мʼясо, птиця й риба втрачають вагу. desc — назва продукту USDA зі словника.
     """
-    if ALREADY_COOKED.search(f"{name} {note}".lower()) or COOKED_HINT.search((desc or "").lower()):
+    if ingredient_state(name, note) != "raw" or COOKED_HINT.search((desc or "").lower()):
         return grams, ""
     f = grain_factor(desc)
     if f:

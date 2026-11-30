@@ -19,8 +19,8 @@ ingredients:
   - { name: оливкова олія, qty: 5, unit: мл, note: "" }
   - { name: лимонний сік, qty: 5, unit: мл, note: "" }
 nutrition_per_serving: { kcal: 111, protein: 6.3, fat: 3.9, carbs: 12.4 }
-nutrition_per_100g: { kcal: 247, protein: 14.0, fat: 8.7, carbs: 27.6 }
-cooked_g_est: 360
+nutrition_per_100g: { kcal: 242, protein: 13.7, fat: 8.5, carbs: 27.0 }
+cooked_g_est: 368
 nutrition_status: повний
 status: спробувати
 rating: null

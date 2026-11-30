@@ -17,8 +17,8 @@ ingredients:
   - { name: огірок свіжий, qty: 30, unit: г, note: "" }
 photo: img/beigl-everything-z-lososem.jpg
 nutrition_per_serving: { kcal: 450, protein: 23.7, fat: 16.2, carbs: 52.0 }
-nutrition_per_100g: { kcal: 232, protein: 12.2, fat: 8.4, carbs: 26.8 }
-cooked_g_est: 194
+nutrition_per_100g: { kcal: 220, protein: 11.6, fat: 7.9, carbs: 25.3 }
+cooked_g_est: 205
 nutrition_status: повний
 status: спробувати
 rating: null

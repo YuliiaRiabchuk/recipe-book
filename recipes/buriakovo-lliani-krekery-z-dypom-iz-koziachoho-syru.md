@@ -26,8 +26,8 @@ ingredients:
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/buriakovo-lliani-krekery-z-dypom-iz-koziachoho-syru.jpg
 nutrition_per_serving: { kcal: 549, protein: 25.1, fat: 33.9, carbs: 40.0 }
-nutrition_per_100g: { kcal: 233, protein: 10.6, fat: 14.3, carbs: 17.0 }
-cooked_g_est: 236
+nutrition_per_100g: { kcal: 225, protein: 10.3, fat: 13.9, carbs: 16.4 }
+cooked_g_est: 244
 nutrition_status: повний
 status: спробувати
 rating: null

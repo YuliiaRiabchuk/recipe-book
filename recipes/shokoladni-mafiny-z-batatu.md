@@ -24,8 +24,8 @@ ingredients:
   - { name: сіль, qty: 1, unit: дрібка, note: "" }
 photo: img/shokoladni-mafiny-z-batatu.jpg
 nutrition_per_serving: { kcal: 565, protein: 22.0, fat: 22.1, carbs: 77.8 }
-nutrition_per_100g: { kcal: 231, protein: 9.0, fat: 9.1, carbs: 31.9 }
-cooked_g_est: 244
+nutrition_per_100g: { kcal: 222, protein: 8.7, fat: 8.7, carbs: 30.6 }
+cooked_g_est: 254
 nutrition_status: повний
 status: спробувати
 rating: null

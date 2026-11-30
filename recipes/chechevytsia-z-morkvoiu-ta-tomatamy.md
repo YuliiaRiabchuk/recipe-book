@@ -26,8 +26,8 @@ ingredients:
   - { name: лимон, qty: 20, unit: г, note: "" }
 photo: img/chechevytsia-z-morkvoiu-ta-tomatamy.jpg
 nutrition_per_serving: { kcal: 490, protein: 24.4, fat: 9.8, carbs: 82.3 }
-nutrition_per_100g: { kcal: 55, protein: 2.7, fat: 1.1, carbs: 9.2 }
-cooked_g_est: 894
+nutrition_per_100g: { kcal: 53, protein: 2.6, fat: 1.1, carbs: 8.8 }
+cooked_g_est: 932
 nutrition_status: повний
 status: спробувати
 rating: null

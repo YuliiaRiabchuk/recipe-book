@@ -25,8 +25,8 @@ ingredients:
   - { name: лимон, qty: 15, unit: г, note: "" }
 photo: img/tofu-v-tomatnomu-sousi-z-baklazhanom.jpg
 nutrition_per_serving: { kcal: 522, protein: 40.5, fat: 28.6, carbs: 38.8 }
-nutrition_per_100g: { kcal: 72, protein: 5.6, fat: 3.9, carbs: 5.3 }
-cooked_g_est: 727
+nutrition_per_100g: { kcal: 68, protein: 5.3, fat: 3.7, carbs: 5.1 }
+cooked_g_est: 765
 nutrition_status: повний
 status: спробувати
 rating: null

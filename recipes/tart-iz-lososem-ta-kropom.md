@@ -21,8 +21,8 @@ ingredients:
   - { name: лимонний сік, qty: null, unit: "", note: "кілька крапель" }
 photo: img/tart-iz-lososem-ta-kropom.jpg
 nutrition_per_serving: { kcal: 443, protein: 34.8, fat: 17.3, carbs: 35.1 }
-nutrition_per_100g: { kcal: 227, protein: 17.9, fat: 8.9, carbs: 18.0 }
-cooked_g_est: 195
+nutrition_per_100g: { kcal: 220, protein: 17.3, fat: 8.6, carbs: 17.5 }
+cooked_g_est: 201
 nutrition_status: повний
 status: спробувати
 rating: null

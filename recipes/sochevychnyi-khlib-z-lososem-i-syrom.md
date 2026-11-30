@@ -20,8 +20,8 @@ ingredients:
   - { name: цибуля червона, qty: 10, unit: г, note: "" }
 photo: img/sochevychnyi-khlib-z-lososem-i-syrom.jpg
 nutrition_per_serving: { kcal: 284, protein: 22.4, fat: 10.7, carbs: 24.1 }
-nutrition_per_100g: { kcal: 164, protein: 13.0, fat: 6.2, carbs: 13.9 }
-cooked_g_est: 173
+nutrition_per_100g: { kcal: 158, protein: 12.5, fat: 5.9, carbs: 13.4 }
+cooked_g_est: 180
 nutrition_status: повний
 status: спробувати
 rating: null

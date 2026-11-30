@@ -22,8 +22,8 @@ ingredients:
   - { name: сіль, qty: 1, unit: дрібка, note: "" }
 photo: img/nutovi-blondi-z-takhini-ta-shokoladom.jpg
 nutrition_per_serving: { kcal: 623, protein: 23.1, fat: 28.0, carbs: 74.2 }
-nutrition_per_100g: { kcal: 295, protein: 10.9, fat: 13.3, carbs: 35.2 }
-cooked_g_est: 211
+nutrition_per_100g: { kcal: 279, protein: 10.3, fat: 12.6, carbs: 33.3 }
+cooked_g_est: 223
 nutrition_status: повний
 status: спробувати
 rating: null

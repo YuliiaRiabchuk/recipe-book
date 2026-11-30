@@ -23,8 +23,8 @@ ingredients:
   - { name: перець, qty: null, unit: "", note: "за смаком" }
 photo: img/omlet-z-lososem-i-krem-chyli-sous-hotovyi-hryl-ovochi.jpg
 nutrition_per_serving: { kcal: 503, protein: 31.4, fat: 36.6, carbs: 13.0 }
-nutrition_per_100g: { kcal: 112, protein: 7.0, fat: 8.2, carbs: 2.9 }
-cooked_g_est: 448
+nutrition_per_100g: { kcal: 109, protein: 6.8, fat: 7.9, carbs: 2.8 }
+cooked_g_est: 461
 nutrition_status: повний
 status: спробувати
 rating: null

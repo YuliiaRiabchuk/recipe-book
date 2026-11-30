@@ -36,8 +36,8 @@ videos:
   - { title: "Відео рецепта в Instagram", url: "https://www.instagram.com/p/DdvkPfgsfcW/" }
 related: [hrybna-iushka]
 nutrition_per_serving: { kcal: 342, protein: 8.5, fat: 25.0, carbs: 23.8 }
-nutrition_per_100g: { kcal: 153, protein: 3.8, fat: 11.2, carbs: 10.6 }
-cooked_g_est: 1787
+nutrition_per_100g: { kcal: 149, protein: 3.7, fat: 10.9, carbs: 10.3 }
+cooked_g_est: 1839
 nutrition_status: повний
 status: спробувати
 rating: null

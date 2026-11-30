@@ -25,8 +25,8 @@ ingredients:
   - { name: зелень, qty: 8, unit: г, note: "" }
 photo: img/nut-z-baklazhanom-ta-chasnykom.jpg
 nutrition_per_serving: { kcal: 588, protein: 25.0, fat: 16.7, carbs: 92.2 }
-nutrition_per_100g: { kcal: 83, protein: 3.5, fat: 2.4, carbs: 13.1 }
-cooked_g_est: 705
+nutrition_per_100g: { kcal: 80, protein: 3.4, fat: 2.3, carbs: 12.5 }
+cooked_g_est: 735
 nutrition_status: повний
 status: спробувати
 rating: null
