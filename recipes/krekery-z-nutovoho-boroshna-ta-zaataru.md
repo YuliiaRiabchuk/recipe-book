@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 309, protein: 13.4, fat: 13.7, carbs: 33.2 }
 nutrition_per_100g: { kcal: 468, protein: 20.3, fat: 20.7, carbs: 50.3 }
 cooked_g_est: 66
 nutrition_status: повний
+author_nutrition: { kcal: 318, protein: 14, fat: 14, carbs: 34, per: порція }
 nutrition_notes: ["хрумка випічка: вага готового — суха речовина інгредієнтів"]
 status: спробувати
 rating: null
@@ -33,4 +34,3 @@ added: 2026-11-15
 3. Запікай 12–15 хв за 190°C до сухих золотистих країв. Охолоди на деку.
 ## Поради
 - Розділ книги: Хрусткі домашні снеки.
-- За даними автора: 318 ккал на порцію, Б/Ж/В 14/14/34 г.

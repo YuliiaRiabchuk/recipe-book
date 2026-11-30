@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 478, protein: 43.9, fat: 18.8, carbs: 38.5 }
 nutrition_per_100g: { kcal: 113, protein: 10.4, fat: 4.4, carbs: 9.1 }
 cooked_g_est: 424
 nutrition_status: повний
+author_nutrition: { kcal: 538, protein: 41, fat: 30, carbs: 43, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,4 +37,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Солодкі сніданкові тарілки.
 - Варіація: замість ананаса манго.
-- За даними автора: 538 ккал на порцію, Б/Ж/В 41/30/43 г.

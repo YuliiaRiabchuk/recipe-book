@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 740, protein: 45.6, fat: 46.1, carbs: 34.3 }
 nutrition_per_100g: { kcal: 221, protein: 13.6, fat: 13.8, carbs: 10.2 }
 cooked_g_est: 335
 nutrition_status: повний
+author_nutrition: { kcal: 703, protein: 49, fat: 40, carbs: 45, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 5. Подавай одразу.
 ## Поради
 - Розділ книги: Сендвічі й бутерброди.
-- За даними автора: 703 ккал на порцію, Б/Ж/В 49/40/45 г.

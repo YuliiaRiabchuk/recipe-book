@@ -19,6 +19,7 @@ nutrition_per_serving: { kcal: 274, protein: 14.6, fat: 10.4, carbs: 30.6 }
 nutrition_per_100g: { kcal: 228, protein: 12.2, fat: 8.7, carbs: 25.5 }
 cooked_g_est: 120
 nutrition_status: повний
+author_nutrition: { kcal: 265, protein: 13, fat: 9, carbs: 29, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -31,5 +32,4 @@ photo: img/meksykanskyi-senvich.jpg
 4. Підсмаж на сухій сковороді, поки сир розтане, а тортилья стане золотистою.
 ## Поради
 - Раціон 1550 ккал, тиждень 1, день 7–8, перекус.
-- За даними автора: 265 ккал на порцію, Б/Ж/В 13/9/29 г.
 - Заміни в тій самій вазі: листя салату → шпинат, рукола або інша зелень.

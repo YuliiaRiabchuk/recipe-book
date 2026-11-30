@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 71, protein: 6.1, fat: 2.0, carbs: 7.9 }
 nutrition_per_100g: { kcal: 70, protein: 6.0, fat: 1.9, carbs: 7.8 }
 cooked_g_est: 608
 nutrition_status: повний
+author_nutrition: { kcal: 80, protein: 8.5, fat: 2.2, carbs: 7.3, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 8. Наріж на 6 шматків.
 ## Поради
 - Розділ книги: Чізкейки без запікання.
-- За даними автора: 80 ккал на порцію, Б/Ж/В 8.5/2.2/7.3 г.

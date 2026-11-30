@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 203, protein: 16.5, fat: 8.4, carbs: 18.0 }
 nutrition_per_100g: { kcal: 58, protein: 4.7, fat: 2.4, carbs: 5.1 }
 cooked_g_est: 352
 nutrition_status: повний
+author_nutrition: { kcal: 234, protein: 19, fat: 10, carbs: 18, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 3. Наповни половинки перців сирною начинкою. Подавай одразу або охолоди 15–20 хв.
 ## Поради
 - Розділ книги: Овочеві перекуси, дипи та намазки.
-- За даними автора: 234 ккал на порцію, Б/Ж/В 19/10/18 г.

@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 407, protein: 23.7, fat: 19.0, carbs: 36.4 }
 nutrition_per_100g: { kcal: 129, protein: 7.5, fat: 6.0, carbs: 11.5 }
 cooked_g_est: 315
 nutrition_status: повний
+author_nutrition: { kcal: 455, protein: 18.9, fat: 18.9, carbs: 52, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,4 +33,3 @@ added: 2026-11-15
 5. Подавай відразу, щоб гранола лишалась хрусткою.
 ## Поради
 - Розділ книги: Десерти без запікання.
-- За даними автора: 455 ккал на порцію, Б/Ж/В 18.9/18.9/52 г.

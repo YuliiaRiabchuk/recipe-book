@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 412, protein: 19.3, fat: 13.4, carbs: 59.9 }
 nutrition_per_100g: { kcal: 89, protein: 4.2, fat: 2.9, carbs: 12.9 }
 cooked_g_est: 464
 nutrition_status: повний
+author_nutrition: { kcal: 387, protein: 18, fat: 13, carbs: 53, per: порція }
 nutrition_notes: ["червона сочевиця: вага готового продукту, пораховано як 56 г сухого"]
 status: спробувати
 rating: null
@@ -38,4 +39,3 @@ added: 2026-11-15
 3. Наріж моркву й огірок брусочками та подавай з хумусом.
 ## Поради
 - Розділ книги: Ситні рослинні перекуси.
-- За даними автора: 387 ккал на порцію, Б/Ж/В 18/13/53 г.

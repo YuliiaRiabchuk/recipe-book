@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 561, protein: 56.2, fat: 10.8, carbs: 62.3 }
 nutrition_per_100g: { kcal: 68, protein: 6.9, fat: 1.3, carbs: 7.6 }
 cooked_g_est: 820
 nutrition_status: повний
+author_nutrition: { kcal: 571, protein: 57, fat: 11, carbs: 62, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,4 +45,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Супи та рагу.
 - Це не «суп-вода», а густе рагу в мисці: так і має бути.
-- За даними автора: 571 ккал на порцію, Б/Ж/В 57/11/62 г.

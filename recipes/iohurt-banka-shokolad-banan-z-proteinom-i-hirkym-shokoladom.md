@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 605, protein: 46.0, fat: 25.2, carbs: 57.0 }
 nutrition_per_100g: { kcal: 146, protein: 11.1, fat: 6.1, carbs: 13.8 }
 cooked_g_est: 414
 nutrition_status: повний
+author_nutrition: { kcal: 708, protein: 38, fat: 34, carbs: 69, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Сніданок у банці.
 - Варіація: замість банана — малина, чорниця або полуниця.
-- За даними автора: 708 ккал на порцію, Б/Ж/В 38/34/69 г.

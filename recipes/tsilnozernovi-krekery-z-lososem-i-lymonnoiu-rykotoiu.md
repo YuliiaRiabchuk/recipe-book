@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 370, protein: 26.5, fat: 19.2, carbs: 23.7 }
 nutrition_per_100g: { kcal: 153, protein: 11.0, fat: 7.9, carbs: 9.8 }
 cooked_g_est: 242
 nutrition_status: повний
+author_nutrition: { kcal: 341, protein: 24, fat: 17, carbs: 24, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 3. Виклади на крекери лимонну рикоту, огірок, лосось і каперси.
 ## Поради
 - Розділ книги: Крекери, хлібці та хрусткі основи.
-- За даними автора: 341 ккал на порцію, Б/Ж/В 24/17/24 г.

@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 380, protein: 12.7, fat: 19.1, carbs: 45.2 }
 nutrition_per_100g: { kcal: 175, protein: 5.9, fat: 8.8, carbs: 20.8 }
 cooked_g_est: 217
 nutrition_status: повний
+author_nutrition: { kcal: 356, protein: 12, fat: 22, carbs: 34, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 5. Посип корицею й подрібненим мигдалем.
 ## Поради
 - Розділ книги: Хрумкі перекуси на крекерах.
-- За даними автора: 356 ккал на порцію, Б/Ж/В 12/22/34 г.

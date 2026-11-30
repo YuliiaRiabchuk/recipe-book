@@ -24,6 +24,7 @@ photo: img/zapechena-rybka-paprik.jpg
 nutrition_per_serving: { kcal: 587, protein: 34.5, fat: 41.2, carbs: 20.2 }
 nutrition_per_100g: { kcal: 133, protein: 7.8, fat: 9.4, carbs: 4.6 }
 nutrition_status: повний
+author_nutrition: { kcal: 119, protein: 8, fat: 7, carbs: 5, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -37,4 +38,4 @@ added: 2026-10-16
 ## Поради
 - Паприка саме копчена: зі звичайною страва вийде не такою смачною.
 - Порція розрахована на дві тарілки.
-- За даними автора: 119 ккал на 100 г, Б/Ж/В 8/7/5 г. Вага страви 880 г.
+- Вага страви 880 г.

@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 303, protein: 23.2, fat: 13.0, carbs: 29.1 }
 nutrition_per_100g: { kcal: 128, protein: 9.8, fat: 5.5, carbs: 12.3 }
 cooked_g_est: 237
 nutrition_status: повний
+author_nutrition: { kcal: 190, protein: 12, fat: 8, carbs: 20, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,4 +37,3 @@ added: 2026-11-15
 5. Посип зеленою цибулею та кунжутом.
 ## Поради
 - Розділ книги: Хрумкі перекуси на крекерах.
-- За даними автора: 190 ккал на порцію, Б/Ж/В 12/8/20 г.

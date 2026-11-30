@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 399, protein: 15.2, fat: 10.1, carbs: 65.3 }
 nutrition_per_100g: { kcal: 99, protein: 3.8, fat: 2.5, carbs: 16.1 }
 cooked_g_est: 405
 nutrition_status: повний
+author_nutrition: { kcal: 384, protein: 14, fat: 11, carbs: 62, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,4 +33,3 @@ added: 2026-11-15
 4. Перед подачею додай ягоди та полий медом.
 ## Поради
 - Час 5 хв без настоювання; у холодильнику каша стоїть мінімум 4 год або всю ніч.
-- За даними автора: 384 ккал на порцію, Б/Ж/В 14/11/62 г.

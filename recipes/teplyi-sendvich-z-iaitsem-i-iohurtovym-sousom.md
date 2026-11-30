@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 244, protein: 15.2, fat: 8.9, carbs: 25.0 }
 nutrition_per_100g: { kcal: 160, protein: 10.0, fat: 5.9, carbs: 16.4 }
 cooked_g_est: 152
 nutrition_status: повний
+author_nutrition: { kcal: 242, protein: 14, fat: 12, carbs: 19, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 5. За бажанням посип свіжою зеленню й подавай теплим.
 ## Поради
 - Розділ книги: Хлібні сніданки.
-- За даними автора: 242 ккал на порцію, Б/Ж/В 14/12/19 г.

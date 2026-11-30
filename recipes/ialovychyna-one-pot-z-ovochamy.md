@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 465, protein: 44.0, fat: 21.2, carbs: 28.4 }
 nutrition_per_100g: { kcal: 63, protein: 6.0, fat: 2.9, carbs: 3.9 }
 cooked_g_est: 736
 nutrition_status: повний
+author_nutrition: { kcal: 536, protein: 40, fat: 28, carbs: 32, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,4 +45,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Вечері у різних поєднаннях.
 - Найкращий кандидат на «зробити 2 порції одразу»: час той самий, а їжа на завтра готова.
-- За даними автора: 536 ккал на порцію, Б/Ж/В 40/28/32 г.

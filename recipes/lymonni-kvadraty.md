@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 109, protein: 3.7, fat: 9.2, carbs: 3.0 }
 nutrition_per_100g: { kcal: 324, protein: 11.1, fat: 27.4, carbs: 8.9 }
 cooked_g_est: 403
 nutrition_status: повний
+author_nutrition: { kcal: 104, protein: 2.9, fat: 8.8, carbs: 2.3, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 5. Остуди й наріж на 12 квадратів.
 ## Поради
 - Розділ книги: Десерти з підсолоджувачем.
-- За даними автора: 104 ккал на порцію, Б/Ж/В 2.9/8.8/2.3 г.

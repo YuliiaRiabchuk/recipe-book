@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 335, protein: 32.3, fat: 10.4, carbs: 28.7 }
 nutrition_per_100g: { kcal: 135, protein: 13.1, fat: 4.2, carbs: 11.6 }
 cooked_g_est: 247
 nutrition_status: повний
+author_nutrition: { kcal: 327, protein: 30, fat: 11, carbs: 29, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,4 +37,3 @@ added: 2026-11-15
 3. Виклади начинку на крекери безпосередньо перед подаванням.
 ## Поради
 - Розділ книги: Крекери, хлібці та хрусткі основи.
-- За даними автора: 327 ккал на порцію, Б/Ж/В 30/11/29 г.

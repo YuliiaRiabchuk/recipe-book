@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 502, protein: 35.5, fat: 16.8, carbs: 51.6 }
 nutrition_per_100g: { kcal: 127, protein: 9.0, fat: 4.3, carbs: 13.1 }
 cooked_g_est: 394
 nutrition_status: повний
+author_nutrition: { kcal: 551, protein: 33, fat: 23, carbs: 54, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 - Розділ книги: Білкові вечері з птиці.
 - Подача: збризни лимоном, за бажанням наріж курку слайсами.
 - P.S. Якщо батат карамелізується занадто швидко, зменш температуру до 200°C на останні 10 хв.
-- За даними автора: 551 ккал на порцію, Б/Ж/В 33/23/54 г.

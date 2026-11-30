@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 354, protein: 42.8, fat: 12.2, carbs: 17.5 }
 nutrition_per_100g: { kcal: 51, protein: 6.1, fat: 1.8, carbs: 2.5 }
 cooked_g_est: 697
 nutrition_status: повний
+author_nutrition: { kcal: 342, protein: 43, fat: 9, carbs: 20, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,4 +41,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Супи та рагу.
 - Це «суп-миска», а не каструля: вихід комфортний на 1 вечерю.
-- За даними автора: 342 ккал на порцію, Б/Ж/В 43/9/20 г.

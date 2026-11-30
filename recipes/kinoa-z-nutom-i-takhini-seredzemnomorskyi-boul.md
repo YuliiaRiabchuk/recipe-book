@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 805, protein: 35.6, fat: 27.6, carbs: 110.7 }
 nutrition_per_100g: { kcal: 93, protein: 4.1, fat: 3.2, carbs: 12.8 }
 cooked_g_est: 866
 nutrition_status: повний
+author_nutrition: { kcal: 762, protein: 34, fat: 29, carbs: 95, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,4 +41,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Повноцінна тарілка: крупа + білок.
 - Прогрів нуту 2–3 хв — дрібниця, але смак стає в рази кращий.
-- За даними автора: 762 ккал на порцію, Б/Ж/В 34/29/95 г.

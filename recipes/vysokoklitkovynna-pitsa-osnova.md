@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 61, protein: 2.4, fat: 1.1, carbs: 12.2 }
 nutrition_per_100g: { kcal: 248, protein: 9.8, fat: 4.3, carbs: 49.1 }
 cooked_g_est: 198
 nutrition_status: повний
+author_nutrition: { kcal: 55, protein: 2.1, fat: 0.9, carbs: 10.5, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 5. Викладі на пергамент і випікай 10–12 хв при 200 °C до легкого рум'янцю.
 ## Поради
 - Розділ книги: Піца основи.
-- За даними автора: 55 ккал на порцію, Б/Ж/В 2.1/0.9/10.5 г.

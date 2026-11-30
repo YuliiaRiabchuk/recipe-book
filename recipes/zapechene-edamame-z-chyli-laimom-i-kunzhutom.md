@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 295, protein: 21.6, fat: 15.0, carbs: 23.0 }
 nutrition_per_100g: { kcal: 141, protein: 10.3, fat: 7.2, carbs: 10.9 }
 cooked_g_est: 210
 nutrition_status: повний
+author_nutrition: { kcal: 319, protein: 23, fat: 16, carbs: 26, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,4 +35,3 @@ added: 2026-11-15
 3. Запікай 17–20 хв за 210°C, один раз перемішавши. Готове едамаме змішай із соєвим соусом і соком лайма, посип кунжутом.
 ## Поради
 - Розділ книги: Ситні рослинні перекуси.
-- За даними автора: 319 ккал на порцію, Б/Ж/В 23/16/26 г.

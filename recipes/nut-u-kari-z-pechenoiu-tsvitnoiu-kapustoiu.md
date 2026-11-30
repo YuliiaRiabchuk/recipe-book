@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 704, protein: 28.3, fat: 31.8, carbs: 86.9 }
 nutrition_per_100g: { kcal: 108, protein: 4.3, fat: 4.9, carbs: 13.3 }
 cooked_g_est: 652
 nutrition_status: повний
+author_nutrition: { kcal: 619, protein: 24, fat: 29, carbs: 67, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 - Розділ книги: Бобові страви.
 - Подача: лимон і зелень.
 - P.S. Запечена капуста дає горіхову нотку, саме вона робить страву дорожчою на смак.
-- За даними автора: 619 ккал на порцію, Б/Ж/В 24/29/67 г.

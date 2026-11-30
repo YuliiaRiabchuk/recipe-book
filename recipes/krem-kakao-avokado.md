@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 119, protein: 2.3, fat: 10.5, carbs: 8.6 }
 nutrition_per_100g: { kcal: 151, protein: 2.9, fat: 13.3, carbs: 11.0 }
 cooked_g_est: 472
 nutrition_status: повний
+author_nutrition: { kcal: 160, protein: 3.3, fat: 12.2, carbs: 10.9, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,4 +34,3 @@ added: 2026-11-15
 6. Подавай охолодженим, посипавши какао чи горіхами.
 ## Поради
 - Розділ книги: Топінги та креми.
-- За даними автора: 160 ккал на 100 г, Б/Ж/В 3.3/12.2/10.9 г.

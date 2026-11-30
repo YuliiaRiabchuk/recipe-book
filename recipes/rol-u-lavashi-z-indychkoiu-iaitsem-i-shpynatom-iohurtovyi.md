@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 645, protein: 60.9, fat: 21.9, carbs: 50.9 }
 nutrition_per_100g: { kcal: 97, protein: 9.1, fat: 3.3, carbs: 7.6 }
 cooked_g_est: 667
 nutrition_status: повний
+author_nutrition: { kcal: 672, protein: 59, fat: 27, carbs: 48, per: порція }
 nutrition_notes: ["філе індички: вага готового продукту, пораховано як 133 г сирого"]
 status: спробувати
 rating: null
@@ -45,4 +46,3 @@ added: 2026-11-15
 - Розділ книги: Street-style сніданки.
 - P.S.: клади начинку ближче до краю й не перевантажуй, рол легше згортається і не розкривається.
 - Варіація: замість шпинату можна взяти руколу.
-- За даними автора: 672 ккал на порцію, Б/Ж/В 59/27/48 г.

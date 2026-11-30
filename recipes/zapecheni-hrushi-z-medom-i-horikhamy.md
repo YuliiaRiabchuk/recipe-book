@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 254, protein: 3.7, fat: 13.3, carbs: 35.6 }
 nutrition_per_100g: { kcal: 124, protein: 1.8, fat: 6.5, carbs: 17.4 }
 cooked_g_est: 205
 nutrition_status: повний
+author_nutrition: { kcal: 303, protein: 4, fat: 13, carbs: 45, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,4 +33,3 @@ added: 2026-11-15
 5. Запікай у духовці, розігрітій до 180 °C, 20–25 хв, поки груша не стане м'якою й ароматною.
 ## Поради
 - Розділ книги: Десертні, але збалансовані.
-- За даними автора: 303 ккал на порцію, Б/Ж/В 4/13/45 г.

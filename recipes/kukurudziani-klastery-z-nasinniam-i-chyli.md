@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 345, protein: 13.2, fat: 17.4, carbs: 40.0 }
 nutrition_per_100g: { kcal: 175, protein: 6.7, fat: 8.9, carbs: 20.3 }
 cooked_g_est: 197
 nutrition_status: повний
+author_nutrition: { kcal: 334, protein: 14, fat: 17, carbs: 37, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 4. Запікай 18–22 хв за 190°C до золотистих країв, повністю охолодь на деку, щоб кластери стали хрусткими.
 ## Поради
 - Розділ книги: Хрусткі снеки.
-- За даними автора: 334 ккал на порцію, Б/Ж/В 14/17/37 г.

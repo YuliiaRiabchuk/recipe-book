@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 242, protein: 28.4, fat: 5.5, carbs: 22.8 }
 nutrition_per_100g: { kcal: 85, protein: 10.0, fat: 1.9, carbs: 8.0 }
 cooked_g_est: 284
 nutrition_status: повний
+author_nutrition: { kcal: 238, protein: 26, fat: 6, carbs: 24, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 4. Змасти рештою глазурі, посип кунжутом і нарізаною кінзою. Подавай одразу.
 ## Поради
 - Розділ книги: Ситні білкові перекуси.
-- За даними автора: 238 ккал на порцію, Б/Ж/В 26/6/24 г.

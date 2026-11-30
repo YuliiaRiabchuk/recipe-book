@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 239, protein: 23.4, fat: 4.7, carbs: 26.3 }
 nutrition_per_100g: { kcal: 97, protein: 9.4, fat: 1.9, carbs: 10.6 }
 cooked_g_est: 248
 nutrition_status: повний
+author_nutrition: { kcal: 249, protein: 24, fat: 7, carbs: 23, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,4 +35,3 @@ added: 2026-11-15
 3. Кріспи змасти гірчичним кремом, виклади руколу, огірок і ростбіф. Подавай одразу.
 ## Поради
 - Розділ книги: Крекери, хлібці та хрусткі основи.
-- За даними автора: 249 ккал на порцію, Б/Ж/В 24/7/23 г.

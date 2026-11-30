@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 619, protein: 46.8, fat: 22.5, carbs: 66.7 }
 nutrition_per_100g: { kcal: 116, protein: 8.8, fat: 4.2, carbs: 12.5 }
 cooked_g_est: 532
 nutrition_status: повний
+author_nutrition: { kcal: 562, protein: 36, fat: 19, carbs: 62, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 5. Влий соєвий соус і сік лайма, перемішай і подавай.
 ## Поради
 - Розділ книги: Паста й локшина з білком.
-- За даними автора: 562 ккал на порцію, Б/Ж/В 36/19/62 г.

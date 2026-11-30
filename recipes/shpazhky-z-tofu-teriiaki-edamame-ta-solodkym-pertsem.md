@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 439, protein: 36.8, fat: 22.3, carbs: 32.0 }
 nutrition_per_100g: { kcal: 122, protein: 10.2, fat: 6.2, carbs: 8.9 }
 cooked_g_est: 359
 nutrition_status: повний
+author_nutrition: { kcal: 430, protein: 33, fat: 22, carbs: 31, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,4 +41,3 @@ added: 2026-11-15
 4. Нанизай на шпажки тофу, перець і едамаме, посип кунжутом і подавай теплими.
 ## Поради
 - Розділ книги: Перекуси на шпажках.
-- За даними автора: 430 ккал на порцію, Б/Ж/В 33/22/31 г.

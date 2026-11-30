@@ -31,6 +31,7 @@ nutrition_per_serving: { kcal: 618, protein: 47.6, fat: 30.7, carbs: 37.7 }
 nutrition_per_100g: { kcal: 125, protein: 9.6, fat: 6.2, carbs: 7.6 }
 cooked_g_est: 495
 nutrition_status: повний
+author_nutrition: { kcal: 673, protein: 39, fat: 35, carbs: 38, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,4 +45,3 @@ added: 2026-11-15
 6. Збери: хліб, салат, кабачок, помідор, курка, яйця пашот, полий соусом.
 ## Поради
 - Розділ книги: Хлібні сніданки.
-- За даними автора: 673 ккал на порцію, Б/Ж/В 39/35/38 г.

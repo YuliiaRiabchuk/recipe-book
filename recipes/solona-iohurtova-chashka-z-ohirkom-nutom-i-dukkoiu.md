@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 417, protein: 27.6, fat: 18.5, carbs: 39.4 }
 nutrition_per_100g: { kcal: 94, protein: 6.2, fat: 4.1, carbs: 8.8 }
 cooked_g_est: 446
 nutrition_status: повний
+author_nutrition: { kcal: 404, protein: 25, fat: 18, carbs: 39, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 3. Виклади йогурт у чашку, додай огірок, томати й нут. Полий олією та лимонним соком, посип дуккою.
 ## Поради
 - Розділ книги: Перекуси з яєць, сиру та йогурту.
-- За даними автора: 404 ккал на порцію, Б/Ж/В 25/18/39 г.

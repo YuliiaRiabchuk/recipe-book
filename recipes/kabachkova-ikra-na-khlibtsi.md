@@ -19,6 +19,7 @@ nutrition_per_serving: { kcal: 73, protein: 1.6, fat: 0.3, carbs: 16.4 }
 nutrition_per_100g: { kcal: 366, protein: 7.9, fat: 1.3, carbs: 82.2 }
 cooked_g_est: 20
 nutrition_status: частковий
+author_nutrition: { kcal: 205, protein: 4, fat: 10, carbs: 24, per: порція }
 nutrition_missing: ["кабачкова ікра (немає у словнику)"]
 status: спробувати
 rating: null
@@ -32,4 +33,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Овочеве та квашене.
 - Час 5 хв без приготування ікри: ікра має бути вже готова.
-- За даними автора: 205 ккал на порцію, Б/Ж/В 4/10/24 г.

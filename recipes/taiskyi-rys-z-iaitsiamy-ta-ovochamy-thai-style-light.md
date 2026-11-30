@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 430, protein: 19.3, fat: 15.7, carbs: 53.2 }
 nutrition_per_100g: { kcal: 90, protein: 4.0, fat: 3.3, carbs: 11.1 }
 cooked_g_est: 478
 nutrition_status: повний
+author_nutrition: { kcal: 460, protein: 21, fat: 20, carbs: 59, per: порція }
 nutrition_notes: ["рис: вага готового продукту, пораховано як 46 г сухого"]
 status: спробувати
 rating: null
@@ -41,5 +42,3 @@ added: 2026-11-15
 6. Додай яйця зверху.
 7. Поліви соєвим соусом та лаймовим або лимонним соком, посип кунжутом.
 8. Додай зелену цибулю зверху.
-## Поради
-- За даними автора: 460 ккал на порцію, Б/Ж/В 21/20/59 г.

@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 284, protein: 27.7, fat: 9.6, carbs: 23.3 }
 nutrition_per_100g: { kcal: 109, protein: 10.6, fat: 3.7, carbs: 9.0 }
 cooked_g_est: 260
 nutrition_status: повний
+author_nutrition: { kcal: 302, protein: 34, fat: 9, carbs: 22, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 4. Змішай усі інгредієнти соусу й подавай з теплими котлетками.
 ## Поради
 - Розділ книги: Ситні білкові перекуси.
-- За даними автора: 302 ккал на порцію, Б/Ж/В 34/9/22 г.

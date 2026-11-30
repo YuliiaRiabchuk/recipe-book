@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 284, protein: 22.4, fat: 10.7, carbs: 24.1 }
 nutrition_per_100g: { kcal: 158, protein: 12.5, fat: 5.9, carbs: 13.4 }
 cooked_g_est: 180
 nutrition_status: повний
+author_nutrition: { kcal: 155, protein: 13.4, fat: 7.5, carbs: 8.5, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Корисний хліб.
 - Порція 180 г: 282 ккал. Підготовка 5 хв, приготування 5 хв.
-- За даними автора: 155 ккал на 100 г, Б/Ж/В 13.4/7.5/8.5 г.

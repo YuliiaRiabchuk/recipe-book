@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 10, protein: 0.2, fat: 0.1, carbs: 2.8 }
 nutrition_per_100g: { kcal: 9, protein: 0.2, fat: 0.1, carbs: 2.6 }
 cooked_g_est: 438
 nutrition_status: повний
+author_nutrition: { kcal: 12, protein: 0, fat: 0, carbs: 2.9, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,4 +34,3 @@ added: 2026-11-15
 5. Постав у холодильник на 2–3 год до застигання.
 ## Поради
 - Розділ книги: Десерти з підсолоджувачем.
-- За даними автора: 12 ккал на порцію, Б/Ж/В 0/0/2.9 г.

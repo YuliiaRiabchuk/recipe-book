@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 374, protein: 14.3, fat: 32.0, carbs: 13.3 }
 nutrition_per_100g: { kcal: 473, protein: 18.2, fat: 40.5, carbs: 16.8 }
 cooked_g_est: 79
 nutrition_status: повний
+author_nutrition: { kcal: 376, protein: 14, fat: 32, carbs: 14, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,4 +35,3 @@ added: 2026-11-15
 3. Розклади одним шаром на пергаменті й запікай 12–15 хв за 170°C, один раз перемішай. Повністю охолодь.
 ## Поради
 - Розділ книги: Хрусткі снеки.
-- За даними автора: 376 ккал на порцію, Б/Ж/В 14/32/14 г.

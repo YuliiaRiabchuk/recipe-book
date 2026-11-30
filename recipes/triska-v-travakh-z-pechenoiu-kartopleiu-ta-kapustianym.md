@@ -33,6 +33,7 @@ nutrition_per_serving: { kcal: 559, protein: 44.1, fat: 17.3, carbs: 59.5 }
 nutrition_per_100g: { kcal: 84, protein: 6.6, fat: 2.6, carbs: 8.9 }
 cooked_g_est: 667
 nutrition_status: повний
+author_nutrition: { kcal: 588, protein: 46, fat: 20, carbs: 62, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -46,4 +47,3 @@ added: 2026-11-15
 6. Виклади тріску, поруч картоплю й салат. Перед подачею збризни рибу кількома краплями лимона.
 ## Поради
 - Розділ книги: Риба та морепродукти.
-- За даними автора: 588 ккал на порцію, Б/Ж/В 46/20/62 г.

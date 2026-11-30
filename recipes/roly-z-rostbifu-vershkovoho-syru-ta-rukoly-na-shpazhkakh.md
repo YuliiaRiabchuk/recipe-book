@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 233, protein: 27.1, fat: 9.3, carbs: 11.3 }
 nutrition_per_100g: { kcal: 82, protein: 9.6, fat: 3.3, carbs: 4.0 }
 cooked_g_est: 283
 nutrition_status: повний
+author_nutrition: { kcal: 236, protein: 29, fat: 7, carbs: 18, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,4 +35,3 @@ added: 2026-11-15
 3. Закріпи кожен рол короткою шпажкою й подавай охолодженим.
 ## Поради
 - Розділ книги: Перекуси на шпажках.
-- За даними автора: 236 ккал на порцію, Б/Ж/В 29/7/18 г.

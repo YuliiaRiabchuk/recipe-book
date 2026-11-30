@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 458, protein: 30.3, fat: 12.7, carbs: 54.5 }
 nutrition_per_100g: { kcal: 124, protein: 8.2, fat: 3.4, carbs: 14.8 }
 cooked_g_est: 368
 nutrition_status: повний
+author_nutrition: { kcal: 349, protein: 32, fat: 13, carbs: 64, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -42,5 +43,4 @@ photo: img/taiskyi-red-sup.jpg
 7. Вичави зверху сік лайма.
 ## Поради
 - Раціон 1550 ккал, тиждень 4, день 3–4, вечеря.
-- За даними автора: 349 ккал на порцію, Б/Ж/В 32/13/64 г.
 - Заміни (у тій же кількості): фунчоза → інша лапша або спагеті твердих сортів; куряче філе → телятина, філе кролика чи індички, риба; морква → інші овочі.

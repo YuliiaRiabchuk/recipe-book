@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 459, protein: 30.6, fat: 28.2, carbs: 23.9 }
 nutrition_per_100g: { kcal: 75, protein: 5.0, fat: 4.6, carbs: 3.9 }
 cooked_g_est: 611
 nutrition_status: повний
+author_nutrition: { kcal: 491, protein: 36, fat: 30, carbs: 22, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 6. Виклади фріттату на тарілку, поруч додай салат і подавай одразу.
 ## Поради
 - Розділ книги: Середземноморські та «кафешні».
-- За даними автора: 491 ккал на порцію, Б/Ж/В 36/30/22 г.

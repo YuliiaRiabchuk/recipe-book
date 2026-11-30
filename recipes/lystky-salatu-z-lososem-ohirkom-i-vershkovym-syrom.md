@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 278, protein: 26.5, fat: 14.9, carbs: 9.9 }
 nutrition_per_100g: { kcal: 77, protein: 7.3, fat: 4.1, carbs: 2.7 }
 cooked_g_est: 363
 nutrition_status: повний
+author_nutrition: { kcal: 219, protein: 23, fat: 11, carbs: 8, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 3. Змасти листя салату сирним кремом, додай огірок, редиску, лосось і каперси. Подавай одразу.
 ## Поради
 - Розділ книги: Листки салату, норі та спрінг-роли.
-- За даними автора: 219 ккал на порцію, Б/Ж/В 23/11/8 г.

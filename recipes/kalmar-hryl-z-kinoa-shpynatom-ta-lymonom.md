@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 506, protein: 41.9, fat: 16.6, carbs: 47.2 }
 nutrition_per_100g: { kcal: 115, protein: 9.5, fat: 3.8, carbs: 10.7 }
 cooked_g_est: 441
 nutrition_status: повний
+author_nutrition: { kcal: 504, protein: 41, fat: 15, carbs: 49, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 6. Подача: кіноа, шпинат і кальмар. Посип зеленню, додай кілька крапель олії та лимонного соку.
 ## Поради
 - Розділ книги: Риба та морепродукти.
-- За даними автора: 504 ккал на порцію, Б/Ж/В 41/15/49 г.

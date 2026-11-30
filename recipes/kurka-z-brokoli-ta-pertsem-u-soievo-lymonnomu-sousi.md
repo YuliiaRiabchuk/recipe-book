@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 619, protein: 62.1, fat: 14.9, carbs: 61.1 }
 nutrition_per_100g: { kcal: 91, protein: 9.1, fat: 2.2, carbs: 9.0 }
 cooked_g_est: 681
 nutrition_status: повний
+author_nutrition: { kcal: 601, protein: 61, fat: 16, carbs: 57, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 6. Додай рис, перемішуй 20–30 с, влий соус і прогрій 20–40 с; зніми з вогню та всип зелену цибулю або кінзу й кунжут.
 ## Поради
 - Розділ книги: Wok-обіди.
-- За даними автора: 601 ккал на порцію, Б/Ж/В 61/16/57 г.

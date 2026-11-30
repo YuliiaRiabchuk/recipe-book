@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 431, protein: 28.2, fat: 20.8, carbs: 33.5 }
 nutrition_per_100g: { kcal: 125, protein: 8.2, fat: 6.0, carbs: 9.7 }
 cooked_g_est: 345
 nutrition_status: повний
+author_nutrition: { kcal: 448, protein: 28, fat: 23, carbs: 39, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,4 +37,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Хлібні сніданки.
 - P.S.: під час їжі проколи жовток, він стане соусом для сендвіча.
-- За даними автора: 448 ккал на порцію, Б/Ж/В 28/23/39 г.

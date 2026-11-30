@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 592, protein: 46.2, fat: 15.6, carbs: 67.6 }
 nutrition_per_100g: { kcal: 91, protein: 7.1, fat: 2.4, carbs: 10.4 }
 cooked_g_est: 648
 nutrition_status: повний
+author_nutrition: { kcal: 566, protein: 47, fat: 13, carbs: 64, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 5. Додай пасту й курку, перемішай, прогрій 1 хв і подавай.
 ## Поради
 - Розділ книги: Паста й локшина з білком.
-- За даними автора: 566 ккал на порцію, Б/Ж/В 47/13/64 г.

@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 389, protein: 30.3, fat: 20.8, carbs: 21.4 }
 nutrition_per_100g: { kcal: 105, protein: 8.2, fat: 5.6, carbs: 5.8 }
 cooked_g_est: 370
 nutrition_status: повний
+author_nutrition: { kcal: 388, protein: 30, fat: 20, carbs: 22, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -35,5 +36,4 @@ photo: img/nizhna-rybka-z-ovochamy-ta-horikhovym-sousom.jpg
 4. Розріж рибу навпіл і виклади зверху на овочі.
 ## Поради
 - Раціон 1550 ккал, тиждень 3, день 7–8, вечеря.
-- За даними автора: 388 ккал на порцію, Б/Ж/В 30/20/22 г.
 - Заміни (у тій же кількості): лосось → інша риба або морепродукти; броколі, цвітна капуста, морква → інші овочі, зокрема заморожені.

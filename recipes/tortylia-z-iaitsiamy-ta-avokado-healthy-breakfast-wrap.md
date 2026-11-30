@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 458, protein: 21.5, fat: 23.0, carbs: 43.5 }
 nutrition_per_100g: { kcal: 110, protein: 5.1, fat: 5.5, carbs: 10.4 }
 cooked_g_est: 418
 nutrition_status: повний
+author_nutrition: { kcal: 497, protein: 20, fat: 45, carbs: 49, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +38,3 @@ added: 2026-11-15
 4. Змішай йогурт з лаймовим або лимонним соком і дрібкою солі.
 5. Виклади на тортилью салат, яйця, помідори, авокадо.
 6. Поліви йогуртовим соусом, загорни тортилью в рол.
-## Поради
-- За даними автора: 497 ккал на порцію, Б/Ж/В 20/45/49 г.

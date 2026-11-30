@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 333, protein: 42.7, fat: 7.9, carbs: 23.0 }
 nutrition_per_100g: { kcal: 130, protein: 16.6, fat: 3.1, carbs: 9.0 }
 cooked_g_est: 257
 nutrition_status: повний
+author_nutrition: { kcal: 346, protein: 46, fat: 10, carbs: 18, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,4 +33,3 @@ added: 2026-11-15
 4. Охолоди 10 хв, прикрась цедрою.
 ## Поради
 - Розділ книги: Муси і креми в склянках.
-- За даними автора: 346 ккал на порцію, Б/Ж/В 46/10/18 г.

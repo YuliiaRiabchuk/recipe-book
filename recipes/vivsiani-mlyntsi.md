@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 412, protein: 19.4, fat: 11.7, carbs: 57.5 }
 nutrition_per_100g: { kcal: 198, protein: 9.3, fat: 5.6, carbs: 27.6 }
 cooked_g_est: 208
 nutrition_status: повний
+author_nutrition: { kcal: 411, protein: 19, fat: 12, carbs: 54, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,4 +34,3 @@ added: 2026-11-15
 5. Смаж млинці на середньому вогні до золотистої скоринки з обох боків.
 ## Поради
 - Розділ книги: Класичні солодкі сніданки.
-- За даними автора: 411 ккал на порцію, Б/Ж/В 19/12/54 г.

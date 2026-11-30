@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 565, protein: 30.6, fat: 29.5, carbs: 42.3 }
 nutrition_per_100g: { kcal: 196, protein: 10.6, fat: 10.2, carbs: 14.6 }
 cooked_g_est: 289
 nutrition_status: повний
+author_nutrition: { kcal: 560, protein: 30, fat: 29, carbs: 42, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Хлібні сніданки.
 - P.S.: щоб зріз був рівний, охолоди сендвіч із начинкою 5–10 хв перед нарізанням.
-- За даними автора: 560 ккал на порцію, Б/Ж/В 30/29/42 г.

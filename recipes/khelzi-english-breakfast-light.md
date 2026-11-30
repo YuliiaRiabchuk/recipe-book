@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 394, protein: 48.5, fat: 16.0, carbs: 16.2 }
 nutrition_per_100g: { kcal: 78, protein: 9.6, fat: 3.2, carbs: 3.2 }
 cooked_g_est: 504
 nutrition_status: повний
+author_nutrition: { kcal: 405, protein: 49, fat: 22, carbs: 14, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 7. Яйця приготуй окремо (яєчня або скрембл) 2–3 хв і подай поруч.
 ## Поради
 - Розділ книги: Сніданки країн світу.
-- За даними автора: 405 ккал на порцію, Б/Ж/В 49/22/14 г.

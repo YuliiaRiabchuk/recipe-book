@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 590, protein: 37.2, fat: 23.9, carbs: 58.1 }
 nutrition_per_100g: { kcal: 115, protein: 7.2, fat: 4.7, carbs: 11.3 }
 cooked_g_est: 514
 nutrition_status: повний
+author_nutrition: { kcal: 659, protein: 35, fat: 32, carbs: 58, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,4 +37,3 @@ added: 2026-11-15
 6. Подавай з грецьким йогуртом зверху або поруч.
 ## Поради
 - Розділ книги: Сніданки країн світу.
-- За даними автора: 659 ккал на порцію, Б/Ж/В 35/32/58 г.

@@ -24,6 +24,7 @@ photo: img/nalysnyky-tar-tar.jpg
 nutrition_per_serving: { kcal: 1065, protein: 77.4, fat: 43.6, carbs: 88.1 }
 nutrition_per_100g: { kcal: 186, protein: 13.5, fat: 7.6, carbs: 15.3 }
 nutrition_status: повний
+author_nutrition: { kcal: 171, protein: 16, fat: 6, carbs: 15, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -38,4 +39,4 @@ added: 2026-10-16
 3. Загорни зручним способом.
 ## Поради
 - Подавай із соусом: змішай грецький йогурт, подрібнений огірок і лимонний сік.
-- За даними автора: 171 ккал на 100 г, Б/Ж/В 16/6/15 г. Вага готової страви 574 г.
+- Вага готової страви 574 г.

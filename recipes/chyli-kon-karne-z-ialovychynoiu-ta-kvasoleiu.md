@@ -32,6 +32,7 @@ nutrition_per_serving: { kcal: 617, protein: 52.7, fat: 21.1, carbs: 57.2 }
 nutrition_per_100g: { kcal: 97, protein: 8.2, fat: 3.3, carbs: 9.0 }
 cooked_g_est: 639
 nutrition_status: повний
+author_nutrition: { kcal: 692, protein: 54, fat: 26, carbs: 60, per: порція }
 nutrition_notes: ["фарш з яловичини: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -46,4 +47,3 @@ added: 2026-11-15
 6. Посип кінзою або петрушкою та зеленою цибулею, за бажанням кілька крапель лимонного соку.
 ## Поради
 - Розділ книги: Яловичина та телятина.
-- За даними автора: 692 ккал на порцію, Б/Ж/В 54/26/60 г.

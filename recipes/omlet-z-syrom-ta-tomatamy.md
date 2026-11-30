@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 312, protein: 22.5, fat: 20.5, carbs: 10.4 }
 nutrition_per_100g: { kcal: 97, protein: 7.0, fat: 6.4, carbs: 3.2 }
 cooked_g_est: 322
 nutrition_status: повний
+author_nutrition: { kcal: 343, protein: 22, fat: 24, carbs: 10, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 6. Натри сир на дрібній тертці, посип омлет і накрий кришкою на 1 хв.
 ## Поради
 - Розділ книги: Сніданки країн світу.
-- За даними автора: 343 ккал на порцію, Б/Ж/В 22/24/10 г.

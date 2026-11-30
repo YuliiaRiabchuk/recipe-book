@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 356, protein: 17.3, fat: 12.7, carbs: 47.0 }
 nutrition_per_100g: { kcal: 228, protein: 11.1, fat: 8.1, carbs: 30.1 }
 cooked_g_est: 156
 nutrition_status: повний
+author_nutrition: { kcal: 353, protein: 16, fat: 13, carbs: 48, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 3. Розподіли у 5–6 невеликих силіконових форм і випікай 15–18 хв при 180°C. Залиш у формах на 5 хв, потім виймай і охолоди.
 ## Поради
 - Розділ книги: Мафіни, брауні та корисна випічка.
-- За даними автора: 353 ккал на порцію, Б/Ж/В 16/13/48 г.

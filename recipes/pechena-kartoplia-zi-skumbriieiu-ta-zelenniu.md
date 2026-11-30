@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 598, protein: 27.3, fat: 24.5, carbs: 70.0 }
 nutrition_per_100g: { kcal: 102, protein: 4.7, fat: 4.2, carbs: 12.0 }
 cooked_g_est: 585
 nutrition_status: повний
+author_nutrition: { kcal: 609, protein: 29, fat: 29, carbs: 65, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,4 +41,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Повноцінна тарілка: крупа + білок.
 - Для менш жирної страви візьми білу рибу 180–200 г і запікай її 12–14 хв.
-- За даними автора: 609 ккал на порцію, Б/Ж/В 29/29/65 г.

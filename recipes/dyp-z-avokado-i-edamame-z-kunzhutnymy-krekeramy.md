@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 444, protein: 20.5, fat: 25.1, carbs: 41.2 }
 nutrition_per_100g: { kcal: 171, protein: 7.9, fat: 9.7, carbs: 15.8 }
 cooked_g_est: 260
 nutrition_status: повний
+author_nutrition: { kcal: 451, protein: 20, fat: 28, carbs: 36, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 3. Посип кунжутом і подавай з крекерами.
 ## Поради
 - Розділ книги: Овочеві перекуси, дипи та намазки.
-- За даними автора: 451 ккал на порцію, Б/Ж/В 20/28/36 г.

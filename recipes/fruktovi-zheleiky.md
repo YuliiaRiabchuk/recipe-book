@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 8, protein: 0.1, fat: 0.0, carbs: 2.0 }
 nutrition_per_100g: { kcal: 40, protein: 0.7, fat: 0.2, carbs: 9.5 }
 cooked_g_est: 412
 nutrition_status: повний
+author_nutrition: { kcal: 8, protein: 0.1, fat: 0, carbs: 1.9, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,4 +33,3 @@ added: 2026-11-15
 5. Остуди й поставив у холодильник на 1–2 год до застигання.
 ## Поради
 - Розділ книги: Цукерки.
-- За даними автора: 8 ккал на порцію, Б/Ж/В 0.1/0/1.9 г.

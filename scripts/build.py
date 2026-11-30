@@ -27,7 +27,7 @@ WARNINGS = []
 REQUIRED = ["id", "title", "source", "category", "tags", "servings", "time", "ingredients",
             "nutrition_per_serving", "nutrition_status", "status", "rating", "added"]
 OPTIONAL = ["subcategory", "photo", "videos", "related", "form_cm",
-            "cooked_g", "nutrition_per_100g", "cooked_g_est", "nutrition_notes", "nutrition_missing"]
+            "cooked_g", "nutrition_per_100g", "cooked_g_est", "nutrition_notes", "nutrition_missing", "author_nutrition"]
 
 
 def is_num(v):
@@ -165,6 +165,9 @@ def validate(meta, body, stem):
         errs.append("розділ '## Кроки' порожній: кроки нумерованим списком 1. 2. 3.")
     else:
         errs += validate_stages(secs["Кроки"], ings if isinstance(ings, list) else [])
+    if AUTHOR_PROSE_RE.search(secs.get("Поради", "")):
+        errs.append("дані автора записано реченням у «Порадах»: вони мають бути полем author_nutrition "
+                    "(перенести: python scripts/migrate_author_nutrition.py)")
     if "Мої нотатки" in secs:
         errs.append(f"розділ '## Мої нотатки' більше не живе в рецепті: нотатки лежать у notes/{stem}.md "
                     "(перенести: python scripts/migrate_notes.py)")
@@ -241,6 +244,17 @@ def validate_optional(meta):
             errs.append("nutrition_per_100g: має бути { kcal, protein, fat, carbs }")
         elif any(n100[k] is not None and (not is_num(n100[k]) or n100[k] < 0) for k in NUTRIENT_KEYS):
             errs.append("nutrition_per_100g: невідʼємні числа або null")
+    an = meta.get("author_nutrition")
+    if an is not None:
+        if not isinstance(an, dict) or set(an) != set(NUTRIENT_KEYS) | {"per"}:
+            errs.append("author_nutrition: має бути { kcal, protein, fat, carbs, per }")
+        else:
+            if not is_num(an["kcal"]) or an["kcal"] <= 0:
+                errs.append("author_nutrition.kcal: додатне число")
+            if any(an[k] is not None and (not is_num(an[k]) or an[k] < 0) for k in ("protein", "fat", "carbs")):
+                errs.append("author_nutrition: білки, жири, вуглеводи — невідʼємні числа або null")
+            if an["per"] not in AUTHOR_PER:
+                errs.append(f"author_nutrition.per '{an['per']}': дозволено {', '.join(AUTHOR_PER)}")
     for key in ("nutrition_notes", "nutrition_missing"):
         nn = meta.get(key)
         if nn is not None and (not isinstance(nn, list) or not all(isinstance(x, str) for x in nn)):
@@ -273,21 +287,9 @@ def page_ingredient(ing, mapping, products):
     return out
 
 
-AUTHOR_RE = re.compile(r"За даними автора: ([0-9.,]+) ккал (на порцію|на 100 г)"
-                       r"(?:, Б/Ж/В ([0-9.,—]+)/([0-9.,—]+)/([0-9.,—]+) г)?")
-
-
-def author_nutrition(tips):
-    """КБЖВ, які дає автор джерела: рядок «За даними автора: …» у «Порадах»."""
-    m = AUTHOR_RE.search(tips or "")
-    if not m:
-        return None
-
-    def num(v):
-        n = re.match(r"[0-9]*\.?[0-9]+|[0-9]+\.?", (v or "").replace(",", ".", 1))
-        return float(n.group()) if n else None
-    return {"kcal": num(m.group(1)), "protein": num(m.group(3)), "fat": num(m.group(4)), "carbs": num(m.group(5)),
-            "per100": m.group(2) == "на 100 г"}
+# старий запис даних автора реченням у «Порадах»: тепер це поле author_nutrition
+AUTHOR_PROSE_RE = re.compile(r"За даними автора: [0-9.,]+ ккал на (порцію|100 г)")
+AUTHOR_PER = ["порція", "100г"]
 
 
 def shown_nutrition(rec, author):
@@ -301,7 +303,7 @@ def shown_nutrition(rec, author):
     if h.get("kcal") is not None and rec["nutrition_status"] == "повний":
         return {**calc, "src": "calc"}
     if author and author["kcal"] is not None:
-        if author["per100"]:
+        if author["per"] == "100г":
             return {**{k: author[k] for k in NUTRIENT_KEYS}, "src": "author"}
         # вага страви: з джерела, інакше більша з двох оцінок. Сума інгредієнтів у г/мл не бачить штук (яйця, овочі),
         # а оцінка розрахунку — непідтверджених продуктів; менша з них давала 800+ ккал на 100 г
@@ -331,12 +333,7 @@ def to_record(meta, body, mapping, products):
     rec["tips"] = secs.get("Поради", "")
     note = NOTES_DIR / f"{meta['id']}.md"
     rec["notes"] = note.read_text(encoding="utf-8").strip() if note.is_file() else ""
-    author = author_nutrition(rec["tips"])
-    if not author and "За даними автора" in rec["tips"]:
-        WARNINGS.append(f"recipes/{meta['id']}.md: рядок «За даними автора» не розібрано; формат: "
-                        "«За даними автора: 250 ккал на порцію, Б/Ж/В 20/10/15 г.»")
-    if author:
-        rec["author_nutrition"] = author
+    author = meta.get("author_nutrition")
     shown = shown_nutrition(rec, author)
     if shown:
         rec["nutrition_shown"] = shown

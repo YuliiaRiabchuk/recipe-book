@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 369, protein: 33.7, fat: 11.6, carbs: 31.6 }
 nutrition_per_100g: { kcal: 188, protein: 17.2, fat: 5.9, carbs: 16.1 }
 cooked_g_est: 196
 nutrition_status: повний
+author_nutrition: { kcal: 396, protein: 29, fat: 13, carbs: 38, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,4 +37,3 @@ added: 2026-11-15
 4. Вилий крем у форму, розрівняй і випікай 20–22 хв при 180 °C. Готовність перевір шпажкою: має бути суха.
 ## Поради
 - Розділ книги: Тарти.
-- За даними автора: 396 ккал на порцію, Б/Ж/В 29/13/38 г.

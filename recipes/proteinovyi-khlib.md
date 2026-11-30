@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 90, protein: 9.2, fat: 4.2, carbs: 7.0 }
 nutrition_per_100g: { kcal: 188, protein: 19.2, fat: 8.9, carbs: 14.6 }
 cooked_g_est: 574
 nutrition_status: повний
+author_nutrition: { kcal: 222, protein: 21.8, fat: 9.7, carbs: 11.9, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Корисний хліб.
 - Порція 45 г: 100 ккал; вихід 560 г готового хліба. Підготовка 15 хв, випікання 37 хв.
-- За даними автора: 222 ккал на 100 г, Б/Ж/В 21.8/9.7/11.9 г.

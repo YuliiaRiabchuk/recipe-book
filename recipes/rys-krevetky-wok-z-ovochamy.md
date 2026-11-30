@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 611, protein: 41.1, fat: 14.9, carbs: 81.1 }
 nutrition_per_100g: { kcal: 89, protein: 6.0, fat: 2.2, carbs: 11.9 }
 cooked_g_est: 684
 nutrition_status: повний
+author_nutrition: { kcal: 643, protein: 48, fat: 15, carbs: 81, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,4 +44,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Повноцінна тарілка: крупа + білок.
 - Якщо рис злипся, була зайва вода або ти перемішував його під час варіння: рис не чіпай до кінця.
-- За даними автора: 643 ккал на порцію, Б/Ж/В 48/15/81 г.

@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 303, protein: 41.6, fat: 10.8, carbs: 14.8 }
 nutrition_per_100g: { kcal: 138, protein: 18.9, fat: 4.9, carbs: 6.7 }
 cooked_g_est: 220
 nutrition_status: повний
+author_nutrition: { kcal: 355, protein: 35, fat: 21.6, carbs: 15.2, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,4 +33,3 @@ added: 2026-11-15
 5. Охолоджуй 30–40 хв, щоб мус став щільнішим.
 ## Поради
 - Розділ книги: Десерти з протеїном.
-- За даними автора: 355 ккал на порцію, Б/Ж/В 35/21.6/15.2 г.

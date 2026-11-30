@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 271, protein: 37.9, fat: 7.6, carbs: 14.1 }
 nutrition_per_100g: { kcal: 106, protein: 14.8, fat: 3.0, carbs: 5.5 }
 cooked_g_est: 256
 nutrition_status: повний
+author_nutrition: { kcal: 288, protein: 32, fat: 12, carbs: 14, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,4 +41,3 @@ added: 2026-11-15
 4. Для соусу змішай йогурт, дрібно нарізаний кріп, лимонний сік, подрібнений часник і сіль. Подавай котлетки теплими із соусом.
 ## Поради
 - Розділ книги: Ситні білкові перекуси.
-- За даними автора: 288 ккал на порцію, Б/Ж/В 32/12/14 г.

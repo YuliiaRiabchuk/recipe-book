@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 253, protein: 9.1, fat: 12.7, carbs: 30.4 }
 nutrition_per_100g: { kcal: 123, protein: 4.4, fat: 6.2, carbs: 14.8 }
 cooked_g_est: 206
 nutrition_status: повний
+author_nutrition: { kcal: 246, protein: 10, fat: 13, carbs: 47, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,4 +37,3 @@ added: 2026-11-15
 3. Виклади паштет на житні кріспи й подавай одразу.
 ## Поради
 - Розділ книги: Крекери, хлібці та хрусткі основи.
-- За даними автора: 246 ккал на порцію, Б/Ж/В 10/13/47 г.

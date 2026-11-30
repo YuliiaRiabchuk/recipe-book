@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 579, protein: 44.5, fat: 16.0, carbs: 66.5 }
 nutrition_per_100g: { kcal: 107, protein: 8.3, fat: 3.0, carbs: 12.3 }
 cooked_g_est: 539
 nutrition_status: повний
+author_nutrition: { kcal: 657, protein: 45, fat: 22, carbs: 74, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 5. Подавай з кунжутом.
 ## Поради
 - Розділ книги: Паста й локшина з білком.
-- За даними автора: 657 ккал на порцію, Б/Ж/В 45/22/74 г.

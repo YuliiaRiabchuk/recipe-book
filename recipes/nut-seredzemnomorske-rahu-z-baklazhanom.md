@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 503, protein: 19.7, fat: 16.0, carbs: 77.5 }
 nutrition_per_100g: { kcal: 64, protein: 2.5, fat: 2.0, carbs: 9.9 }
 cooked_g_est: 785
 nutrition_status: повний
+author_nutrition: { kcal: 491, protein: 18, fat: 15, carbs: 69, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,4 +45,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Супи та рагу.
 - Для «ефекту ресторану» обсмажуй баклажан саме до рум’янцю, а не просто туши.
-- За даними автора: 491 ккал на порцію, Б/Ж/В 18/15/69 г.

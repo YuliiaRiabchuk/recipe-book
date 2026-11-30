@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 373, protein: 36.4, fat: 8.7, carbs: 37.5 }
 nutrition_per_100g: { kcal: 51, protein: 5.0, fat: 1.2, carbs: 5.1 }
 cooked_g_est: 735
 nutrition_status: повний
+author_nutrition: { kcal: 378, protein: 37, fat: 8, carbs: 38, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,4 +41,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Супи та рагу.
 - Якщо кипить сильно, риба розпадається: тримай «ледь-ледь».
-- За даними автора: 378 ккал на порцію, Б/Ж/В 37/8/38 г.

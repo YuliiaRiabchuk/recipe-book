@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 592, protein: 36.3, fat: 22.8, carbs: 62.1 }
 nutrition_per_100g: { kcal: 122, protein: 7.5, fat: 4.7, carbs: 12.8 }
 cooked_g_est: 486
 nutrition_status: повний
+author_nutrition: { kcal: 580, protein: 36, fat: 22, carbs: 62, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 5. Змішай пасту та броколі з соусом без сильного нагріву. Подавай з лососем.
 ## Поради
 - Розділ книги: Паста й локшина з білком.
-- За даними автора: 580 ккал на порцію, Б/Ж/В 36/22/62 г.

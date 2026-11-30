@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 412, protein: 21.6, fat: 23.6, carbs: 29.4 }
 nutrition_per_100g: { kcal: 141, protein: 7.4, fat: 8.1, carbs: 10.1 }
 cooked_g_est: 292
 nutrition_status: повний
+author_nutrition: { kcal: 439, protein: 21, fat: 20, carbs: 44, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 8. Овочі подавай поруч свіжими або злегка приправленими сіллю й кількома краплями лимонного соку.
 ## Поради
 - Розділ книги: Хлібні сніданки.
-- За даними автора: 439 ккал на порцію, Б/Ж/В 21/20/44 г.

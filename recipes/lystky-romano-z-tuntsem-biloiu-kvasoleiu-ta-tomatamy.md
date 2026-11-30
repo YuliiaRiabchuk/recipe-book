@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 259, protein: 26.4, fat: 5.9, carbs: 28.1 }
 nutrition_per_100g: { kcal: 67, protein: 6.8, fat: 1.5, carbs: 7.2 }
 cooked_g_est: 388
 nutrition_status: повний
+author_nutrition: { kcal: 226, protein: 27, fat: 5, carbs: 20, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 3. Розподіли начинку по листках романо й подавай одразу, щоб салат залишився хрустким.
 ## Поради
 - Розділ книги: Листки салату, норі та спрінг-роли.
-- За даними автора: 226 ккал на порцію, Б/Ж/В 27/5/20 г.

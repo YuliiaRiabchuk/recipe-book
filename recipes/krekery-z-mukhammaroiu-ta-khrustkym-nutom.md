@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 175, protein: 6.4, fat: 1.6, carbs: 35.3 }
 nutrition_per_100g: { kcal: 136, protein: 5.0, fat: 1.2, carbs: 27.4 }
 cooked_g_est: 129
 nutrition_status: частковий
+author_nutrition: { kcal: 256, protein: 9, fat: 12, carbs: 30, per: порція }
 nutrition_missing: ["мухаммара (немає у словнику)"]
 status: спробувати
 rating: null
@@ -36,4 +37,3 @@ added: 2026-11-15
 5. Посип петрушкою, збризни лимонним соком і додай копчену паприку.
 ## Поради
 - Розділ книги: Хрумкі перекуси на крекерах.
-- За даними автора: 256 ккал на порцію, Б/Ж/В 9/12/30 г.

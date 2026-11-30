@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 390, protein: 43.3, fat: 21.8, carbs: 13.8 }
 nutrition_per_100g: { kcal: 59, protein: 6.6, fat: 3.3, carbs: 2.1 }
 cooked_g_est: 658
 nutrition_status: повний
+author_nutrition: { kcal: 332, protein: 34, fat: 18, carbs: 11, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Супи та рагу.
 - Місо клади тільки після вимкнення, інакше смак «переварений».
-- За даними автора: 332 ккал на порцію, Б/Ж/В 34/18/11 г.

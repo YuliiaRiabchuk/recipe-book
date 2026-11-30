@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 359, protein: 17.8, fat: 10.3, carbs: 50.4 }
 nutrition_per_100g: { kcal: 144, protein: 7.1, fat: 4.1, carbs: 20.2 }
 cooked_g_est: 250
 nutrition_status: повний
+author_nutrition: { kcal: 340, protein: 18, fat: 10, carbs: 47, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,4 +37,3 @@ added: 2026-11-15
 3. Подавай дип охолодженим із житніми кріспами.
 ## Поради
 - Розділ книги: Овочеві перекуси, дипи та намазки.
-- За даними автора: 340 ккал на порцію, Б/Ж/В 18/10/47 г.

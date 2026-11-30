@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 178, protein: 9.1, fat: 4.1, carbs: 28.6 }
 nutrition_per_100g: { kcal: 195, protein: 10.0, fat: 4.5, carbs: 31.4 }
 cooked_g_est: 364
 nutrition_status: повний
+author_nutrition: { kcal: 171, protein: 9.6, fat: 6.5, carbs: 16.5, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 4. Посип какао через ситечко й охолоджуй у холодильнику 1 год. Подавай охолодженим.
 ## Поради
 - Розділ книги: Пироги солодкі.
-- За даними автора: 171 ккал на порцію, Б/Ж/В 9.6/6.5/16.5 г.

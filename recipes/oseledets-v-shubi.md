@@ -25,6 +25,7 @@ photo: img/oseledets-v-shubi.jpg
 nutrition_per_serving: { kcal: 351, protein: 28.8, fat: 15.3, carbs: 24.6 }
 nutrition_per_100g: { kcal: 93, protein: 7.7, fat: 4.1, carbs: 6.6 }
 nutrition_status: повний
+author_nutrition: { kcal: 101, protein: 8, fat: 5, carbs: 6, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -38,4 +39,4 @@ added: 2026-10-16
 6. Розділи на дві тарілки й прикрась шматочком оселедця та яйця.
 ## Поради
 - Для прикраси можна окремо відварити перепелине яйце.
-- За даними автора: 101 ккал на 100 г, Б/Ж/В 8/5/6 г. Вага страви 750 г.
+- Вага страви 750 г.

@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 746, protein: 75.2, fat: 24.8, carbs: 52.6 }
 nutrition_per_100g: { kcal: 96, protein: 9.7, fat: 3.2, carbs: 6.8 }
 cooked_g_est: 776
 nutrition_status: повний
+author_nutrition: { kcal: 758, protein: 76, fat: 25, carbs: 54, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 6. Накрий і готуй 4–6 хв на слабкому вогні, поки верх схопиться. Посип зеленню й подавай одразу.
 ## Поради
 - Розділ книги: Вегетаріанські білкові.
-- За даними автора: 758 ккал на порцію, Б/Ж/В 76/25/54 г.

@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 355, protein: 30.4, fat: 11.9, carbs: 30.6 }
 nutrition_per_100g: { kcal: 164, protein: 14.1, fat: 5.5, carbs: 14.2 }
 cooked_g_est: 216
 nutrition_status: повний
+author_nutrition: { kcal: 155, protein: 13.3, fat: 5.9, carbs: 12.4, per: 100г }
 nutrition_notes: ["яловичий фарш: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -38,4 +39,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Булочки для бургерів.
 - Порція 320 г: 497 ккал. Приготування 8 хв, обсмажування 12 хв.
-- За даними автора: 155 ккал на 100 г, Б/Ж/В 13.3/5.9/12.4 г.

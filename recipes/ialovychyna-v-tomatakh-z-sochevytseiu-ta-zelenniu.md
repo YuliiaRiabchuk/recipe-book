@@ -33,6 +33,7 @@ nutrition_per_serving: { kcal: 643, protein: 56.3, fat: 21.2, carbs: 62.1 }
 nutrition_per_100g: { kcal: 109, protein: 9.5, fat: 3.6, carbs: 10.5 }
 cooked_g_est: 592
 nutrition_status: повний
+author_nutrition: { kcal: 698, protein: 54, fat: 26, carbs: 61, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -46,4 +47,3 @@ added: 2026-11-15
 6. Посип петрушкою, кропом і зеленою цибулею. Наприкінці додай трохи лимонного соку.
 ## Поради
 - Розділ книги: Яловичина та телятина.
-- За даними автора: 698 ккал на порцію, Б/Ж/В 54/26/61 г.

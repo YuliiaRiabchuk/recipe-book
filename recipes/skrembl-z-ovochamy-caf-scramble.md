@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 272, protein: 21.1, fat: 14.8, carbs: 17.5 }
 nutrition_per_100g: { kcal: 63, protein: 4.9, fat: 3.4, carbs: 4.0 }
 cooked_g_est: 433
 nutrition_status: повний
+author_nutrition: { kcal: 288, protein: 24, fat: 17, carbs: 15, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 7. Вилий на сковороду й готуй 2–3 хв, постійно помішуючи, до ніжного скрембла.
 ## Поради
 - Розділ книги: Сніданки країн світу.
-- За даними автора: 288 ккал на порцію, Б/Ж/В 24/17/15 г.

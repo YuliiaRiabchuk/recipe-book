@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 425, protein: 24.5, fat: 21.9, carbs: 34.8 }
 nutrition_per_100g: { kcal: 121, protein: 7.0, fat: 6.2, carbs: 9.9 }
 cooked_g_est: 350
 nutrition_status: повний
+author_nutrition: { kcal: 422, protein: 18, fat: 22, carbs: 38, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,4 +37,3 @@ added: 2026-11-15
 - Розділ книги: Сніданки з яєць.
 - Обсмажуй аспарагус одним шаром на добре розігрітій сковороді: так він підрум'яниться і не пустить сік.
 - Варіація: лимонний сік можна замінити лаймом.
-- За даними автора: 422 ккал на порцію, Б/Ж/В 18/22/38 г.

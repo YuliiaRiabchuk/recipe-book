@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 527, protein: 28.0, fat: 30.2, carbs: 35.6 }
 nutrition_per_100g: { kcal: 197, protein: 10.5, fat: 11.3, carbs: 13.3 }
 cooked_g_est: 267
 nutrition_status: повний
+author_nutrition: { kcal: 530, protein: 31, fat: 29, carbs: 45, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 5. Загорни тортилью в буріто й за бажанням обсмаж на сухій сковороді 1–2 хв з кожного боку до легкої золотистої скоринки.
 ## Поради
 - Розділ книги: Street-style сніданки.
-- За даними автора: 530 ккал на порцію, Б/Ж/В 31/29/45 г.

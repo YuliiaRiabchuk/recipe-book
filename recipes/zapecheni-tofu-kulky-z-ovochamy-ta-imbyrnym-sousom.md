@@ -32,6 +32,7 @@ nutrition_per_serving: { kcal: 389, protein: 32.2, fat: 18.4, carbs: 31.0 }
 nutrition_per_100g: { kcal: 130, protein: 10.8, fat: 6.2, carbs: 10.4 }
 cooked_g_est: 299
 nutrition_status: повний
+author_nutrition: { kcal: 370, protein: 28, fat: 18, carbs: 28, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 3. Для соусу змішай усі інгредієнти та прогрівай на слабкому вогні 1–2 хв до легкого загущення. Подавай з теплими кульками.
 ## Поради
 - Розділ книги: Ситні рослинні перекуси.
-- За даними автора: 370 ккал на порцію, Б/Ж/В 28/18/28 г.

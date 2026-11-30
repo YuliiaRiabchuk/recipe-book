@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 548, protein: 41.0, fat: 11.4, carbs: 72.0 }
 nutrition_per_100g: { kcal: 95, protein: 7.2, fat: 2.0, carbs: 12.5 }
 cooked_g_est: 574
 nutrition_status: повний
+author_nutrition: { kcal: 541, protein: 44, fat: 11, carbs: 72, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 5. Додай фунчозу та курку, перемішай і прогрій 1 хв. Подавай з кунжутом.
 ## Поради
 - Розділ книги: Паста й локшина з білком.
-- За даними автора: 541 ккал на порцію, Б/Ж/В 44/11/72 г.

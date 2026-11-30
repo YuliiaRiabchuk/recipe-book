@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 307, protein: 14.2, fat: 9.1, carbs: 43.9 }
 nutrition_per_100g: { kcal: 184, protein: 8.5, fat: 5.5, carbs: 26.3 }
 cooked_g_est: 167
 nutrition_status: повний
+author_nutrition: { kcal: 313, protein: 15, fat: 9, carbs: 45, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,4 +34,3 @@ added: 2026-11-15
 3. Запікай 28–32 хв за 200°C, перемішавши 1–2 рази. Перед подаванням трохи охолоди, тоді нут стане хрусткішим.
 ## Поради
 - Розділ книги: Ситні рослинні перекуси.
-- За даними автора: 313 ккал на порцію, Б/Ж/В 15/9/45 г.

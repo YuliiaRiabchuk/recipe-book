@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 198, protein: 15.2, fat: 5.5, carbs: 22.0 }
 nutrition_per_100g: { kcal: 107, protein: 8.2, fat: 3.0, carbs: 11.9 }
 cooked_g_est: 185
 nutrition_status: повний
+author_nutrition: { kcal: 199, protein: 19, fat: 6, carbs: 16, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,4 +33,3 @@ added: 2026-11-15
 4. Намажи на хлібці й прикрась кружечком редиски.
 ## Поради
 - Розділ книги: Сирне та молочне.
-- За даними автора: 199 ккал на порцію, Б/Ж/В 19/6/16 г.

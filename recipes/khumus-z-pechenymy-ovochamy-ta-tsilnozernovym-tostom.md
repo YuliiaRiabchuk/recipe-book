@@ -31,6 +31,7 @@ nutrition_per_serving: { kcal: 724, protein: 30.2, fat: 25.5, carbs: 100.6 }
 nutrition_per_100g: { kcal: 131, protein: 5.5, fat: 4.6, carbs: 18.2 }
 cooked_g_est: 552
 nutrition_status: повний
+author_nutrition: { kcal: 719, protein: 28, fat: 25, carbs: 101, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 4. На тарілку виклади хумус, зверху розклади теплі печені овочі, посип зеленню, збризни 1 ч.л. олії й подавай з тостами.
 ## Поради
 - Розділ книги: Середземноморські та «кафешні».
-- За даними автора: 719 ккал на порцію, Б/Ж/В 28/25/101 г.

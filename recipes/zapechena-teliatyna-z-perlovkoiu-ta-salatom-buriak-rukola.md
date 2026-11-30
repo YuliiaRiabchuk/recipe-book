@@ -32,6 +32,7 @@ nutrition_per_serving: { kcal: 786, protein: 47.8, fat: 37.7, carbs: 67.9 }
 nutrition_per_100g: { kcal: 140, protein: 8.5, fat: 6.7, carbs: 12.1 }
 cooked_g_est: 562
 nutrition_status: повний
+author_nutrition: { kcal: 742, protein: 50, fat: 29, carbs: 72, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -46,4 +47,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Яловичина та телятина.
 - Якщо буряк сирий, додатково потрібно 40–70 хв.
-- За даними автора: 742 ккал на порцію, Б/Ж/В 50/29/72 г.

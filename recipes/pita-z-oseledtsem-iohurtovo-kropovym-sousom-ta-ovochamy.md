@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 642, protein: 42.8, fat: 27.6, carbs: 62.1 }
 nutrition_per_100g: { kcal: 103, protein: 6.9, fat: 4.4, carbs: 10.0 }
 cooked_g_est: 621
 nutrition_status: повний
+author_nutrition: { kcal: 645, protein: 34, fat: 35, carbs: 56, per: порція }
 nutrition_notes: ["філе оселедця: вага готового продукту, пораховано як 146 г сирого"]
 status: спробувати
 rating: null
@@ -42,4 +43,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Street-style сніданки.
 - Варіація: замість оселедця можна взяти печену білу рибу.
-- За даними автора: 645 ккал на порцію, Б/Ж/В 34/35/56 г.

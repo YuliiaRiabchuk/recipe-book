@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 664, protein: 42.0, fat: 30.4, carbs: 59.5 }
 nutrition_per_100g: { kcal: 107, protein: 6.8, fat: 4.9, carbs: 9.6 }
 cooked_g_est: 619
 nutrition_status: повний
+author_nutrition: { kcal: 675, protein: 46, fat: 29, carbs: 62, per: порція }
 nutrition_notes: ["фарш телячий: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -42,4 +43,3 @@ added: 2026-11-15
 6. Вмішай часник і орегано, прогрій 20–30 с, з'єднай з перловкою, додай лимонний сік і перець; подавай, посипавши петрушкою.
 ## Поради
 - Розділ книги: Бобові та зернові як основа.
-- За даними автора: 675 ккал на порцію, Б/Ж/В 46/29/62 г.

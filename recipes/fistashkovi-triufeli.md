@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 57, protein: 2.8, fat: 4.2, carbs: 3.0 }
 nutrition_per_100g: { kcal: 284, protein: 13.9, fat: 21.2, carbs: 15.1 }
 cooked_g_est: 240
 nutrition_status: повний
+author_nutrition: { kcal: 57, protein: 2.9, fat: 4.6, carbs: 1.2, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,4 +33,3 @@ added: 2026-11-15
 5. Викладі на тарілку й постав у холодильник на 1 год.
 ## Поради
 - Розділ книги: Цукерки.
-- За даними автора: 57 ккал на порцію, Б/Ж/В 2.9/4.6/1.2 г.

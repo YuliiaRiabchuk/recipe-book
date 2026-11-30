@@ -30,6 +30,7 @@ photo: img/hrybna-iushka.jpg
 nutrition_per_serving: { kcal: 310, protein: 16.5, fat: 21.9, carbs: 21.7 }
 nutrition_per_100g: { kcal: 53, protein: 2.8, fat: 3.7, carbs: 3.7 }
 nutrition_status: повний
+author_nutrition: { kcal: 53, protein: 3, fat: 3, carbs: 4, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -41,4 +42,4 @@ added: 2026-10-16
 4. Додай воду, картоплю, гриби та приправу з білих грибів. Вари 20 хвилин.
 5. Посоли, поперчи й прикрась зеленню перед подачею.
 ## Поради
-- За даними автора: 53 ккал на 100 г, Б/Ж/В 3/3/4 г. Вага страви 590 г.
+- Вага страви 590 г.

@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 313, protein: 35.1, fat: 11.3, carbs: 19.7 }
 nutrition_per_100g: { kcal: 77, protein: 8.6, fat: 2.8, carbs: 4.8 }
 cooked_g_est: 408
 nutrition_status: повний
+author_nutrition: { kcal: 313, protein: 36, fat: 13, carbs: 17, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 6. Запікай 18 хв при 200°C. Дай постояти 3 хв, відкрий конверт, посип зеленню та подавай.
 ## Поради
 - Розділ книги: Овочеві запіканки з білком.
-- За даними автора: 313 ккал на порцію, Б/Ж/В 36/13/17 г.

@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 488, protein: 32.8, fat: 21.6, carbs: 51.1 }
 nutrition_per_100g: { kcal: 117, protein: 7.9, fat: 5.2, carbs: 12.3 }
 cooked_g_est: 416
 nutrition_status: повний
+author_nutrition: { kcal: 767, protein: 42, fat: 47, carbs: 49, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 - Розділ книги: Солодкі сніданкові тарілки.
 - Сироп додавай наприкінці тонкою цівкою, щоб подача залишалась акуратною.
 - Варіація: замість банана ягоди.
-- За даними автора: 767 ккал на порцію, Б/Ж/В 42/47/49 г.

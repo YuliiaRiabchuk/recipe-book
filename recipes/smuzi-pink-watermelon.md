@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 152, protein: 3.4, fat: 2.0, carbs: 34.1 }
 nutrition_per_100g: { kcal: 49, protein: 1.1, fat: 0.6, carbs: 11.0 }
 cooked_g_est: 310
 nutrition_status: повний
+author_nutrition: { kcal: 170, protein: 3, fat: 2, carbs: 35, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -30,4 +31,3 @@ added: 2026-11-15
 3. Обережно долий ківі-йогуртову суміш у склянку верхнім шаром.
 ## Поради
 - Розділ книги: Смузі.
-- За даними автора: 170 ккал на порцію, Б/Ж/В 3/2/35 г.

@@ -34,6 +34,7 @@ nutrition_per_serving: { kcal: 597, protein: 46.8, fat: 34.9, carbs: 25.1 }
 nutrition_per_100g: { kcal: 110, protein: 8.6, fat: 6.4, carbs: 4.6 }
 cooked_g_est: 544
 nutrition_status: повний
+author_nutrition: { kcal: 628, protein: 47, fat: 36, carbs: 31, per: порція }
 nutrition_notes: ["фарш з яловичини: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -46,4 +47,3 @@ added: 2026-11-15
 4. Подавай котлети з порцією хрумкого салату: найкраще, коли котлети гарячі, а салат прохолодний і свіжий.
 ## Поради
 - Розділ книги: Яловичина та телятина.
-- За даними автора: 628 ккал на порцію, Б/Ж/В 47/36/31 г.

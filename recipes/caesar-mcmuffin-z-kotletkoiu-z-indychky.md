@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 315, protein: 27.0, fat: 13.2, carbs: 23.7 }
 nutrition_per_100g: { kcal: 121, protein: 10.4, fat: 5.1, carbs: 9.1 }
 cooked_g_est: 261
 nutrition_status: повний
+author_nutrition: { kcal: 360, protein: 30, fat: 14, carbs: 25, per: порція }
 nutrition_notes: ["фарш з індички: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -44,4 +45,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Сніданки країн світу.
 - Для кремового жовтка використовуй пастеризоване яйце.
-- За даними автора: 360 ккал на порцію, Б/Ж/В 30/14/25 г.

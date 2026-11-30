@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 369, protein: 16.9, fat: 26.4, carbs: 20.6 }
 nutrition_per_100g: { kcal: 130, protein: 5.9, fat: 9.3, carbs: 7.3 }
 cooked_g_est: 284
 nutrition_status: повний
+author_nutrition: { kcal: 361, protein: 18, fat: 25, carbs: 21, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 4. Виклади на руколу, збризни сумішшю меду та лимонного соку, посип підсушеним гарбузовим насінням.
 ## Поради
 - Розділ книги: Перекуси на шпажках.
-- За даними автора: 361 ккал на порцію, Б/Ж/В 18/25/21 г.

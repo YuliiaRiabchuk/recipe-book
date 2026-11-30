@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 621, protein: 56.0, fat: 24.9, carbs: 44.8 }
 nutrition_per_100g: { kcal: 119, protein: 10.8, fat: 4.8, carbs: 8.6 }
 cooked_g_est: 520
 nutrition_status: повний
+author_nutrition: { kcal: 634, protein: 55, fat: 28, carbs: 51, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Сендвічі й бутерброди.
 - Варіація: замість курки можна взяти індичку.
-- За даними автора: 634 ккал на порцію, Б/Ж/В 55/28/51 г.

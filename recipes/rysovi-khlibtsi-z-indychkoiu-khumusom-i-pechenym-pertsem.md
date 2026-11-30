@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 371, protein: 35.4, fat: 11.7, carbs: 31.8 }
 nutrition_per_100g: { kcal: 143, protein: 13.7, fat: 4.5, carbs: 12.3 }
 cooked_g_est: 259
 nutrition_status: повний
+author_nutrition: { kcal: 389, protein: 34, fat: 13, carbs: 32, per: порція }
 nutrition_notes: ["філе індички: вага готового продукту, пораховано як 120 г сирого"]
 status: спробувати
 rating: null
@@ -35,4 +36,3 @@ added: 2026-11-15
 3. Хлібці змасти хумусом, виклади руколу, перець та індичку, приправ перцем.
 ## Поради
 - Розділ книги: Крекери, хлібці та хрусткі основи.
-- За даними автора: 389 ккал на порцію, Б/Ж/В 34/13/32 г.

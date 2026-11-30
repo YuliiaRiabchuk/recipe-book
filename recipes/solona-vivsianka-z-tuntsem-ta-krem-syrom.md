@@ -31,6 +31,7 @@ nutrition_per_serving: { kcal: 552, protein: 34.4, fat: 21.0, carbs: 61.7 }
 nutrition_per_100g: { kcal: 73, protein: 4.5, fat: 2.8, carbs: 8.1 }
 cooked_g_est: 760
 nutrition_status: повний
+author_nutrition: { kcal: 531, protein: 43, fat: 20, carbs: 45, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,4 +45,3 @@ added: 2026-11-15
 - Розділ книги: Ситні зернові сніданки.
 - P.S.: карамелізоване яблуко можна приготувати заздалегідь і перед подачею злегка підігріти.
 - Варіація: замість яблука можна взяти грушу.
-- За даними автора: 531 ккал на порцію, Б/Ж/В 43/20/45 г.

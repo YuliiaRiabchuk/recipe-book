@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 338, protein: 24.8, fat: 12.0, carbs: 38.2 }
 nutrition_per_100g: { kcal: 82, protein: 6.0, fat: 2.9, carbs: 9.3 }
 cooked_g_est: 410
 nutrition_status: повний
+author_nutrition: { kcal: 352, protein: 26, fat: 13, carbs: 39, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,4 +44,3 @@ added: 2026-11-15
 6. Перед подачею додай дижонську гірчицю тонкими краплями або подай окремо.
 ## Поради
 - Для рідкого жовтка використовуй пастеризоване яйце.
-- За даними автора: 352 ккал на порцію, Б/Ж/В 26/13/39 г.

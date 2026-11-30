@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 373, protein: 28.6, fat: 15.3, carbs: 29.3 }
 nutrition_per_100g: { kcal: 199, protein: 15.3, fat: 8.2, carbs: 15.7 }
 cooked_g_est: 187
 nutrition_status: повний
+author_nutrition: { kcal: 202, protein: 13.2, fat: 9, carbs: 17.3, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Булочки для бургерів.
 - Порція 240 г: 492 ккал. Приготування 5 хв, обсмажування 15 хв.
-- За даними автора: 202 ккал на 100 г, Б/Ж/В 13.2/9/17.3 г.

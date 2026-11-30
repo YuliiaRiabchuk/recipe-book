@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 318, protein: 13.1, fat: 15.0, carbs: 32.6 }
 nutrition_per_100g: { kcal: 315, protein: 13.0, fat: 14.8, carbs: 32.2 }
 cooked_g_est: 101
 nutrition_status: повний
+author_nutrition: { kcal: 262, protein: 11, fat: 13, carbs: 24, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,4 +32,3 @@ added: 2026-11-15
 4. Присип натертим сиром і дай трохи розплавитися.
 ## Поради
 - Розділ книги: Тісто здорове / традиційне.
-- За даними автора: 262 ккал на порцію, Б/Ж/В 11/13/24 г.

@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 666, protein: 47.3, fat: 19.9, carbs: 79.2 }
 nutrition_per_100g: { kcal: 141, protein: 10.0, fat: 4.2, carbs: 16.8 }
 cooked_g_est: 472
 nutrition_status: повний
+author_nutrition: { kcal: 720, protein: 42, fat: 31, carbs: 68, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Сніданок у банці.
 - Варіація: замість груші — яблуко.
-- За даними автора: 720 ккал на порцію, Б/Ж/В 42/31/68 г.

@@ -31,6 +31,7 @@ nutrition_per_serving: { kcal: 420, protein: 28.4, fat: 7.8, carbs: 58.6 }
 nutrition_per_100g: { kcal: 92, protein: 6.2, fat: 1.7, carbs: 12.8 }
 cooked_g_est: 457
 nutrition_status: повний
+author_nutrition: { kcal: 403, protein: 27, fat: 7, carbs: 59, per: порція }
 nutrition_notes: ["рисова локшина: вага готового продукту, пораховано як 16 г сухого"]
 status: спробувати
 rating: null
@@ -43,4 +44,3 @@ added: 2026-11-15
 4. Розріж кожен рол навпіл. Для соусу змішай йогурт, солодкий чилі-соус і сік лайма.
 ## Поради
 - Розділ книги: Ситні білкові перекуси.
-- За даними автора: 403 ккал на порцію, Б/Ж/В 27/7/59 г.

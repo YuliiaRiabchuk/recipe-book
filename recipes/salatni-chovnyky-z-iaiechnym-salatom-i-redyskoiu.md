@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 201, protein: 17.9, fat: 10.7, carbs: 8.8 }
 nutrition_per_100g: { kcal: 63, protein: 5.6, fat: 3.3, carbs: 2.7 }
 cooked_g_est: 320
 nutrition_status: повний
+author_nutrition: { kcal: 195, protein: 17, fat: 11, carbs: 8, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 3. Наріж редиску й огірок тонкими слайсами. Виклади в листя салату яєчну начинку, додай овочі й посип паприкою.
 ## Поради
 - Розділ книги: Листки салату, норі та спрінг-роли.
-- За даними автора: 195 ккал на порцію, Б/Ж/В 17/11/8 г.

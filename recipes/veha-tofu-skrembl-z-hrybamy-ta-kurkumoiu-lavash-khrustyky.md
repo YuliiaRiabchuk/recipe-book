@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 552, protein: 50.6, fat: 25.8, carbs: 43.0 }
 nutrition_per_100g: { kcal: 84, protein: 7.6, fat: 3.9, carbs: 6.5 }
 cooked_g_est: 661
 nutrition_status: повний
+author_nutrition: { kcal: 451, protein: 31, fat: 23, carbs: 32, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,4 +44,3 @@ added: 2026-11-15
 - Розділ книги: Поживні сніданки.
 - Шпинат додавай в кінці: він готується за 30–40 секунд і не втрачає текстуру.
 - Варіація: замість шпинату — рукола (додавай вже при подачі).
-- За даними автора: 451 ккал на порцію, Б/Ж/В 31/23/32 г.

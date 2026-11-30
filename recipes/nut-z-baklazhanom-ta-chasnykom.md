@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 588, protein: 25.0, fat: 16.7, carbs: 92.2 }
 nutrition_per_100g: { kcal: 80, protein: 3.4, fat: 2.3, carbs: 12.5 }
 cooked_g_est: 735
 nutrition_status: повний
+author_nutrition: { kcal: 511, protein: 20, fat: 13, carbs: 71, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,4 +44,3 @@ added: 2026-11-15
 - Розділ книги: Бобові страви.
 - Подача: лимон і зелень.
 - P.S. Баклажан спочатку обсмажуємо окремо, так смак глибший і текстура краща.
-- За даними автора: 511 ккал на порцію, Б/Ж/В 20/13/71 г.

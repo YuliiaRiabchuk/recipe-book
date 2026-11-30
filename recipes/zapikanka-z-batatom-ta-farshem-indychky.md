@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 671, protein: 45.5, fat: 23.7, carbs: 72.8 }
 nutrition_per_100g: { kcal: 113, protein: 7.6, fat: 4.0, carbs: 12.2 }
 cooked_g_est: 596
 nutrition_status: повний
+author_nutrition: { kcal: 603, protein: 43, fat: 20, carbs: 64, per: порція }
 nutrition_notes: ["фарш індички: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -39,4 +40,3 @@ added: 2026-11-15
 5. Запікай 22 хв при 200°C, потім 2 хв при 210°C. Дай постояти 5 хв і подавай.
 ## Поради
 - Розділ книги: Ситні запечені обіди.
-- За даними автора: 603 ккал на порцію, Б/Ж/В 43/20/64 г.

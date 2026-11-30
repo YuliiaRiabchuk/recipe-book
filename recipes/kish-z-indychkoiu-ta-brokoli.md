@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 161, protein: 11.5, fat: 7.1, carbs: 12.6 }
 nutrition_per_100g: { kcal: 188, protein: 13.4, fat: 8.3, carbs: 14.8 }
 cooked_g_est: 683
 nutrition_status: повний
+author_nutrition: { kcal: 142, protein: 11, fat: 6.2, carbs: 10.5, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Солоний кіш та пироги.
 - Порція 81 г: 115 ккал; вихід 650 г. Підготовка 30 хв, випікання 25 хв.
-- За даними автора: 142 ккал на 100 г, Б/Ж/В 11/6.2/10.5 г.

@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 502, protein: 41.9, fat: 33.2, carbs: 8.1 }
 nutrition_per_100g: { kcal: 147, protein: 12.2, fat: 9.7, carbs: 2.4 }
 cooked_g_est: 342
 nutrition_status: повний
+author_nutrition: { kcal: 495, protein: 43, fat: 32, carbs: 6, per: порція }
 nutrition_notes: ["фарш телятини: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -41,5 +42,4 @@ photo: img/kotletky-z-teliatyny-ta-harnir.jpg
 6. Наріж спаржу шматками, виклади до котлет. За бажанням полий соком лимона і посоли.
 ## Поради
 - Раціон 1550 ккал, тиждень 1, день 3–4, вечеря.
-- За даними автора: 495 ккал на порцію, Б/Ж/В 43/32/6 г.
 - Заміни в тій самій вазі: телятина → куряче філе, кролик, індичка або риба; спаржа → інші овочі.

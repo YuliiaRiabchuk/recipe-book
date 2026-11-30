@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 291, protein: 11.9, fat: 22.1, carbs: 15.3 }
 nutrition_per_100g: { kcal: 74, protein: 3.0, fat: 5.6, carbs: 3.9 }
 cooked_g_est: 396
 nutrition_status: повний
+author_nutrition: { kcal: 294, protein: 12, fat: 22, carbs: 16, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Легкі вечері з овочами.
 - Кабачок має бути з легким «хрустом»: якщо пересмажити, стане водянистим і нецікавим.
-- За даними автора: 294 ккал на порцію, Б/Ж/В 12/22/16 г.

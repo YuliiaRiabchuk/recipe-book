@@ -25,6 +25,7 @@ photo: img/krabovyi-salat.jpg
 nutrition_per_serving: { kcal: 671, protein: 43.9, fat: 24.3, carbs: 74.9 }
 nutrition_per_100g: { kcal: 75, protein: 4.9, fat: 2.7, carbs: 8.3 }
 nutrition_status: повний
+author_nutrition: { kcal: 100, protein: 5, fat: 6, carbs: 6, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -39,4 +40,4 @@ added: 2026-10-16
 7. Перемішай до однорідності й одразу подавай.
 ## Поради
 - Обирай крабові палички з найбільшим вмістом білка на 100 г за складом на упаковці.
-- За даними автора: 100 ккал на 100 г, Б/Ж/В 5/6/6 г. Вага страви 900 г.
+- Вага страви 900 г.

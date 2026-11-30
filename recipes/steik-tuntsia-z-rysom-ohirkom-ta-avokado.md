@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 588, protein: 42.9, fat: 19.1, carbs: 62.3 }
 nutrition_per_100g: { kcal: 114, protein: 8.3, fat: 3.7, carbs: 12.0 }
 cooked_g_est: 518
 nutrition_status: повний
+author_nutrition: { kcal: 615, protein: 50, fat: 19, carbs: 63, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,4 +44,3 @@ added: 2026-11-15
 6. Подача: виклади рис, поруч тунець, огірок і авокадо. Посип кунжутом, зеленою цибулею та кінзою.
 ## Поради
 - Розділ книги: Риба та морепродукти.
-- За даними автора: 615 ккал на порцію, Б/Ж/В 50/19/63 г.

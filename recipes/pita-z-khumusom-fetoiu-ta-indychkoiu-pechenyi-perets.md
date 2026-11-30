@@ -31,6 +31,7 @@ nutrition_per_serving: { kcal: 658, protein: 51.1, fat: 24.7, carbs: 64.7 }
 nutrition_per_100g: { kcal: 116, protein: 9.0, fat: 4.3, carbs: 11.4 }
 cooked_g_est: 568
 nutrition_status: повний
+author_nutrition: { kcal: 633, protein: 39, fat: 26, carbs: 68, per: порція }
 nutrition_notes: ["філе індички: вага готового продукту, пораховано як 133 г сирого"]
 status: спробувати
 rating: null
@@ -45,4 +46,3 @@ added: 2026-11-15
 - Розділ книги: Street-style сніданки.
 - P.S.: дай запеченим овочам охолонути 3–5 хв перед збіркою, так піта не розмокає.
 - Варіація: замість фети можна взяти козячий сир.
-- За даними автора: 633 ккал на порцію, Б/Ж/В 39/26/68 г.

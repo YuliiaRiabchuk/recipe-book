@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 333, protein: 14.4, fat: 20.9, carbs: 26.1 }
 nutrition_per_100g: { kcal: 87, protein: 3.7, fat: 5.5, carbs: 6.8 }
 cooked_g_est: 383
 nutrition_status: повний
+author_nutrition: { kcal: 325, protein: 15, fat: 20, carbs: 25, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,4 +34,3 @@ added: 2026-11-15
 3. Посип подрібненими фісташками, додай м'яту та чорний перець. Подавай добре охолодженими.
 ## Поради
 - Розділ книги: Перекуси з яєць, сиру та йогурту.
-- За даними автора: 325 ккал на порцію, Б/Ж/В 15/20/25 г.

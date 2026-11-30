@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 535, protein: 50.0, fat: 20.2, carbs: 41.6 }
 nutrition_per_100g: { kcal: 83, protein: 7.8, fat: 3.1, carbs: 6.5 }
 cooked_g_est: 644
 nutrition_status: повний
+author_nutrition: { kcal: 584, protein: 54, fat: 20, carbs: 48, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,4 +41,3 @@ added: 2026-11-15
 6. Зверху розклади тунець і яйця, полий заправкою. Посип зеленою цибулею та чорним перцем.
 ## Поради
 - Розділ книги: Салати-боули.
-- За даними автора: 584 ккал на порцію, Б/Ж/В 54/20/48 г.

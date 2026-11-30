@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 449, protein: 36.0, fat: 19.7, carbs: 30.7 }
 nutrition_per_100g: { kcal: 136, protein: 10.9, fat: 6.0, carbs: 9.3 }
 cooked_g_est: 331
 nutrition_status: повний
+author_nutrition: { kcal: 600, protein: 48, fat: 32, carbs: 29, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,5 +34,3 @@ added: 2026-11-15
 4. Виклади сирну масу у форму.
 5. Запікай при 180 °C 30–35 хв до рум'яної скоринки.
 6. Подавай теплою.
-## Поради
-- За даними автора: 600 ккал на порцію, Б/Ж/В 48/32/29 г.

@@ -31,6 +31,7 @@ nutrition_per_serving: { kcal: 627, protein: 27.0, fat: 35.0, carbs: 59.5 }
 nutrition_per_100g: { kcal: 125, protein: 5.4, fat: 7.0, carbs: 11.9 }
 cooked_g_est: 500
 nutrition_status: повний
+author_nutrition: { kcal: 618, protein: 28, fat: 35, carbs: 56, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,4 +45,3 @@ added: 2026-11-15
 6. Зверху виклади яйце-пашот, посип горіхами, кмином, сіллю, перцем та свіжим кропом.
 ## Поради
 - Розділ книги: Поживні сніданки.
-- За даними автора: 618 ккал на порцію, Б/Ж/В 28/35/56 г.

@@ -31,6 +31,7 @@ nutrition_per_serving: { kcal: 476, protein: 41.1, fat: 15.1, carbs: 44.9 }
 nutrition_per_100g: { kcal: 88, protein: 7.6, fat: 2.8, carbs: 8.3 }
 cooked_g_est: 539
 nutrition_status: повний
+author_nutrition: { kcal: 538, protein: 44, fat: 15, carbs: 59, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,4 +44,3 @@ added: 2026-11-15
 5. Виклади стейк, поруч гарячу картоплю, салат подай окремо. М'ясо наріж поперек волокон.
 ## Поради
 - Розділ книги: Яловичина та телятина.
-- За даними автора: 538 ккал на порцію, Б/Ж/В 44/15/59 г.

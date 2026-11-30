@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 330, protein: 38.4, fat: 13.9, carbs: 15.3 }
 nutrition_per_100g: { kcal: 65, protein: 7.6, fat: 2.7, carbs: 3.0 }
 cooked_g_est: 508
 nutrition_status: повний
+author_nutrition: { kcal: 370, protein: 42, fat: 16, carbs: 16, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Яєчні та сирні вечері.
 - P.S. Для більшої ситості додай 60 г цільнозернового хліба (2 скибки) або 120 г вареного рису.
-- За даними автора: 370 ккал на порцію, Б/Ж/В 42/16/16 г.

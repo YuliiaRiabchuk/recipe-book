@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 334, protein: 28.4, fat: 21.5, carbs: 6.7 }
 nutrition_per_100g: { kcal: 133, protein: 11.3, fat: 8.5, carbs: 2.7 }
 cooked_g_est: 252
 nutrition_status: повний
+author_nutrition: { kcal: 413, protein: 27, fat: 31, carbs: 6, per: порція }
 nutrition_notes: ["сніданкові ковбаски: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -39,4 +40,3 @@ added: 2026-11-15
 6. За бажанням збризни кількома краплями лимонного соку перед подачею.
 ## Поради
 - Розділ книги: Сніданки з яєць.
-- За даними автора: 413 ккал на порцію, Б/Ж/В 27/31/6 г.

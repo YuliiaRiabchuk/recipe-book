@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 310, protein: 16.5, fat: 21.9, carbs: 21.7 }
 nutrition_per_100g: { kcal: 60, protein: 3.2, fat: 4.3, carbs: 4.2 }
 cooked_g_est: 514
 nutrition_status: повний
+author_nutrition: { kcal: 53, protein: 3, fat: 3, carbs: 4, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -35,4 +36,4 @@ added: 2026-10-16
 3. Переклади гриби в маринад і залиш у холодильнику на 12 годин.
 4. Перед подачею посип свіжим кропом.
 ## Поради
-- За даними автора: 53 ккал на 100 г, Б/Ж/В 3/3/4 г. Вага страви 590 г.
+- Вага страви 590 г.

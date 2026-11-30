@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 366, protein: 29.8, fat: 15.7, carbs: 28.0 }
 nutrition_per_100g: { kcal: 67, protein: 5.5, fat: 2.9, carbs: 5.1 }
 cooked_g_est: 547
 nutrition_status: повний
+author_nutrition: { kcal: 391, protein: 31, fat: 16, carbs: 30, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Рибні страви.
 - P.S. Для більшої ситності подавай з броколі (250 г на парі) або з кабачком (250 г, смажити на сковороді 6–7 хв).
-- За даними автора: 391 ккал на порцію, Б/Ж/В 31/16/30 г.

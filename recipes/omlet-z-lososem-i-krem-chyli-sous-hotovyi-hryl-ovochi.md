@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 503, protein: 31.4, fat: 36.6, carbs: 13.0 }
 nutrition_per_100g: { kcal: 109, protein: 6.8, fat: 7.9, carbs: 2.8 }
 cooked_g_est: 461
 nutrition_status: повний
+author_nutrition: { kcal: 519, protein: 34, fat: 36, carbs: 17, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Сніданки з яєць.
 - Варіація: замість лосося — слабосолена форель або копчений лосось.
-- За даними автора: 519 ккал на порцію, Б/Ж/В 34/36/17 г.

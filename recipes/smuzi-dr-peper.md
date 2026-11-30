@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 130, protein: 2.5, fat: 0.8, carbs: 31.9 }
 nutrition_per_100g: { kcal: 43, protein: 0.8, fat: 0.3, carbs: 10.6 }
 cooked_g_est: 300
 nutrition_status: повний
+author_nutrition: { kcal: 136, protein: 2, fat: 1, carbs: 33, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,4 +32,3 @@ added: 2026-11-15
 3. Долий зверху 50–100 мл газованої води.
 ## Поради
 - Розділ книги: Смузі.
-- За даними автора: 136 ккал на порцію, Б/Ж/В 2/1/33 г.

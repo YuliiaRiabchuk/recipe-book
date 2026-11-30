@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 415, protein: 28.7, fat: 9.0, carbs: 59.3 }
 nutrition_per_100g: { kcal: 175, protein: 12.1, fat: 3.8, carbs: 25.0 }
 cooked_g_est: 237
 nutrition_status: повний
+author_nutrition: { kcal: 422, protein: 26.6, fat: 10.1, carbs: 59.2, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 5. Випікай 25 хв при 180 °C до м'яких яблук і рум'яних країв тіста.
 ## Поради
 - Розділ книги: Тарти.
-- За даними автора: 422 ккал на порцію, Б/Ж/В 26.6/10.1/59.2 г.

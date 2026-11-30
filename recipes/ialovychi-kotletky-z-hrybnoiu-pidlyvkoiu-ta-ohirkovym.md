@@ -33,6 +33,7 @@ nutrition_per_serving: { kcal: 637, protein: 53.4, fat: 34.2, carbs: 31.1 }
 nutrition_per_100g: { kcal: 92, protein: 7.7, fat: 4.9, carbs: 4.5 }
 cooked_g_est: 693
 nutrition_status: повний
+author_nutrition: { kcal: 747, protein: 49, fat: 64, carbs: 40, per: порція }
 nutrition_notes: ["фарш яловичий: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -47,4 +48,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Котлетки та фрикадельки.
 - Для смаку «як у стейк-хаусі» додай квашені помідори (80 г): вони підсилюють смак м’яса кислинкою й майже не додають калорій.
-- За даними автора: 747 ккал на порцію, Б/Ж/В 49/64/40 г.

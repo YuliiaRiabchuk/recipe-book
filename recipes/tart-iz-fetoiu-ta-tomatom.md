@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 511, protein: 17.3, fat: 23.8, carbs: 61.0 }
 nutrition_per_100g: { kcal: 282, protein: 9.5, fat: 13.2, carbs: 33.7 }
 cooked_g_est: 181
 nutrition_status: повний
+author_nutrition: { kcal: 507, protein: 17.9, fat: 24.2, carbs: 59.2, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 5. Випікай 20 хв при 180 °C до легкої золотистої скоринки. Прикрась свіжим базиліком.
 ## Поради
 - Розділ книги: Тарти.
-- За даними автора: 507 ккал на порцію, Б/Ж/В 17.9/24.2/59.2 г.

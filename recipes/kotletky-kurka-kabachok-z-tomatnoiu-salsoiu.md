@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 433, protein: 50.9, fat: 14.9, carbs: 27.1 }
 nutrition_per_100g: { kcal: 79, protein: 9.3, fat: 2.7, carbs: 4.9 }
 cooked_g_est: 548
 nutrition_status: повний
+author_nutrition: { kcal: 512, protein: 42, fat: 26, carbs: 26, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Котлетки та фрикадельки.
 - Квашені помідори (80 г) зроблять смак яскравішим і «рестораннішим»: це легкий низькокалорійний акомпанемент до котлет.
-- За даними автора: 512 ккал на порцію, Б/Ж/В 42/26/26 г.

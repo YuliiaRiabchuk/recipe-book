@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 338, protein: 21.3, fat: 21.7, carbs: 16.1 }
 nutrition_per_100g: { kcal: 71, protein: 4.5, fat: 4.6, carbs: 3.4 }
 cooked_g_est: 477
 nutrition_status: повний
+author_nutrition: { kcal: 374, protein: 20, fat: 26, carbs: 16, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +39,3 @@ added: 2026-11-15
 6. Розкраши фету руками й додай зверху.
 7. Виклади на омлет помідори, накрий кришкою на 1–2 хв.
 8. Подавай з огірком та зеленню поруч.
-## Поради
-- За даними автора: 374 ккал на порцію, Б/Ж/В 20/26/16 г.

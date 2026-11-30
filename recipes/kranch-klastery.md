@@ -19,6 +19,7 @@ nutrition_per_serving: { kcal: 148, protein: 3.7, fat: 12.1, carbs: 7.7 }
 nutrition_per_100g: { kcal: 594, protein: 15.0, fat: 48.3, carbs: 31.0 }
 cooked_g_est: 300
 nutrition_status: повний
+author_nutrition: { kcal: 146, protein: 3.7, fat: 12.4, carbs: 4.6, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,4 +32,3 @@ added: 2026-11-15
 5. Постав у холодильник на 1 год, доки шоколад повністю застигне.
 ## Поради
 - Розділ книги: Цукерки.
-- За даними автора: 146 ккал на порцію, Б/Ж/В 3.7/12.4/4.6 г.

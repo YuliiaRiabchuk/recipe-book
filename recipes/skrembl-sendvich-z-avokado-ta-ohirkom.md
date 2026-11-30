@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 436, protein: 22.6, fat: 23.8, carbs: 34.7 }
 nutrition_per_100g: { kcal: 132, protein: 6.8, fat: 7.2, carbs: 10.5 }
 cooked_g_est: 330
 nutrition_status: повний
+author_nutrition: { kcal: 478, protein: 23, fat: 26, carbs: 42, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Хлібні сніданки.
 - P.S.: готуй скрембл безпосередньо перед подачею, так він лишиться ніжним і теплим.
-- За даними автора: 478 ккал на порцію, Б/Ж/В 23/26/42 г.

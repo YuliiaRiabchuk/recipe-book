@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 170, protein: 26.9, fat: 2.1, carbs: 11.6 }
 nutrition_per_100g: { kcal: 77, protein: 12.2, fat: 1.0, carbs: 5.2 }
 cooked_g_est: 221
 nutrition_status: повний
+author_nutrition: { kcal: 200, protein: 27, fat: 4, carbs: 18, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,4 +32,3 @@ added: 2026-11-15
 4. Подавай теплим, за бажанням посип корицею.
 ## Поради
 - Розділ книги: Теплі.
-- За даними автора: 200 ккал на порцію, Б/Ж/В 27/4/18 г.

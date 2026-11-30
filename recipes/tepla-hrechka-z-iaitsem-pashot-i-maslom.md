@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 317, protein: 12.2, fat: 14.2, carbs: 38.0 }
 nutrition_per_100g: { kcal: 149, protein: 5.8, fat: 6.7, carbs: 17.9 }
 cooked_g_est: 212
 nutrition_status: повний
+author_nutrition: { kcal: 439, protein: 18, fat: 25, carbs: 37, per: порція }
 nutrition_notes: ["гречка: вага готового продукту, пораховано як 50 г сухого"]
 status: спробувати
 rating: null
@@ -35,4 +36,3 @@ added: 2026-11-15
 5. Подавай одразу, поки яйце ще тепле, а гречка з маслом ароматна.
 ## Поради
 - Розділ книги: Здорові сніданкові тарілки.
-- За даними автора: 439 ккал на порцію, Б/Ж/В 18/25/37 г.

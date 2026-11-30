@@ -33,6 +33,7 @@ nutrition_per_serving: { kcal: 704, protein: 53.0, fat: 29.8, carbs: 58.3 }
 nutrition_per_100g: { kcal: 116, protein: 8.7, fat: 4.9, carbs: 9.6 }
 cooked_g_est: 606
 nutrition_status: повний
+author_nutrition: { kcal: 762, protein: 54, fat: 36, carbs: 58, per: порція }
 nutrition_notes: ["фарш з яловичини: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -47,4 +48,3 @@ added: 2026-11-15
 6. Броколі приготуй на парі або відвари 4–6 хв. Збризни лимоном, підсоли. Подавай: пюре, броколі й фрикадельки, зверху зелена цибуля.
 ## Поради
 - Розділ книги: Яловичина та телятина.
-- За даними автора: 762 ккал на порцію, Б/Ж/В 54/36/58 г.

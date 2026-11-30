@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 610, protein: 31.0, fat: 31.2, carbs: 54.8 }
 nutrition_per_100g: { kcal: 97, protein: 4.9, fat: 5.0, carbs: 8.7 }
 cooked_g_est: 629
 nutrition_status: повний
+author_nutrition: { kcal: 683, protein: 26, fat: 37, carbs: 68, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 6. Зверху виклади яйця, полий заправкою й додай дрібку чорного перцю.
 ## Поради
 - Розділ книги: Салати-боули.
-- За даними автора: 683 ккал на порцію, Б/Ж/В 26/37/68 г.

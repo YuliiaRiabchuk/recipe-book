@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 274, protein: 16.1, fat: 6.9, carbs: 39.4 }
 nutrition_per_100g: { kcal: 114, protein: 6.7, fat: 2.9, carbs: 16.4 }
 cooked_g_est: 240
 nutrition_status: повний
+author_nutrition: { kcal: 240, protein: 16, fat: 7, carbs: 33, per: порція }
 nutrition_notes: ["гречка: вага готового продукту, пораховано як 50 г сухого"]
 status: спробувати
 rating: null
@@ -32,4 +33,3 @@ added: 2026-11-15
 4. Скріпи шпажкою й подавай теплими або холодними.
 ## Поради
 - Розділ книги: Гречка та зернові.
-- За даними автора: 240 ккал на порцію, Б/Ж/В 16/7/33 г.

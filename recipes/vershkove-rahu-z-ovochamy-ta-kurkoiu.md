@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 407, protein: 40.8, fat: 18.8, carbs: 20.0 }
 nutrition_per_100g: { kcal: 95, protein: 9.5, fat: 4.4, carbs: 4.7 }
 cooked_g_est: 428
 nutrition_status: повний
+author_nutrition: { kcal: 410, protein: 41, fat: 19, carbs: 17, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -40,5 +41,4 @@ photo: img/vershkove-rahu-z-ovochamy-ta-kurkoiu.jpg
 5. Зменш вогонь до мінімуму, влий вершки й воду, додай спеції, тушкуй 5 хвилин.
 ## Поради
 - Раціон 1550 ккал, тиждень 3, день 5–6, вечеря.
-- За даними автора: 410 ккал на порцію, Б/Ж/В 41/19/17 г.
 - Заміни (у тій же кількості): куряче філе → телятина, філе кролика чи індички, риба; овочі → будь-які інші, зокрема заморожені.

@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 396, protein: 30.6, fat: 15.2, carbs: 34.4 }
 nutrition_per_100g: { kcal: 124, protein: 9.6, fat: 4.8, carbs: 10.8 }
 cooked_g_est: 320
 nutrition_status: повний
+author_nutrition: { kcal: 320, protein: 30, fat: 8, carbs: 28, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -36,6 +37,5 @@ photo: img/shvydkyi-proteinovyi-chizkeik-v-mikrokhvylovtsi.jpg
 5. Трохи остуди й подавай з ягідним пюре.
 ## Поради
 - Раціон 1550 ккал, тиждень 2, день 3–4, сніданок.
-- За даними автора: 320 ккал на порцію, Б/Ж/В 30/8/28 г.
 - Заміни в тій самій вазі: грецький йогурт → протеїновий або інший густий; мед → сироп агави або кленовий; какао → кероб; ягоди → будь-які інші.
 - Можна додати крихту печива, але кожні 10 г печива дають ще 35–50 ккал.

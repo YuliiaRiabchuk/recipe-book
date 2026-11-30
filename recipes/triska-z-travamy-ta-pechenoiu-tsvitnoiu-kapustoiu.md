@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 330, protein: 38.7, fat: 12.3, carbs: 19.5 }
 nutrition_per_100g: { kcal: 69, protein: 8.2, fat: 2.6, carbs: 4.1 }
 cooked_g_est: 475
 nutrition_status: повний
+author_nutrition: { kcal: 340, protein: 40, fat: 13, carbs: 22, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 - Розділ книги: Рибні страви.
 - Подача: посип петрушкою й додай трохи лимона.
 - P.S. Для яскравішого аромату натри цедру лимона прямо перед подачею.
-- За даними автора: 340 ккал на порцію, Б/Ж/В 40/13/22 г.

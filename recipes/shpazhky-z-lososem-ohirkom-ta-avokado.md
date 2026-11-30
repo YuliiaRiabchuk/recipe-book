@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 473, protein: 30.2, fat: 34.8, carbs: 12.5 }
 nutrition_per_100g: { kcal: 154, protein: 9.8, fat: 11.3, carbs: 4.1 }
 cooked_g_est: 308
 nutrition_status: повний
+author_nutrition: { kcal: 398, protein: 27, fat: 28, carbs: 13, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,4 +37,3 @@ added: 2026-11-15
 4. Нанизай на шпажки лосось, огірок і авокадо, посип кунжутом і чилі. Подавай теплими або охолодженими.
 ## Поради
 - Розділ книги: Перекуси на шпажках.
-- За даними автора: 398 ккал на порцію, Б/Ж/В 27/28/13 г.

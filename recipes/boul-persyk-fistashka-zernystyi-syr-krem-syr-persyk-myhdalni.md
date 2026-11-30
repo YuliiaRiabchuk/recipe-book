@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 551, protein: 31.1, fat: 31.2, carbs: 42.0 }
 nutrition_per_100g: { kcal: 118, protein: 6.7, fat: 6.7, carbs: 9.0 }
 cooked_g_est: 466
 nutrition_status: повний
+author_nutrition: { kcal: 588, protein: 33, fat: 31, carbs: 43, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Солодкі сніданкові тарілки.
 - Варіація: замість персика нектарин.
-- За даними автора: 588 ккал на порцію, Б/Ж/В 33/31/43 г.

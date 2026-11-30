@@ -31,6 +31,7 @@ nutrition_per_serving: { kcal: 673, protein: 39.5, fat: 18.6, carbs: 92.3 }
 nutrition_per_100g: { kcal: 88, protein: 5.2, fat: 2.4, carbs: 12.1 }
 cooked_g_est: 765
 nutrition_status: повний
+author_nutrition: { kcal: 685, protein: 41, fat: 19, carbs: 91, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -46,4 +47,3 @@ added: 2026-11-15
 - Розділ книги: Бобові страви.
 - Подача: котлети, айсберг, огірок і соус.
 - P.S. Якщо маса рідкувата, додай ще 5 г вівсянки й дай постояти 3 хв.
-- За даними автора: 685 ккал на порцію, Б/Ж/В 41/19/91 г.

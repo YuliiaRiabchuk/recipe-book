@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 285, protein: 19.7, fat: 18.3, carbs: 13.5 }
 nutrition_per_100g: { kcal: 83, protein: 5.8, fat: 5.4, carbs: 3.9 }
 cooked_g_est: 342
 nutrition_status: повний
+author_nutrition: { kcal: 318, protein: 18, fat: 22, carbs: 18, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Яєчні та сирні вечері.
 - P.S. Сіль до грибів додавай після того, як частина води википарується, так вони краще підрум’янюються.
-- За даними автора: 318 ккал на порцію, Б/Ж/В 18/22/18 г.

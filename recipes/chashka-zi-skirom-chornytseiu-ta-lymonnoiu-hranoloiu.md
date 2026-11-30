@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 399, protein: 25.7, fat: 12.2, carbs: 50.2 }
 nutrition_per_100g: { kcal: 132, protein: 8.5, fat: 4.1, carbs: 16.7 }
 cooked_g_est: 301
 nutrition_status: повний
+author_nutrition: { kcal: 412, protein: 28, fat: 12, carbs: 51, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 3. Виклади в чашку скір, чорницю та лимонну гранолу. Додавай гранолу перед подаванням, щоб залишалася хрусткою.
 ## Поради
 - Розділ книги: Йогуртові, сирні та фруктові чашки.
-- За даними автора: 412 ккал на порцію, Б/Ж/В 28/12/51 г.

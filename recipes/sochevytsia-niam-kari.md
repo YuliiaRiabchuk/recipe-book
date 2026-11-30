@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 434, protein: 41.0, fat: 10.9, carbs: 44.1 }
 nutrition_per_100g: { kcal: 122, protein: 11.5, fat: 3.1, carbs: 12.4 }
 cooked_g_est: 356
 nutrition_status: повний
+author_nutrition: { kcal: 428, protein: 43, fat: 9, carbs: 45, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -42,5 +43,4 @@ photo: img/sochevytsia-niam-kari.jpg
 6. За бажанням додай трохи свіжої цибулі.
 ## Поради
 - Раціон 1550 ккал, тиждень 3, день 5–6, обід.
-- За даними автора: 428 ккал на порцію, Б/Ж/В 43/9/45 г.
 - Заміни (у тій же кількості): сочевиця → квасоля, горох або нут; риба → інша риба або морепродукти; морква, кукурудза → інші овочі.

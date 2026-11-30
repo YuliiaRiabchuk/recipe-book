@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 332, protein: 23.7, fat: 14.6, carbs: 26.4 }
 nutrition_per_100g: { kcal: 151, protein: 10.8, fat: 6.6, carbs: 12.0 }
 cooked_g_est: 220
 nutrition_status: повний
+author_nutrition: { kcal: 281, protein: 22, fat: 15, carbs: 15, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 5. Подавай одразу після складання.
 ## Поради
 - Розділ книги: Хрумкі перекуси на крекерах.
-- За даними автора: 281 ккал на порцію, Б/Ж/В 22/15/15 г.

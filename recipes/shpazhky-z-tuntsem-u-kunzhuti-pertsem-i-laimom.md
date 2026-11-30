@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 278, protein: 35.6, fat: 9.0, carbs: 14.7 }
 nutrition_per_100g: { kcal: 92, protein: 11.8, fat: 3.0, carbs: 4.9 }
 cooked_g_est: 302
 nutrition_status: повний
+author_nutrition: { kcal: 302, protein: 36, fat: 12, carbs: 15, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,4 +37,3 @@ added: 2026-11-15
 3. Наріж перець і огірок шматочками такого ж розміру, нанизай з тунцем на шпажки й збризни рештою соку лайма.
 ## Поради
 - Розділ книги: Перекуси на шпажках.
-- За даними автора: 302 ккал на порцію, Б/Ж/В 36/12/15 г.

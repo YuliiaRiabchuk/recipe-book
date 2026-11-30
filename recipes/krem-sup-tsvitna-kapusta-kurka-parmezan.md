@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 438, protein: 49.3, fat: 17.3, carbs: 23.0 }
 nutrition_per_100g: { kcal: 61, protein: 6.8, fat: 2.4, carbs: 3.2 }
 cooked_g_est: 720
 nutrition_status: повний
+author_nutrition: { kcal: 430, protein: 51, fat: 15, carbs: 26, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,4 +45,3 @@ added: 2026-11-15
 - Розділ книги: Супи та рагу.
 - Подача: посип пармезаном і зеленню.
 - Пармезан додавай уже в тарілці: так аромат сильніший, а суп не «перегрівається».
-- За даними автора: 430 ккал на порцію, Б/Ж/В 51/15/26 г.

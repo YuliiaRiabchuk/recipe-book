@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 446, protein: 35.5, fat: 8.2, carbs: 64.5 }
 nutrition_per_100g: { kcal: 72, protein: 5.7, fat: 1.3, carbs: 10.4 }
 cooked_g_est: 622
 nutrition_status: повний
+author_nutrition: { kcal: 488, protein: 32, fat: 18, carbs: 67, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,4 +37,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Солодкі сніданкові тарілки.
 - Якщо смузі занадто густий, додай 2–3 ст.л. кефіру або йогурту й збий ще 5–10 с.
-- За даними автора: 488 ккал на порцію, Б/Ж/В 32/18/67 г.

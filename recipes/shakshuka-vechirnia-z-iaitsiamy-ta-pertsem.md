@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 333, protein: 17.4, fat: 18.6, carbs: 27.5 }
 nutrition_per_100g: { kcal: 59, protein: 3.1, fat: 3.3, carbs: 4.9 }
 cooked_g_est: 563
 nutrition_status: повний
+author_nutrition: { kcal: 397, protein: 27, fat: 20, carbs: 30, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Яєчні та сирні вечері.
 - P.S. Яйця додавай тільки в густий соус, тоді вони не тонуть і виглядають красиво.
-- За даними автора: 397 ккал на порцію, Б/Ж/В 27/20/30 г.

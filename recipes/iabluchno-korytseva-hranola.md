@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 195, protein: 5.0, fat: 6.3, carbs: 30.8 }
 nutrition_per_100g: { kcal: 435, protein: 11.1, fat: 14.0, carbs: 68.8 }
 cooked_g_est: 269
 nutrition_status: повний
+author_nutrition: { kcal: 410, protein: 10.5, fat: 17, carbs: 53.8, per: 100г }
 nutrition_notes: ["хрумка випічка: вага готового — суха речовина інгредієнтів"]
 status: спробувати
 rating: null
@@ -35,4 +36,3 @@ added: 2026-11-15
 5. Додай сушені яблука, остуди й розламай руками.
 ## Поради
 - Розділ книги: Гранола.
-- За даними автора: 410 ккал на 100 г, Б/Ж/В 10.5/17/53.8 г.

@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 426, protein: 19.2, fat: 12.6, carbs: 57.9 }
 nutrition_per_100g: { kcal: 92, protein: 4.1, fat: 2.7, carbs: 12.5 }
 cooked_g_est: 462
 nutrition_status: повний
+author_nutrition: { kcal: 455, protein: 22, fat: 15, carbs: 58, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 5. Додай яйця зверху.
 6. Поліви соєвим соусом та лаймовим або лимонним соком.
 7. Посип кунжутом, додай кінзу та зелену цибулю: цибулю дрібно наріж, кінзу порви руками.
-## Поради
-- За даними автора: 455 ккал на порцію, Б/Ж/В 22/15/58 г.

@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 473, protein: 40.7, fat: 28.2, carbs: 26.8 }
 nutrition_per_100g: { kcal: 94, protein: 8.1, fat: 5.6, carbs: 5.3 }
 cooked_g_est: 505
 nutrition_status: повний
+author_nutrition: { kcal: 478, protein: 34, fat: 29, carbs: 24, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 6. Вимкни, додай сік лимона, посип петрушкою.
 ## Поради
 - Розділ книги: Вегетаріанські вечері.
-- За даними автора: 478 ккал на порцію, Б/Ж/В 34/29/24 г.

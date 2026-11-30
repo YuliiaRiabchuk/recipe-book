@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 556, protein: 12.4, fat: 22.6, carbs: 81.5 }
 nutrition_per_100g: { kcal: 116, protein: 2.6, fat: 4.7, carbs: 17.0 }
 cooked_g_est: 480
 nutrition_status: повний
+author_nutrition: { kcal: 490, protein: 12, fat: 19, carbs: 70, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Ситні зернові сніданки.
 - Варіація: замість мигдалевих пластівців можна взяти подрібнені горіхи або насіння.
-- За даними автора: 490 ккал на порцію, Б/Ж/В 12/19/70 г.

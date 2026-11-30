@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 418, protein: 22.1, fat: 20.6, carbs: 35.3 }
 nutrition_per_100g: { kcal: 254, protein: 13.4, fat: 12.5, carbs: 21.4 }
 cooked_g_est: 165
 nutrition_status: повний
+author_nutrition: { kcal: 422, protein: 23, fat: 24, carbs: 30, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 7. Подавай одразу теплим.
 ## Поради
 - Розділ книги: Street-style сніданки.
-- За даними автора: 422 ккал на порцію, Б/Ж/В 23/24/30 г.

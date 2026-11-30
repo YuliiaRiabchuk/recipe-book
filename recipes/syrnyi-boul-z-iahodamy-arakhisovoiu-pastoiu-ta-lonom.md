@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 487, protein: 33.8, fat: 22.2, carbs: 42.7 }
 nutrition_per_100g: { kcal: 106, protein: 7.3, fat: 4.8, carbs: 9.2 }
 cooked_g_est: 462
 nutrition_status: повний
+author_nutrition: { kcal: 530, protein: 43, fat: 26, carbs: 33, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Солодкі сніданкові тарілки.
 - Варіація: замість меду кленовий сироп.
-- За даними автора: 530 ккал на порцію, Б/Ж/В 43/26/33 г.

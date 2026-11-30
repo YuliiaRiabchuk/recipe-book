@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 484, protein: 23.9, fat: 20.7, carbs: 57.0 }
 nutrition_per_100g: { kcal: 89, protein: 4.4, fat: 3.8, carbs: 10.5 }
 cooked_g_est: 543
 nutrition_status: повний
+author_nutrition: { kcal: 562, protein: 17, fat: 32, carbs: 56, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 3. Додай фрукти зверху.
 4. Посип насінням чіа та кокосовою стружкою.
 5. Додай лаймовий або лимонний сік зверху.
-## Поради
-- За даними автора: 562 ккал на порцію, Б/Ж/В 17/32/56 г.

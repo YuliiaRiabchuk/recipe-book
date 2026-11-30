@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 451, protein: 22.2, fat: 14.7, carbs: 60.1 }
 nutrition_per_100g: { kcal: 112, protein: 5.5, fat: 3.6, carbs: 14.9 }
 cooked_g_est: 404
 nutrition_status: повний
+author_nutrition: { kcal: 507, protein: 22, fat: 25, carbs: 56, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,4 +33,3 @@ added: 2026-11-15
 4. Посип насінням чіа та корицею.
 ## Поради
 - Розділ книги: Сніданки країн світу.
-- За даними автора: 507 ккал на порцію, Б/Ж/В 22/25/56 г.

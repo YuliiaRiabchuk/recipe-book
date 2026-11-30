@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 243, protein: 7.8, fat: 6.8, carbs: 41.1 }
 nutrition_per_100g: { kcal: 68, protein: 2.2, fat: 1.9, carbs: 11.5 }
 cooked_g_est: 357
 nutrition_status: повний
+author_nutrition: { kcal: 235, protein: 8, fat: 5, carbs: 41, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,4 +32,3 @@ added: 2026-11-15
 4. За бажанням перемішай або залиш шарами.
 ## Поради
 - Розділ книги: Сніданок у банці.
-- За даними автора: 235 ккал на порцію, Б/Ж/В 8/5/41 г.

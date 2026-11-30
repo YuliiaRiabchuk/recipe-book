@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 555, protein: 49.3, fat: 16.3, carbs: 54.7 }
 nutrition_per_100g: { kcal: 98, protein: 8.7, fat: 2.9, carbs: 9.7 }
 cooked_g_est: 564
 nutrition_status: повний
+author_nutrition: { kcal: 565, protein: 51, fat: 14, carbs: 57, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 4. Виклади перловку на тарілку, зверху курку, поруч печені овочі, посип петрушкою.
 ## Поради
 - Розділ книги: Курка та індичка.
-- За даними автора: 565 ккал на порцію, Б/Ж/В 51/14/57 г.

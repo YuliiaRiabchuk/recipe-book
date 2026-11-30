@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 505, protein: 56.4, fat: 8.4, carbs: 53.5 }
 nutrition_per_100g: { kcal: 97, protein: 10.8, fat: 1.6, carbs: 10.3 }
 cooked_g_est: 520
 nutrition_status: повний
+author_nutrition: { kcal: 510, protein: 52, fat: 12, carbs: 50, per: порція }
 nutrition_notes: ["філе індички: вага готового продукту, пораховано як 173 г сирого"]
 status: спробувати
 rating: null
@@ -37,4 +38,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Здорові сніданкові тарілки.
 - Варіація: замість кропу — зелена цибуля.
-- За даними автора: 510 ккал на порцію, Б/Ж/В 52/12/50 г.

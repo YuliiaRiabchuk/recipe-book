@@ -25,6 +25,7 @@ photo: img/mimoza-vysokobilkova.jpg
 nutrition_per_serving: { kcal: 2476, protein: 96.8, fat: 199.2, carbs: 72.3 }
 nutrition_per_100g: { kcal: 248, protein: 9.7, fat: 19.9, carbs: 7.2 }
 nutrition_status: повний
+author_nutrition: { kcal: 175, protein: 7, fat: 12, carbs: 7, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -37,4 +38,4 @@ added: 2026-10-16
 5. Прикрась помідорами та петрушкою, по колу тарілки виклади кучеряву петрушку.
 ## Поради
 - Майонез — див. розділ Соуси.
-- За даними автора: 175 ккал на 100 г, Б/Ж/В 7/12/7 г. Вага страви 1000 г.
+- Вага страви 1000 г.

@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 332, protein: 9.7, fat: 19.5, carbs: 33.2 }
 nutrition_per_100g: { kcal: 506, protein: 14.8, fat: 29.6, carbs: 50.6 }
 cooked_g_est: 394
 nutrition_status: повний
+author_nutrition: { kcal: 460, protein: 12, fat: 26, carbs: 44.5, per: 100г }
 nutrition_notes: ["хрумка випічка: вага готового — суха речовина інгредієнтів"]
 status: спробувати
 rating: null
@@ -35,4 +36,3 @@ added: 2026-11-15
 5. За 5 хв до кінця додай кокос, остуди, розламай і зберігай у банці.
 ## Поради
 - Розділ книги: Гранола.
-- За даними автора: 460 ккал на 100 г, Б/Ж/В 12/26/44.5 г.

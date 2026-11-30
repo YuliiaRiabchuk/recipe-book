@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 397, protein: 16.4, fat: 19.0, carbs: 39.5 }
 nutrition_per_100g: { kcal: 131, protein: 5.4, fat: 6.3, carbs: 13.0 }
 cooked_g_est: 303
 nutrition_status: повний
+author_nutrition: { kcal: 411, protein: 17, fat: 19, carbs: 40, per: порція }
 nutrition_notes: ["рис: вага готового продукту, пораховано як 43 г сухого"]
 status: спробувати
 rating: null
@@ -38,4 +39,3 @@ added: 2026-11-15
 5. Подавай теплим.
 ## Поради
 - Розділ книги: Здорові сніданкові тарілки.
-- За даними автора: 411 ккал на порцію, Б/Ж/В 17/19/40 г.

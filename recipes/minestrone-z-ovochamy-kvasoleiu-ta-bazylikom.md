@@ -31,6 +31,7 @@ nutrition_per_serving: { kcal: 532, protein: 58.6, fat: 8.9, carbs: 56.5 }
 nutrition_per_100g: { kcal: 70, protein: 7.7, fat: 1.2, carbs: 7.4 }
 cooked_g_est: 760
 nutrition_status: повний
+author_nutrition: { kcal: 527, protein: 55, fat: 8, carbs: 56, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,4 +45,3 @@ added: 2026-11-15
 6. Зніми з вогню, вмішай часник і лимонний сік, відрегулюй сіль і перець. Подавай з базиліком.
 ## Поради
 - Розділ книги: Білкові супи.
-- За даними автора: 527 ккал на порцію, Б/Ж/В 55/8/56 г.

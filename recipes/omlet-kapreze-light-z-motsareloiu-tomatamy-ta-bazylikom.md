@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 357, protein: 25.7, fat: 24.0, carbs: 10.0 }
 nutrition_per_100g: { kcal: 106, protein: 7.7, fat: 7.2, carbs: 3.0 }
 cooked_g_est: 336
 nutrition_status: повний
+author_nutrition: { kcal: 389, protein: 29, fat: 26, carbs: 10, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 6. Влий яйця й готуй 2–3 хв на слабкому вогні.
 7. Додай помідори та моцарелу, накрий кришкою на 1–2 хв, щоб сир злегка підтанув.
 8. Наприкінці додай базилік.
-## Поради
-- За даними автора: 389 ккал на порцію, Б/Ж/В 29/26/10 г.

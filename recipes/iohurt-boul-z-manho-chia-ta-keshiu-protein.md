@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 478, protein: 45.6, fat: 15.2, carbs: 44.8 }
 nutrition_per_100g: { kcal: 112, protein: 10.6, fat: 3.5, carbs: 10.5 }
 cooked_g_est: 428
 nutrition_status: повний
+author_nutrition: { kcal: 484, protein: 46, fat: 18, carbs: 46, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,4 +37,3 @@ added: 2026-11-15
 - Розділ книги: Солодкі сніданкові тарілки.
 - Лимонний сік додавай наприкінці, щоб крем не став рідким.
 - Варіація: замість манго ананас.
-- За даними автора: 484 ккал на порцію, Б/Ж/В 46/18/46 г.

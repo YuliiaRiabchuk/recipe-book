@@ -32,6 +32,7 @@ nutrition_per_serving: { kcal: 428, protein: 23.1, fat: 11.4, carbs: 62.4 }
 nutrition_per_100g: { kcal: 91, protein: 4.9, fat: 2.4, carbs: 13.3 }
 cooked_g_est: 468
 nutrition_status: повний
+author_nutrition: { kcal: 419, protein: 22, fat: 11, carbs: 61, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,4 +44,3 @@ added: 2026-11-15
 4. Для соусу змішай йогурт, лимонний сік, подрібнений часник і сіль. Подавай разом зі шпажками.
 ## Поради
 - Розділ книги: Перекуси на шпажках.
-- За даними автора: 419 ккал на порцію, Б/Ж/В 22/11/61 г.

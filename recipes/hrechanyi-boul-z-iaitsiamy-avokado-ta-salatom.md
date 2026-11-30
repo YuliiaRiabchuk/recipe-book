@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 586, protein: 24.7, fat: 27.9, carbs: 67.9 }
 nutrition_per_100g: { kcal: 78, protein: 3.3, fat: 3.7, carbs: 9.0 }
 cooked_g_est: 754
 nutrition_status: повний
+author_nutrition: { kcal: 529, protein: 51, fat: 19, carbs: 50, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,4 +45,3 @@ added: 2026-11-15
 - Розділ книги: Поживні сніданки.
 - Авокадо наріж перед подачею або одразу збризни лимоном, щоб не темніло.
 - Варіація: руколу можна замінити листям салату.
-- За даними автора: 529 ккал на порцію, Б/Ж/В 51/19/50 г.

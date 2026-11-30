@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 206, protein: 6.4, fat: 9.9, carbs: 25.2 }
 nutrition_per_100g: { kcal: 437, protein: 13.5, fat: 21.0, carbs: 53.4 }
 cooked_g_est: 425
 nutrition_status: повний
+author_nutrition: { kcal: 220, protein: 9.2, fat: 10.5, carbs: 24.2, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,4 +34,3 @@ added: 2026-11-15
 5. Наріж на 9 батончиків.
 ## Поради
 - Розділ книги: Енергетичні батончики.
-- За даними автора: 220 ккал на порцію, Б/Ж/В 9.2/10.5/24.2 г.

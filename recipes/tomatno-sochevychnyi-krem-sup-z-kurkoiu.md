@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 531, protein: 53.2, fat: 10.5, carbs: 57.8 }
 nutrition_per_100g: { kcal: 58, protein: 5.8, fat: 1.1, carbs: 6.3 }
 cooked_g_est: 922
 nutrition_status: повний
+author_nutrition: { kcal: 540, protein: 56, fat: 9, carbs: 61, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,4 +41,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Крем-супи + білок.
 - Паприку й кумин можна зробити яскравішими за смаком; за бажанням додай дрібку чилі.
-- За даними автора: 540 ккал на порцію, Б/Ж/В 56/9/61 г.

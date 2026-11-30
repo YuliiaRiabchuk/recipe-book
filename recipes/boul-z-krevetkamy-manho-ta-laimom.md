@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 398, protein: 34.2, fat: 16.9, carbs: 33.7 }
 nutrition_per_100g: { kcal: 66, protein: 5.7, fat: 2.8, carbs: 5.6 }
 cooked_g_est: 605
 nutrition_status: повний
+author_nutrition: { kcal: 421, protein: 31, fat: 18, carbs: 36, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,4 +41,3 @@ added: 2026-11-15
 5. Зверху поклади теплі креветки. Полий заправкою й посип кінзою або петрушкою.
 ## Поради
 - Розділ книги: Салати-боули.
-- За даними автора: 421 ккал на порцію, Б/Ж/В 31/18/36 г.

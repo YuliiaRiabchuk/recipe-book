@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 402, protein: 55.0, fat: 13.0, carbs: 19.1 }
 nutrition_per_100g: { kcal: 77, protein: 10.5, fat: 2.5, carbs: 3.7 }
 cooked_g_est: 523
 nutrition_status: повний
+author_nutrition: { kcal: 411, protein: 48, fat: 16, carbs: 22, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 4. Виклади пюре на тарілку, зверху курку та гриби. Посип петрушкою й зеленою цибулею.
 ## Поради
 - Розділ книги: Курка та індичка.
-- За даними автора: 411 ккал на порцію, Б/Ж/В 48/16/22 г.

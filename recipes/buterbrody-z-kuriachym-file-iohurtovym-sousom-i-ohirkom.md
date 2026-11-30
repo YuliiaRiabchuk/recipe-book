@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 418, protein: 43.9, fat: 9.8, carbs: 37.8 }
 nutrition_per_100g: { kcal: 115, protein: 12.0, fat: 2.7, carbs: 10.4 }
 cooked_g_est: 365
 nutrition_status: повний
+author_nutrition: { kcal: 418, protein: 38, fat: 13, carbs: 37, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,4 +37,3 @@ added: 2026-11-15
 - Розділ книги: Сендвічі й бутерброди.
 - P.S.: соус наноси тонким шаром, тоді хліб краще тримає начинку й не розмокає.
 - Варіація: замість кропу можна взяти зелену цибулю.
-- За даними автора: 418 ккал на порцію, Б/Ж/В 38/13/37 г.

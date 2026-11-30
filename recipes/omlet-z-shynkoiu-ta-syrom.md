@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 594, protein: 44.0, fat: 42.9, carbs: 6.2 }
 nutrition_per_100g: { kcal: 197, protein: 14.6, fat: 14.2, carbs: 2.1 }
 cooked_g_est: 301
 nutrition_status: повний
+author_nutrition: { kcal: 604, protein: 46, fat: 44, carbs: 5, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,4 +37,3 @@ added: 2026-11-15
 6. Зніми з вогню та подавай одразу.
 ## Поради
 - Розділ книги: Сніданки з яєць.
-- За даними автора: 604 ккал на порцію, Б/Ж/В 46/44/5 г.

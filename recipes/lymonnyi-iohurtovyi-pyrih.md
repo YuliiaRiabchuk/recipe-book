@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 120, protein: 5.2, fat: 5.2, carbs: 13.3 }
 nutrition_per_100g: { kcal: 210, protein: 9.1, fat: 9.1, carbs: 23.5 }
 cooked_g_est: 455
 nutrition_status: повний
+author_nutrition: { kcal: 109, protein: 7.1, fat: 4, carbs: 9.7, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 4. Випікай 25 хв при 180 °C, поки крем стане пружним і трохи золотистим; поверхня має тримати форму при легкому дотику.
 ## Поради
 - Розділ книги: Пироги солодкі.
-- За даними автора: 109 ккал на порцію, Б/Ж/В 7.1/4/9.7 г.

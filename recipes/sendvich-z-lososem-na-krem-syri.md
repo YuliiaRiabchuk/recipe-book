@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 463, protein: 27.8, fat: 22.5, carbs: 37.5 }
 nutrition_per_100g: { kcal: 168, protein: 10.1, fat: 8.2, carbs: 13.6 }
 cooked_g_est: 275
 nutrition_status: повний
+author_nutrition: { kcal: 399, protein: 30, fat: 20, carbs: 30, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 4. Виклади огіркові стрічки, зверху розмісти лосось, нарізаний стрічками. Посип свіжим кропом, перцем і збризни лимонним соком.
 ## Поради
 - Розділ книги: Хлібні сніданки.
-- За даними автора: 399 ккал на порцію, Б/Ж/В 30/20/30 г.

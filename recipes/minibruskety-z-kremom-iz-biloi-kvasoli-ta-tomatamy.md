@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 346, protein: 17.1, fat: 8.0, carbs: 53.5 }
 nutrition_per_100g: { kcal: 147, protein: 7.3, fat: 3.4, carbs: 22.8 }
 cooked_g_est: 235
 nutrition_status: повний
+author_nutrition: { kcal: 297, protein: 11, fat: 7, carbs: 49, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 4. Змасти кростіні квасолевим кремом, зверху виклади томати. Подавай одразу.
 ## Поради
 - Розділ книги: Тости, роли та мінісендвічі.
-- За даними автора: 297 ккал на порцію, Б/Ж/В 11/7/49 г.

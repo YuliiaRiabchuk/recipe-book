@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 530, protein: 55.7, fat: 25.1, carbs: 22.7 }
 nutrition_per_100g: { kcal: 78, protein: 8.2, fat: 3.7, carbs: 3.4 }
 cooked_g_est: 676
 nutrition_status: повний
+author_nutrition: { kcal: 556, protein: 50, fat: 30, carbs: 23, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 4. Виклади капусту й огірок, додай авокадо, зверху теплу курку. Полий заправкою, посип кропом або петрушкою та додай чорний перець.
 ## Поради
 - Розділ книги: Салати-боули.
-- За даними автора: 556 ккал на порцію, Б/Ж/В 50/30/23 г.

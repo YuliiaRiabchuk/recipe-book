@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 392, protein: 20.3, fat: 6.5, carbs: 68.0 }
 nutrition_per_100g: { kcal: 42, protein: 2.2, fat: 0.7, carbs: 7.4 }
 cooked_g_est: 924
 nutrition_status: повний
+author_nutrition: { kcal: 424, protein: 22, fat: 7, carbs: 71, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Крем-супи + білок.
 - Дрібка паприки або чорного перцю робить смак глибшим; в тарілку можна додати трохи лимонного соку.
-- За даними автора: 424 ккал на порцію, Б/Ж/В 22/7/71 г.

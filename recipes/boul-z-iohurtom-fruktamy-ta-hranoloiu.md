@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 440, protein: 23.4, fat: 17.8, carbs: 49.3 }
 nutrition_per_100g: { kcal: 127, protein: 6.8, fat: 5.1, carbs: 14.3 }
 cooked_g_est: 346
 nutrition_status: повний
+author_nutrition: { kcal: 498, protein: 16, fat: 22, carbs: 50, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -30,5 +31,3 @@ added: 2026-11-15
 2. Наріж банан кубиками або скибками, додай до йогурту разом з ягодами.
 3. Посип зверху гранолою.
 4. Перед подачею полий медом.
-## Поради
-- За даними автора: 498 ккал на порцію, Б/Ж/В 16/22/50 г.

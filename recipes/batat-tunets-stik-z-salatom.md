@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 608, protein: 38.6, fat: 16.6, carbs: 81.3 }
 nutrition_per_100g: { kcal: 71, protein: 4.5, fat: 1.9, carbs: 9.5 }
 cooked_g_est: 852
 nutrition_status: повний
+author_nutrition: { kcal: 636, protein: 42, fat: 17, carbs: 77, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,4 +41,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Повноцінна тарілка: крупа + білок.
 - Батат ріж не надто тонко: тоді він печеться соковитим, а не сухим «чипсом».
-- За даними автора: 636 ккал на порцію, Б/Ж/В 42/17/77 г.

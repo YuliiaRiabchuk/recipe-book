@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 315, protein: 31.5, fat: 14.1, carbs: 18.8 }
 nutrition_per_100g: { kcal: 70, protein: 7.0, fat: 3.1, carbs: 4.2 }
 cooked_g_est: 449
 nutrition_status: повний
+author_nutrition: { kcal: 304, protein: 32, fat: 15, carbs: 18, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 - Розділ книги: Рибні страви.
 - Подача: риба й спаржа з чері, зверху петрушка й трохи лимона.
 - P.S. Якщо спаржа жорстка, додай 2–3 ст.л. води, накрий кришкою на 1 хв, потім відкрий і швидко випаріть.
-- За даними автора: 304 ккал на порцію, Б/Ж/В 32/15/18 г.

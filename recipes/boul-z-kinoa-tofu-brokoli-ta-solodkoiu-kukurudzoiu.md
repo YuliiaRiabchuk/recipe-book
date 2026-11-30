@@ -33,6 +33,7 @@ nutrition_per_serving: { kcal: 829, protein: 59.1, fat: 37.7, carbs: 80.6 }
 nutrition_per_100g: { kcal: 96, protein: 6.9, fat: 4.4, carbs: 9.3 }
 cooked_g_est: 862
 nutrition_status: повний
+author_nutrition: { kcal: 849, protein: 56, fat: 33, carbs: 82, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -46,4 +47,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Поживні сніданки.
 - Варіація: замість броколі — цвітна капуста (суцвіття 2–3 см).
-- За даними автора: 849 ккал на порцію, Б/Ж/В 56/33/82 г.

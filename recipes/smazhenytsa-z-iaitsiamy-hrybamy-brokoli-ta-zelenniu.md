@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 424, protein: 31.5, fat: 25.5, carbs: 22.5 }
 nutrition_per_100g: { kcal: 82, protein: 6.1, fat: 4.9, carbs: 4.4 }
 cooked_g_est: 516
 nutrition_status: повний
+author_nutrition: { kcal: 448, protein: 33, fat: 27, carbs: 23, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 7. Зніми з вогню, виклади смаженицю гіркою в центр тарілки з грибами та броколі, посип зеленню.
 ## Поради
 - Розділ книги: Вегетаріанські білкові.
-- За даними автора: 448 ккал на порцію, Б/Ж/В 33/27/23 г.

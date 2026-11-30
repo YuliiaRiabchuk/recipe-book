@@ -88,7 +88,8 @@ function renderSheet() {
     nutHtml = '<div class="kbzhv"><span class="kb-label">КБЖУ на 100 г</span><span class="kb kb-kcal"><b>' + Math.round(h.kcal) + '</b> ккал</span>' +
       chip('білки', h.protein) + chip('жири', h.fat) + chip('вуглеводи', h.carbs) + (h.src === 'partial' ? '<span class="kb-per" title="не пораховано: ' + esc((r.nutrition_missing || []).join('; ') || 'частину інгредієнтів') + '">неповне</span>' : h.src === 'author-est' ? '<span class="kb-per" title="дані автора на порцію, перераховані на вагу страви">≈ за автором</span>' : h.src === 'author' ? '<span class="kb-per">за автором</span>' : '') + '</div>';
   }
-  if (an && an.kcal != null && !an.per100) nutHtml += '<div class="meta" style="margin:-4px 0 10px">За даними автора: ' + fmtNum(an.kcal) + ' ккал на порцію' +
+  // дані автора книги (поле author_nutrition) показуємо завжди: поруч із розрахунком видно, наскільки вони сходяться
+  if (an) nutHtml += '<div class="meta" id="authorNut" style="margin:-4px 0 10px">За даними автора: ' + fmtNum(an.kcal) + ' ккал на ' + (an.per === '100г' ? '100 г' : 'порцію') +
     (an.protein != null ? '<span>·</span>Б ' + fmtNum(an.protein) + '<span>·</span>Ж ' + fmtNum(an.fat) + '<span>·</span>В ' + fmtNum(an.carbs) + ' г' : '') + '</div>';
   $('sheet').innerHTML =
     '<div class="bar"><div class="wrap row"><button class="icon-btn" id="backBtn">← Назад</button><span style="flex:1"></span>' +

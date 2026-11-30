@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 487, protein: 21.5, fat: 29.0, carbs: 39.1 }
 nutrition_per_100g: { kcal: 513, protein: 22.6, fat: 30.5, carbs: 41.2 }
 cooked_g_est: 95
 nutrition_status: повний
+author_nutrition: { kcal: 491, protein: 24, fat: 29, carbs: 38, per: порція }
 nutrition_notes: ["хрумка випічка: вага готового — суха речовина інгредієнтів"]
 status: спробувати
 rating: null
@@ -40,4 +41,3 @@ added: 2026-11-15
 4. Повністю охолодь і розламай на хрусткі кластери.
 ## Поради
 - Розділ книги: Хрусткі снеки.
-- За даними автора: 491 ккал на порцію, Б/Ж/В 24/29/38 г.

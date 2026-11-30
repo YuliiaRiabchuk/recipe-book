@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 569, protein: 37.9, fat: 15.3, carbs: 73.7 }
 nutrition_per_100g: { kcal: 94, protein: 6.3, fat: 2.5, carbs: 12.2 }
 cooked_g_est: 605
 nutrition_status: повний
+author_nutrition: { kcal: 653, protein: 36, fat: 22, carbs: 86, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,4 +41,3 @@ added: 2026-11-15
 5. Додай собу, влий соєвий соус і сік лайма, перемішай. Подавай з лососем і кунжутом.
 ## Поради
 - Розділ книги: Азійська лапша.
-- За даними автора: 653 ккал на порцію, Б/Ж/В 36/22/86 г.

@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 276, protein: 18.5, fat: 10.7, carbs: 26.4 }
 nutrition_per_100g: { kcal: 105, protein: 7.0, fat: 4.0, carbs: 10.0 }
 cooked_g_est: 264
 nutrition_status: повний
+author_nutrition: { kcal: 256, protein: 18, fat: 13, carbs: 16, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 5. Виклади на крекери яєчний крем, редиску й огірок.
 ## Поради
 - Розділ книги: Хрумкі перекуси на крекерах.
-- За даними автора: 256 ккал на порцію, Б/Ж/В 18/13/16 г.

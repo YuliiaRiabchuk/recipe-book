@@ -31,6 +31,7 @@ nutrition_per_serving: { kcal: 810, protein: 42.2, fat: 45.0, carbs: 66.1 }
 nutrition_per_100g: { kcal: 111, protein: 5.8, fat: 6.2, carbs: 9.1 }
 cooked_g_est: 728
 nutrition_status: повний
+author_nutrition: { kcal: 848, protein: 55, fat: 49, carbs: 63, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -46,4 +47,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Поживні сніданки.
 - Варіація: замість шинки — куряче філе шматочками.
-- За даними автора: 848 ккал на порцію, Б/Ж/В 55/49/63 г.

@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 491, protein: 27.2, fat: 31.7, carbs: 28.0 }
 nutrition_per_100g: { kcal: 129, protein: 7.2, fat: 8.3, carbs: 7.4 }
 cooked_g_est: 380
 nutrition_status: повний
+author_nutrition: { kcal: 495, protein: 27, fat: 32, carbs: 29, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 3. Збризни оливковою олією та бальзамічним кремом, посип подрібненими фісташками й чорним перцем.
 ## Поради
 - Розділ книги: Перекуси на шпажках.
-- За даними автора: 495 ккал на порцію, Б/Ж/В 27/32/29 г.

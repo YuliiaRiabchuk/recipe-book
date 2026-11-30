@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 196, protein: 4.2, fat: 2.1, carbs: 42.4 }
 nutrition_per_100g: { kcal: 153, protein: 3.3, fat: 1.7, carbs: 33.1 }
 cooked_g_est: 128
 nutrition_status: повний
+author_nutrition: { kcal: 175, protein: 4.5, fat: 2.6, carbs: 35, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,4 +33,3 @@ added: 2026-11-15
 5. Подавай теплим прямо в чашці.
 ## Поради
 - Розділ книги: Десерти у мікрохвильовці.
-- За даними автора: 175 ккал на порцію, Б/Ж/В 4.5/2.6/35 г.

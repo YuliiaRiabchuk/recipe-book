@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 401, protein: 39.3, fat: 21.0, carbs: 18.4 }
 nutrition_per_100g: { kcal: 80, protein: 7.9, fat: 4.2, carbs: 3.7 }
 cooked_g_est: 499
 nutrition_status: повний
+author_nutrition: { kcal: 440, protein: 48, fat: 22, carbs: 17, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 - Розділ книги: Страви з червоного мʼяса.
 - Подача: поклади яловичину на салат.
 - P.S. Відпочинок мʼяса обовʼязковий, інакше соки витечуть і стейк стане сухішим.
-- За даними автора: 440 ккал на порцію, Б/Ж/В 48/22/17 г.

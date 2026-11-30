@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 359, protein: 26.1, fat: 15.9, carbs: 27.3 }
 nutrition_per_100g: { kcal: 129, protein: 9.4, fat: 5.7, carbs: 9.8 }
 cooked_g_est: 278
 nutrition_status: повний
+author_nutrition: { kcal: 301, protein: 24, fat: 11, carbs: 28, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 3. Хлібці змасти хріновим йогуртом, виклади овочі та скумбрію.
 ## Поради
 - Розділ книги: Крекери, хлібці та хрусткі основи.
-- За даними автора: 301 ккал на порцію, Б/Ж/В 24/11/28 г.

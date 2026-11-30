@@ -30,6 +30,7 @@ photo: img/pyrih-harbuz-losos.jpg
 nutrition_per_serving: { kcal: 2118, protein: 107.7, fat: 115.3, carbs: 166.5 }
 nutrition_per_100g: { kcal: 262, protein: 13.3, fat: 14.2, carbs: 20.6 }
 nutrition_status: повний
+author_nutrition: { kcal: 255, protein: 13, fat: 14, carbs: 20, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -48,4 +49,4 @@ added: 2026-10-16
 3. Дай трохи охолонути перед нарізанням.
 ## Поради
 - Подавай теплим або холодним, прикрасивши руколою, шпинатом чи петрушкою.
-- За даними автора: 255 ккал на 100 г, Б/Ж/В 13/14/20 г. Вага готової страви 810 г.
+- Вага готової страви 810 г.

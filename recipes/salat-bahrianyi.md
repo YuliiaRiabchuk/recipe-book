@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 361, protein: 28.9, fat: 20.0, carbs: 20.8 }
 nutrition_per_100g: { kcal: 102, protein: 8.1, fat: 5.6, carbs: 5.9 }
 cooked_g_est: 355
 nutrition_status: повний
+author_nutrition: { kcal: 355, protein: 25, fat: 20, carbs: 20, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -39,5 +40,4 @@ photo: img/salat-bahrianyi.jpg
 6. Посип горіхами і дрібно нарізаною кінзою.
 ## Поради
 - Раціон 1550 ккал, тиждень 1, день 5–6, вечеря.
-- За даними автора: 355 ккал на порцію, Б/Ж/В 25/20/20 г.
 - Заміни в тій самій вазі: тунець → інша риба або морепродукти; капуста, буряк, морква → інші овочі.

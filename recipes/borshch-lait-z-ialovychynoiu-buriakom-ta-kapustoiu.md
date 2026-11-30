@@ -31,6 +31,7 @@ nutrition_per_serving: { kcal: 415, protein: 45.9, fat: 16.4, carbs: 24.5 }
 nutrition_per_100g: { kcal: 47, protein: 5.2, fat: 1.9, carbs: 2.8 }
 cooked_g_est: 876
 nutrition_status: повний
+author_nutrition: { kcal: 484, protein: 40, fat: 24, carbs: 25, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,4 +45,3 @@ added: 2026-11-15
 6. Зніми з вогню, додай часник і зелень. Посоли, поперчи, накрий і дай настоятися 10 хв.
 ## Поради
 - Розділ книги: Білкові супи.
-- За даними автора: 484 ккал на порцію, Б/Ж/В 40/24/25 г.

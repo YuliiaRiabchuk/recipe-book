@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 766, protein: 48.8, fat: 31.5, carbs: 83.3 }
 nutrition_per_100g: { kcal: 115, protein: 7.3, fat: 4.7, carbs: 12.5 }
 cooked_g_est: 666
 nutrition_status: повний
+author_nutrition: { kcal: 770, protein: 40, fat: 35, carbs: 79, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Повноцінна тарілка: крупа + білок.
 - Вода під кришкою на 1 хв — це трюк, щоб броколі було м’яке, але яскраве й не «варене».
-- За даними автора: 770 ккал на порцію, Б/Ж/В 40/35/79 г.

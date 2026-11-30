@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 543, protein: 21.2, fat: 16.9, carbs: 79.5 }
 nutrition_per_100g: { kcal: 139, protein: 5.4, fat: 4.3, carbs: 20.4 }
 cooked_g_est: 390
 nutrition_status: повний
+author_nutrition: { kcal: 543, protein: 21, fat: 17, carbs: 84, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,5 +34,3 @@ added: 2026-11-15
 3. Додай яблуко й обережно перемішай.
 4. Змасти форму вершковим маслом, виклади вівсяну масу.
 5. Запікай при 180 °C 25–30 хв до готовності та золотистої скоринки.
-## Поради
-- За даними автора: 543 ккал на порцію, Б/Ж/В 21/17/84 г.

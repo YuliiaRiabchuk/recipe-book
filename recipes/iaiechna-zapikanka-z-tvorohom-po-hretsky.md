@@ -33,6 +33,7 @@ nutrition_per_serving: { kcal: 490, protein: 43.6, fat: 27.1, carbs: 18.5 }
 nutrition_per_100g: { kcal: 92, protein: 8.2, fat: 5.1, carbs: 3.5 }
 cooked_g_est: 531
 nutrition_status: повний
+author_nutrition: { kcal: 520, protein: 45, fat: 29, carbs: 17, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -46,4 +47,3 @@ added: 2026-11-15
 6. Дай постояти 7–10 хв. Наріж, посип зеленню; за бажанням додай кілька крапель оливкової олії.
 ## Поради
 - Розділ книги: Вегетаріанські білкові.
-- За даними автора: 520 ккал на порцію, Б/Ж/В 45/29/17 г.

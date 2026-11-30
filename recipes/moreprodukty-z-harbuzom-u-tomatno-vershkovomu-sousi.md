@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 299, protein: 23.4, fat: 12.3, carbs: 26.1 }
 nutrition_per_100g: { kcal: 66, protein: 5.2, fat: 2.7, carbs: 5.8 }
 cooked_g_est: 452
 nutrition_status: повний
+author_nutrition: { kcal: 284, protein: 28, fat: 11, carbs: 19, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -37,5 +38,4 @@ photo: img/moreprodukty-z-harbuzom-u-tomatno-vershkovomu-sousi.jpg
 4. Інші морепродукти чи рибу спершу обсмаж 15 хвилин з усіх боків до румʼяності, потім додай у соус.
 ## Поради
 - Раціон 1550 ккал, тиждень 2, день 7–8, вечеря.
-- За даними автора: 284 ккал на порцію, Б/Ж/В 28/11/19 г.
 - Заміни в тій самій вазі: морепродукти → риба; гарбуз → баклажан, кабачок або інші овочі.

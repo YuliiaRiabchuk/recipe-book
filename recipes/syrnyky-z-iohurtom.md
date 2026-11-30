@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 410, protein: 32.1, fat: 15.2, carbs: 35.2 }
 nutrition_per_100g: { kcal: 124, protein: 9.7, fat: 4.6, carbs: 10.7 }
 cooked_g_est: 330
 nutrition_status: повний
+author_nutrition: { kcal: 530, protein: 44, fat: 25, carbs: 34, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 3. Сформуй сирники середнього розміру.
 4. Обсмаж на середньому вогні з невеликою кількістю олії до золотистої скоринки з обох боків.
 5. Подавай теплими з натуральним йогуртом.
-## Поради
-- За даними автора: 530 ккал на порцію, Б/Ж/В 44/25/34 г.

@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 254, protein: 21.0, fat: 5.5, carbs: 30.5 }
 nutrition_per_100g: { kcal: 99, protein: 8.1, fat: 2.1, carbs: 11.8 }
 cooked_g_est: 258
 nutrition_status: повний
+author_nutrition: { kcal: 233, protein: 21, fat: 5, carbs: 27, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,4 +35,3 @@ added: 2026-11-15
 3. Збризни лимонним соком, посип кропом і чорним перцем. Подавай одразу, щоб кріспи залишалися хрусткими.
 ## Поради
 - Розділ книги: Тости, роли та мінісендвічі.
-- За даними автора: 233 ккал на порцію, Б/Ж/В 21/5/27 г.

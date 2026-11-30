@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 405, protein: 17.6, fat: 17.6, carbs: 47.3 }
 nutrition_per_100g: { kcal: 176, protein: 7.6, fat: 7.6, carbs: 20.5 }
 cooked_g_est: 230
 nutrition_status: повний
+author_nutrition: { kcal: 393, protein: 15, fat: 16, carbs: 51, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,4 +35,3 @@ added: 2026-11-15
 3. Теплі кростіні змасти рикотою, виклади грушу, полий медом і посип горіхами, корицею та лимонною цедрою.
 ## Поради
 - Розділ книги: Тости, роли та мінісендвічі.
-- За даними автора: 393 ккал на порцію, Б/Ж/В 15/16/51 г.

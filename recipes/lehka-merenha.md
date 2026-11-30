@@ -19,6 +19,7 @@ nutrition_per_serving: { kcal: 4, protein: 0.7, fat: 0.0, carbs: 0.1 }
 nutrition_per_100g: { kcal: 34, protein: 6.3, fat: 0.1, carbs: 0.6 }
 cooked_g_est: 115
 nutrition_status: повний
+author_nutrition: { kcal: 3, protein: 0.7, fat: 0, carbs: 0, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,4 +33,3 @@ added: 2026-11-15
 6. Залиш охолонути в духовці.
 ## Поради
 - Розділ книги: Десерти з підсолоджувачем.
-- За даними автора: 3 ккал на порцію, Б/Ж/В 0.7/0/0 г.

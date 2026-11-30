@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 508, protein: 23.9, fat: 19.6, carbs: 63.4 }
 nutrition_per_100g: { kcal: 105, protein: 5.0, fat: 4.1, carbs: 13.2 }
 cooked_g_est: 482
 nutrition_status: повний
+author_nutrition: { kcal: 479, protein: 19, fat: 17, carbs: 56, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,4 +37,3 @@ added: 2026-11-15
 ## Поради
 - Якщо каша швидко густіє, додай 1–2 ст.л. гарячої води й перемішай.
 - Варіація: замість меду можна додати щіпку кориці.
-- За даними автора: 479 ккал на порцію, Б/Ж/В 19/17/56 г.

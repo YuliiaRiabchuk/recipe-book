@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 441, protein: 33.3, fat: 14.9, carbs: 47.4 }
 nutrition_per_100g: { kcal: 138, protein: 10.4, fat: 4.7, carbs: 14.8 }
 cooked_g_est: 320
 nutrition_status: повний
+author_nutrition: { kcal: 455, protein: 32, fat: 18, carbs: 46, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 3. Піту прогрій, розріж навпіл і змасти всередині хумусом. Наповни куркою та овочами.
 ## Поради
 - Розділ книги: Тости, роли та мінісендвічі.
-- За даними автора: 455 ккал на порцію, Б/Ж/В 32/18/46 г.

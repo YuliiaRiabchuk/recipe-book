@@ -25,6 +25,7 @@ photo: img/buzhenyna-ne-zhyrna.jpg
 nutrition_per_serving: { kcal: 1475, protein: 217.2, fat: 56.5, carbs: 34.7 }
 nutrition_per_100g: { kcal: 139, protein: 20.5, fat: 5.3, carbs: 3.3 }
 nutrition_status: повний
+author_nutrition: { kcal: 138, protein: 20, fat: 5, carbs: 2, per: 100г }
 nutrition_notes: ["свиняча вирізка: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -40,4 +41,4 @@ added: 2026-10-16
 7. Дай мʼясу відпочити 10 хвилин і тонко наріж.
 ## Поради
 - Подавай як окрему страву, тонко нарізаною.
-- За даними автора: 138 ккал на 100 г, Б/Ж/В 20/5/2 г. Вага страви 1060 г.
+- Вага страви 1060 г.

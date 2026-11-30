@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 427, protein: 51.3, fat: 15.0, carbs: 26.3 }
 nutrition_per_100g: { kcal: 48, protein: 5.8, fat: 1.7, carbs: 3.0 }
 cooked_g_est: 884
 nutrition_status: повний
+author_nutrition: { kcal: 410, protein: 52, fat: 14, carbs: 26, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Крем-супи + білок.
 - Часник, перець і зелень можна додати більше: аромат стане яскравішим, а калорійність майже не зміниться.
-- За даними автора: 410 ккал на порцію, Б/Ж/В 52/14/26 г.

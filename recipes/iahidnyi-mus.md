@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 62, protein: 6.7, fat: 1.2, carbs: 6.5 }
 nutrition_per_100g: { kcal: 60, protein: 6.4, fat: 1.2, carbs: 6.2 }
 cooked_g_est: 418
 nutrition_status: повний
+author_nutrition: { kcal: 59, protein: 3.2, fat: 1.8, carbs: 5.9, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,4 +35,3 @@ added: 2026-11-15
 5. Розлий по 4 креманках і охолоджуй у холодильнику 2–3 год.
 ## Поради
 - Розділ книги: Десерти з підсолоджувачем.
-- За даними автора: 59 ккал на порцію, Б/Ж/В 3.2/1.8/5.9 г.

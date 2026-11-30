@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 252, protein: 27.1, fat: 8.3, carbs: 18.0 }
 nutrition_per_100g: { kcal: 77, protein: 8.3, fat: 2.5, carbs: 5.5 }
 cooked_g_est: 328
 nutrition_status: повний
+author_nutrition: { kcal: 222, protein: 25, fat: 8, carbs: 14, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 4. Полий рештою часниково-петрушкової заправки й подавай одразу.
 ## Поради
 - Розділ книги: Перекуси на шпажках.
-- За даними автора: 222 ккал на порцію, Б/Ж/В 25/8/14 г.

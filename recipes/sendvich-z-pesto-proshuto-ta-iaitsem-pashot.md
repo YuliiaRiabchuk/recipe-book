@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 483, protein: 27.4, fat: 25.3, carbs: 36.4 }
 nutrition_per_100g: { kcal: 182, protein: 10.3, fat: 9.5, carbs: 13.7 }
 cooked_g_est: 265
 nutrition_status: повний
+author_nutrition: { kcal: 421, protein: 28, fat: 20, carbs: 35, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 - Розділ книги: Хлібні сніданки.
 - P.S.: під час їжі проколи жовток, він стане соусом для сендвіча.
 - Варіації: замість прошуто — хамон або брезаола; замість руколи — молодий шпинат.
-- За даними автора: 421 ккал на порцію, Б/Ж/В 28/20/35 г.

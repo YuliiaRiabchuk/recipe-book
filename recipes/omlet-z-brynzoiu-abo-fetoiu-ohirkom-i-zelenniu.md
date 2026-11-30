@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 483, protein: 27.8, fat: 27.5, carbs: 30.9 }
 nutrition_per_100g: { kcal: 172, protein: 9.9, fat: 9.8, carbs: 11.0 }
 cooked_g_est: 280
 nutrition_status: повний
+author_nutrition: { kcal: 504, protein: 28, fat: 30, carbs: 33, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,4 +37,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Сніданки з яєць.
 - Варіація: замість бринзи/фети — сир зернистий 5% або крем-сир лайт до 15%; огірок можна замінити на помідори черрі, розрізані навпіл.
-- За даними автора: 504 ккал на порцію, Б/Ж/В 28/30/33 г.

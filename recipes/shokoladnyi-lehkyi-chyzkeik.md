@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 89, protein: 9.7, fat: 4.2, carbs: 4.7 }
 nutrition_per_100g: { kcal: 107, protein: 11.7, fat: 5.1, carbs: 5.6 }
 cooked_g_est: 666
 nutrition_status: повний
+author_nutrition: { kcal: 100, protein: 10.6, fat: 4.7, carbs: 3.4, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,4 +35,3 @@ added: 2026-11-15
 6. Зніми кільце, переклади на тарілку й наріж ножем, змоченим у гарячій воді.
 ## Поради
 - Розділ книги: Чізкейки із запіканням.
-- За даними автора: 100 ккал на порцію, Б/Ж/В 10.6/4.7/3.4 г.

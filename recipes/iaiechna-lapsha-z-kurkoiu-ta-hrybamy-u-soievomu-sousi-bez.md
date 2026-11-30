@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 530, protein: 49.5, fat: 13.7, carbs: 54.0 }
 nutrition_per_100g: { kcal: 110, protein: 10.2, fat: 2.8, carbs: 11.2 }
 cooked_g_est: 484
 nutrition_status: повний
+author_nutrition: { kcal: 486, protein: 50, fat: 11, carbs: 52, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 5. Додай сік лимона або лайма, за бажанням кунжут, подавай.
 ## Поради
 - Розділ книги: Азійська лапша.
-- За даними автора: 486 ккал на порцію, Б/Ж/В 50/11/52 г.

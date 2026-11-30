@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 483, protein: 36.8, fat: 22.2, carbs: 37.8 }
 nutrition_per_100g: { kcal: 97, protein: 7.4, fat: 4.5, carbs: 7.6 }
 cooked_g_est: 499
 nutrition_status: повний
+author_nutrition: { kcal: 561, protein: 43, fat: 28, carbs: 37, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 3. Посип насінням чіа.
 4. Подрібни мигдаль і додай зверху.
 5. Додай корицю.
-## Поради
-- За даними автора: 561 ккал на порцію, Б/Ж/В 43/28/37 г.

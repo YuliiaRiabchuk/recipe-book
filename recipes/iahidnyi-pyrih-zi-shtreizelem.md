@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 155, protein: 4.9, fat: 7.9, carbs: 17.9 }
 nutrition_per_100g: { kcal: 217, protein: 6.9, fat: 11.0, carbs: 25.0 }
 cooked_g_est: 574
 nutrition_status: повний
+author_nutrition: { kcal: 128, protein: 5.9, fat: 4.8, carbs: 15.3, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 5. Викладі яблука на тісто, посип штрейзелем і випікай 30 хв при 180 °C.
 ## Поради
 - Розділ книги: Пироги солодкі.
-- За даними автора: 128 ккал на порцію, Б/Ж/В 5.9/4.8/15.3 г.

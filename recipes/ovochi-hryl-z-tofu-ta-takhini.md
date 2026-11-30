@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 657, protein: 50.4, fat: 39.9, carbs: 38.3 }
 nutrition_per_100g: { kcal: 87, protein: 6.7, fat: 5.3, carbs: 5.1 }
 cooked_g_est: 757
 nutrition_status: повний
+author_nutrition: { kcal: 618, protein: 41, fat: 36, carbs: 38, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 - Розділ книги: Легкі вечері з овочами.
 - Подача: овочі з тофу, полити соусом, посипати петрушкою.
 - Соус роби густим: він замінює «ресторанний» дресинг і піднімає страву.
-- За даними автора: 618 ккал на порцію, Б/Ж/В 41/36/38 г.

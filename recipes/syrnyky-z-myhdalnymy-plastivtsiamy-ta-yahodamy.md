@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 448, protein: 25.9, fat: 23.8, carbs: 33.6 }
 nutrition_per_100g: { kcal: 152, protein: 8.8, fat: 8.1, carbs: 11.4 }
 cooked_g_est: 294
 nutrition_status: повний
+author_nutrition: { kcal: 532, protein: 33, fat: 30, carbs: 29, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -36,5 +37,4 @@ photo: img/syrnyky-z-myhdalnymy-plastivtsiamy-ta-yahodamy.jpg
 5. Подавай теплими зі сметаною й рештою ягід, посип мигдальними пластівцями або ліщиною.
 ## Поради
 - Раціон 1550 ккал, тиждень 1, день 3–4, сніданок.
-- За даними автора: 532 ккал на порцію, Б/Ж/В 33/30/29 г.
 - Заміни в тій самій вазі: ягоди → будь-які інші ягоди чи фрукти.

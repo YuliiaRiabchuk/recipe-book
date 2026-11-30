@@ -32,6 +32,7 @@ nutrition_per_serving: { kcal: 583, protein: 29.8, fat: 29.9, carbs: 57.3 }
 nutrition_per_100g: { kcal: 80, protein: 4.1, fat: 4.1, carbs: 7.8 }
 cooked_g_est: 732
 nutrition_status: повний
+author_nutrition: { kcal: 600, protein: 32, fat: 31, carbs: 56, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -45,4 +46,3 @@ added: 2026-11-15
 6. Подавай гречку з грибами в соусі, поруч салат, зверху яйце пашот. Посип зеленню та горіхом.
 ## Поради
 - Розділ книги: Вегетаріанські білкові.
-- За даними автора: 600 ккал на порцію, Б/Ж/В 32/31/56 г.

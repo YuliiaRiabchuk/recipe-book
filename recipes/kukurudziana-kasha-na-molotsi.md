@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 454, protein: 14.9, fat: 16.2, carbs: 64.5 }
 nutrition_per_100g: { kcal: 160, protein: 5.2, fat: 5.7, carbs: 22.7 }
 cooked_g_est: 284
 nutrition_status: повний
+author_nutrition: { kcal: 454, protein: 14, fat: 16, carbs: 57, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 3. Вари на слабкому вогні 15–20 хв до м’якості й густоти.
 4. Додай цукор і вершкове масло, добре перемішай.
 5. Подавай теплою, за бажанням посип корицею або трохи полий медом.
-## Поради
-- За даними автора: 454 ккал на порцію, Б/Ж/В 14/16/57 г.

@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 184, protein: 16.6, fat: 6.4, carbs: 16.9 }
 nutrition_per_100g: { kcal: 52, protein: 4.7, fat: 1.8, carbs: 4.8 }
 cooked_g_est: 352
 nutrition_status: повний
+author_nutrition: { kcal: 184, protein: 20, fat: 6, carbs: 14, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 3. Наповни томати сирним кремом і охолоди 15 хв перед подаванням.
 ## Поради
 - Розділ книги: Овочеві перекуси, дипи та намазки.
-- За даними автора: 184 ккал на порцію, Б/Ж/В 20/6/14 г.

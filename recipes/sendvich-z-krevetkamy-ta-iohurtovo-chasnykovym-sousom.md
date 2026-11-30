@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 398, protein: 42.7, fat: 11.0, carbs: 33.6 }
 nutrition_per_100g: { kcal: 103, protein: 11.0, fat: 2.8, carbs: 8.7 }
 cooked_g_est: 387
 nutrition_status: повний
+author_nutrition: { kcal: 381, protein: 35, fat: 14, carbs: 34, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Хлібні сніданки.
 - P.S.: якщо соус подавати окремо, сендвіч буде менш соковитим і зручнішим для їжі руками.
-- За даними автора: 381 ккал на порцію, Б/Ж/В 35/14/34 г.

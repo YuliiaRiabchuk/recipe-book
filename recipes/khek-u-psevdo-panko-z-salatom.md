@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 515, protein: 49.6, fat: 20.3, carbs: 35.0 }
 nutrition_per_100g: { kcal: 81, protein: 7.8, fat: 3.2, carbs: 5.5 }
 cooked_g_est: 638
 nutrition_status: повний
+author_nutrition: { kcal: 499, protein: 50, fat: 18, carbs: 32, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 ## Поради
 - Подача: риба із салатом.
 - Вогонь середній: на сильному крихта горить швидше, ніж готується риба.
-- За даними автора: 499 ккал на порцію, Б/Ж/В 50/18/32 г.

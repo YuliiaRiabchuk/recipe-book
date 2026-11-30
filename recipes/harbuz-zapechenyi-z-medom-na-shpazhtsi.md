@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 132, protein: 5.0, fat: 5.1, carbs: 20.7 }
 nutrition_per_100g: { kcal: 67, protein: 2.6, fat: 2.6, carbs: 10.5 }
 cooked_g_est: 196
 nutrition_status: повний
+author_nutrition: { kcal: 132, protein: 5, fat: 5, carbs: 21, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,4 +32,3 @@ added: 2026-11-15
 4. Присип гарбузовим насінням і подавай теплим.
 ## Поради
 - Розділ книги: Фрукти, ягоди, мед.
-- За даними автора: 132 ккал на порцію, Б/Ж/В 5/5/21 г.

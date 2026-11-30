@@ -28,6 +28,7 @@ photo: img/harbuzovi-nalysnyky-z-kurkoiu-ta-nizhnym-syrom.jpg
 nutrition_per_serving: { kcal: 549, protein: 48.5, fat: 19.4, carbs: 42.9 }
 nutrition_per_100g: { kcal: 122, protein: 10.8, fat: 4.3, carbs: 9.5 }
 nutrition_status: повний
+author_nutrition: { kcal: 577, protein: 51.6, fat: 21.2, carbs: 43.5, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 ## Поради
 - Пюре: заздалегідь запечи 130 г очищеного гарбуза при 200 °C 25–30 хв, збий і остуди. Цей час не входить у 40 хв.
 - За даними автора на 2 порції: 1155 ккал, Б/Ж/В 103,2/42,5/87,1 г, близько 900 г.
-- За даними автора: 577 ккал на порцію, Б/Ж/В 51.6/21.2/43.5 г.

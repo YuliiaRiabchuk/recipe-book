@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 445, protein: 42.6, fat: 27.9, carbs: 17.3 }
 nutrition_per_100g: { kcal: 93, protein: 8.9, fat: 5.9, carbs: 3.6 }
 cooked_g_est: 477
 nutrition_status: повний
+author_nutrition: { kcal: 256, protein: 17, fat: 15, carbs: 16, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 - Розділ книги: Вегетаріанські вечері.
 - Подача: зверху зелена цибуля.
 - P.S. Куркума потрібна для кольору й аромату, але не переборщи, щоб не було порошково.
-- За даними автора: 256 ккал на порцію, Б/Ж/В 17/15/16 г.

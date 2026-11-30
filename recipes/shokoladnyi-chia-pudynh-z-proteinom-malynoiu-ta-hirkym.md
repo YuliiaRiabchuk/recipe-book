@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 469, protein: 33.3, fat: 19.0, carbs: 44.8 }
 nutrition_per_100g: { kcal: 112, protein: 8.0, fat: 4.5, carbs: 10.8 }
 cooked_g_est: 417
 nutrition_status: повний
+author_nutrition: { kcal: 477, protein: 38, fat: 19, carbs: 41, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 - Розділ книги: Десертні, але збалансовані.
 - Якщо пудинг вийшов надто густим, додай 1–2 ст.л. молока й перемішай.
 - Варіація: замість малини — чорниця або полуниця.
-- За даними автора: 477 ккал на порцію, Б/Ж/В 38/19/41 г.

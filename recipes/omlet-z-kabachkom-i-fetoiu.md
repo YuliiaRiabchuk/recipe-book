@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 365, protein: 21.5, fat: 27.0, carbs: 10.5 }
 nutrition_per_100g: { kcal: 99, protein: 5.8, fat: 7.3, carbs: 2.8 }
 cooked_g_est: 370
 nutrition_status: повний
+author_nutrition: { kcal: 398, protein: 24, fat: 30, carbs: 12, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 - Розділ книги: Страви з яєць.
 - Подача: посип кропом.
 - Відтискання кабачка є ключовим: без нього омлет «пливе».
-- За даними автора: 398 ккал на порцію, Б/Ж/В 24/30/12 г.

@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 373, protein: 13.5, fat: 7.4, carbs: 65.8 }
 nutrition_per_100g: { kcal: 118, protein: 4.3, fat: 2.3, carbs: 20.8 }
 cooked_g_est: 317
 nutrition_status: повний
+author_nutrition: { kcal: 374, protein: 15, fat: 8, carbs: 61, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 3. Очисти яблуко й наріж дрібними кубиками.
 4. Додай яблуко та корицю в готову кашу.
 5. За бажанням підсолоди медом або цукром і подавай теплою.
-## Поради
-- За даними автора: 374 ккал на порцію, Б/Ж/В 15/8/61 г.

@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 554, protein: 45.6, fat: 13.1, carbs: 69.1 }
 nutrition_per_100g: { kcal: 80, protein: 6.6, fat: 1.9, carbs: 9.9 }
 cooked_g_est: 696
 nutrition_status: повний
+author_nutrition: { kcal: 532, protein: 47, fat: 13, carbs: 58, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Бобові страви.
 - P.S. Якщо хочеш легше, зменш оливкову олію до 7 г (1 ч.л.), але лимон залишай.
-- За даними автора: 532 ккал на порцію, Б/Ж/В 47/13/58 г.

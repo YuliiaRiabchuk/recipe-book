@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 656, protein: 39.4, fat: 30.1, carbs: 61.4 }
 nutrition_per_100g: { kcal: 118, protein: 7.1, fat: 5.4, carbs: 11.0 }
 cooked_g_est: 557
 nutrition_status: повний
+author_nutrition: { kcal: 661, protein: 39, fat: 30, carbs: 64, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Повноцінна тарілка: крупа + білок.
 - Лосось тут «лайт» порцією: смак є, жиру не забагато.
-- За даними автора: 661 ккал на порцію, Б/Ж/В 39/30/64 г.

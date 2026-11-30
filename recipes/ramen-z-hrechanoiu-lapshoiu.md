@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 386, protein: 28.6, fat: 13.2, carbs: 41.1 }
 nutrition_per_100g: { kcal: 124, protein: 9.2, fat: 4.2, carbs: 13.2 }
 cooked_g_est: 311
 nutrition_status: повний
+author_nutrition: { kcal: 474, protein: 37, fat: 26, carbs: 23, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -44,5 +45,4 @@ photo: img/ramen-z-hrechanoiu-lapshoiu.jpg
 7. Додай половинку вареного яйця, подрібнений норі та зелень.
 ## Поради
 - Раціон 1550 ккал, тиждень 3, день 7–8, обід.
-- За даними автора: 474 ккал на порцію, Б/Ж/В 37/26/23 г.
 - Заміни (у тій же кількості): соба → інша лапша або спагеті твердих сортів; телятина → куряче філе, філе кролика чи індички, риба; кукурудза, чука → інші овочі.

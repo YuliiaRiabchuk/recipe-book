@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 332, protein: 10.6, fat: 12.7, carbs: 46.7 }
 nutrition_per_100g: { kcal: 113, protein: 3.6, fat: 4.3, carbs: 15.9 }
 cooked_g_est: 294
 nutrition_status: повний
+author_nutrition: { kcal: 313, protein: 9, fat: 10, carbs: 48, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -30,5 +31,3 @@ added: 2026-11-15
 2. Додай нарізаний банан і ягоди.
 3. Посип гранолою.
 4. Перед подачею полий медом.
-## Поради
-- За даними автора: 313 ккал на порцію, Б/Ж/В 9/10/48 г.

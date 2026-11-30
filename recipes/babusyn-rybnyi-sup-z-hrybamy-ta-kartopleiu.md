@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 374, protein: 39.5, fat: 7.1, carbs: 40.6 }
 nutrition_per_100g: { kcal: 39, protein: 4.2, fat: 0.7, carbs: 4.3 }
 cooked_g_est: 947
 nutrition_status: повний
+author_nutrition: { kcal: 379, protein: 40, fat: 8, carbs: 40, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Білкові супи.
 - P.S. Щоб смак був максимально «домашнім», не переварюй рибу й додавай зелень щедро.
-- За даними автора: 379 ккал на порцію, Б/Ж/В 40/8/40 г.

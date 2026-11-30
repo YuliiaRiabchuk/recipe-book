@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 749, protein: 52.3, fat: 35.3, carbs: 58.8 }
 nutrition_per_100g: { kcal: 126, protein: 8.8, fat: 5.9, carbs: 9.9 }
 cooked_g_est: 593
 nutrition_status: повний
+author_nutrition: { kcal: 754, protein: 52, fat: 36, carbs: 57, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,4 +41,3 @@ added: 2026-11-15
 6. Дай страві постояти 5 хв і подавай.
 ## Поради
 - Розділ книги: Ситні запечені обіди.
-- За даними автора: 754 ккал на порцію, Б/Ж/В 52/36/57 г.

@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 413, protein: 25.5, fat: 32.3, carbs: 5.3 }
 nutrition_per_100g: { kcal: 190, protein: 11.7, fat: 14.9, carbs: 2.4 }
 cooked_g_est: 217
 nutrition_status: повний
+author_nutrition: { kcal: 447, protein: 27, fat: 35, carbs: 6, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 5. За бажанням посип свіжою зеленню перед подачею.
 ## Поради
 - Розділ книги: Швидкі та прості солоні сніданки.
-- За даними автора: 447 ккал на порцію, Б/Ж/В 27/35/6 г.

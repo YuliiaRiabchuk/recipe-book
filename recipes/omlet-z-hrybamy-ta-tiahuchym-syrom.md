@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 450, protein: 33.8, fat: 31.9, carbs: 7.6 }
 nutrition_per_100g: { kcal: 139, protein: 10.4, fat: 9.8, carbs: 2.3 }
 cooked_g_est: 325
 nutrition_status: повний
+author_nutrition: { kcal: 468, protein: 35, fat: 34, carbs: 8, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 7. Перед подачею, за бажанням, додай кілька крапель лимонного соку або бальзаміку; соєвий соус використовуй як альтернативу частині солі.
 ## Поради
 - Розділ книги: Сніданки з яєць.
-- За даними автора: 468 ккал на порцію, Б/Ж/В 35/34/8 г.

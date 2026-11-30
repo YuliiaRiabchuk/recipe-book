@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 479, protein: 44.4, fat: 21.3, carbs: 31.6 }
 nutrition_per_100g: { kcal: 64, protein: 5.9, fat: 2.8, carbs: 4.2 }
 cooked_g_est: 751
 nutrition_status: повний
+author_nutrition: { kcal: 555, protein: 55, fat: 22, carbs: 38, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,4 +44,3 @@ added: 2026-11-15
 7. Наприкінці додай сіль і перець, натертий часник, посип петрушкою.
 ## Поради
 - P.S. Ідеальна вечеря на 2 порції: зроби подвійний об’єм, і завтра буде готова корисна їжа.
-- За даними автора: 555 ккал на порцію, Б/Ж/В 55/22/38 г.

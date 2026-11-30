@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 497, protein: 18.1, fat: 22.1, carbs: 61.0 }
 nutrition_per_100g: { kcal: 235, protein: 8.5, fat: 10.4, carbs: 28.8 }
 cooked_g_est: 212
 nutrition_status: повний
+author_nutrition: { kcal: 490, protein: 16.4, fat: 20, carbs: 60.7, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 5. Перед подачею додай руколу, шпинат і збризни бальзамічним соусом.
 ## Поради
 - Розділ книги: Тарти.
-- За даними автора: 490 ккал на порцію, Б/Ж/В 16.4/20/60.7 г.

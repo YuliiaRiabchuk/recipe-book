@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 282, protein: 19.8, fat: 18.7, carbs: 9.3 }
 nutrition_per_100g: { kcal: 121, protein: 8.5, fat: 8.1, carbs: 4.0 }
 cooked_g_est: 232
 nutrition_status: повний
+author_nutrition: { kcal: 280, protein: 20, fat: 18, carbs: 9, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 3. Розподіли у 3 змащені форми для мафінів і випікай 15–18 хв за 180°C, поки середина повністю не схопиться.
 ## Поради
 - Розділ книги: Ситні білкові перекуси.
-- За даними автора: 280 ккал на порцію, Б/Ж/В 20/18/9 г.

@@ -32,6 +32,7 @@ nutrition_per_serving: { kcal: 537, protein: 45.5, fat: 30.8, carbs: 20.8 }
 nutrition_per_100g: { kcal: 109, protein: 9.2, fat: 6.2, carbs: 4.2 }
 cooked_g_est: 494
 nutrition_status: повний
+author_nutrition: { kcal: 625, protein: 42, fat: 40, carbs: 24, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -45,4 +46,3 @@ added: 2026-11-15
 6. Подача: виклади овочі, зверху форель. Посип зеленню й подавай гарячим.
 ## Поради
 - Розділ книги: Риба та морепродукти.
-- За даними автора: 625 ккал на порцію, Б/Ж/В 42/40/24 г.

@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 326, protein: 43.8, fat: 11.4, carbs: 14.1 }
 nutrition_per_100g: { kcal: 130, protein: 17.5, fat: 4.6, carbs: 5.7 }
 cooked_g_est: 250
 nutrition_status: повний
+author_nutrition: { kcal: 341, protein: 45, fat: 12, carbs: 14, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,4 +33,3 @@ added: 2026-11-15
 4. Подавай одразу або охолоди 15–20 хв, щоб мус став щільнішим.
 ## Поради
 - Розділ книги: Муси і креми в склянках.
-- За даними автора: 341 ккал на порцію, Б/Ж/В 45/12/14 г.

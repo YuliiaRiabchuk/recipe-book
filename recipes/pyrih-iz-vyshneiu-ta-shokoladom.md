@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 171, protein: 6.4, fat: 7.5, carbs: 22.2 }
 nutrition_per_100g: { kcal: 210, protein: 7.9, fat: 9.2, carbs: 27.3 }
 cooked_g_est: 650
 nutrition_status: повний
+author_nutrition: { kcal: 125, protein: 6, fat: 5, carbs: 12.6, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 4. Вилий йогуртову суміш на тісто, розрівняй, викладі вишню, посип шоколадом і випікай 25 хв при 180 °C.
 ## Поради
 - Розділ книги: Пироги солодкі.
-- За даними автора: 125 ккал на порцію, Б/Ж/В 6/5/12.6 г.

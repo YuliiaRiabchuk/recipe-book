@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 490, protein: 18.8, fat: 22.9, carbs: 55.8 }
 nutrition_per_100g: { kcal: 206, protein: 7.9, fat: 9.6, carbs: 23.4 }
 cooked_g_est: 238
 nutrition_status: повний
+author_nutrition: { kcal: 511, protein: 21, fat: 23, carbs: 60, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,4 +41,3 @@ added: 2026-11-15
 4. Повністю охолоди й наріж на 4 квадрати.
 ## Поради
 - Розділ книги: Мафіни, брауні та корисна випічка.
-- За даними автора: 511 ккал на порцію, Б/Ж/В 21/23/60 г.

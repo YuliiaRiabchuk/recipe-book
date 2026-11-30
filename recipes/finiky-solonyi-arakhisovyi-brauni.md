@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 640, protein: 13.0, fat: 31.6, carbs: 88.9 }
 nutrition_per_100g: { kcal: 407, protein: 8.3, fat: 20.1, carbs: 56.6 }
 cooked_g_est: 157
 nutrition_status: повний
+author_nutrition: { kcal: 662, protein: 16, fat: 32, carbs: 82, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,4 +35,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Десерти.
 - Плюс 20 хвилин на охолодження.
-- За даними автора: 662 ккал на порцію, Б/Ж/В 16/32/82 г.

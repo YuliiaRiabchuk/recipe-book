@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 652, protein: 37.2, fat: 27.8, carbs: 73.2 }
 nutrition_per_100g: { kcal: 100, protein: 5.7, fat: 4.2, carbs: 11.2 }
 cooked_g_est: 654
 nutrition_status: повний
+author_nutrition: { kcal: 637, protein: 33, fat: 32, carbs: 76, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 5. Додай фунчозу й тофу, влий соус, перемішай і прогрій 1 хв. За бажанням додай огірок, посип кунжутом і подавай.
 ## Поради
 - Розділ книги: Паста й локшина з білком.
-- За даними автора: 637 ккал на порцію, Б/Ж/В 33/32/76 г.

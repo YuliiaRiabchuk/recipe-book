@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 663, protein: 43.9, fat: 37.6, carbs: 38.7 }
 nutrition_per_100g: { kcal: 126, protein: 8.3, fat: 7.1, carbs: 7.4 }
 cooked_g_est: 527
 nutrition_status: повний
+author_nutrition: { kcal: 666, protein: 45, fat: 38, carbs: 38, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 5. Виклади шпинат та огірок в основу, додай кіноа, зверху лосось. Полий лимонною заправкою, посип насінням і додай решту цедри.
 ## Поради
 - Розділ книги: Салати-боули.
-- За даними автора: 666 ккал на порцію, Б/Ж/В 45/38/38 г.

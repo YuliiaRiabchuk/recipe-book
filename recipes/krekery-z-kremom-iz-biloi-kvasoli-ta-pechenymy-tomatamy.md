@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 310, protein: 13.6, fat: 5.4, carbs: 54.4 }
 nutrition_per_100g: { kcal: 134, protein: 5.9, fat: 2.3, carbs: 23.6 }
 cooked_g_est: 231
 nutrition_status: повний
+author_nutrition: { kcal: 395, protein: 21, fat: 7, carbs: 61, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 5. Додай печені томати й подавай теплими або охолодженими.
 ## Поради
 - Розділ книги: Хрумкі перекуси на крекерах.
-- За даними автора: 395 ккал на порцію, Б/Ж/В 21/7/61 г.

@@ -19,6 +19,7 @@ nutrition_per_serving: { kcal: 286, protein: 5.5, fat: 18.2, carbs: 31.3 }
 nutrition_per_100g: { kcal: 408, protein: 7.9, fat: 25.9, carbs: 44.6 }
 cooked_g_est: 70
 nutrition_status: повний
+author_nutrition: { kcal: 286, protein: 6, fat: 18, carbs: 29, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -30,4 +31,3 @@ added: 2026-11-15
 4. Подавай як портативний перекус.
 ## Поради
 - Розділ книги: Фрукти, ягоди, мед.
-- За даними автора: 286 ккал на порцію, Б/Ж/В 6/18/29 г.

@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 572, protein: 29.8, fat: 28.0, carbs: 51.4 }
 nutrition_per_100g: { kcal: 169, protein: 8.8, fat: 8.3, carbs: 15.2 }
 cooked_g_est: 338
 nutrition_status: повний
+author_nutrition: { kcal: 460, protein: 28, fat: 16, carbs: 52, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Хлібні сніданки.
 - P.S.: підсушуй бейгл безпосередньо перед подаванням, щоб він лишався хрустким під шаром крем-сиру.
-- За даними автора: 460 ккал на порцію, Б/Ж/В 28/16/52 г.

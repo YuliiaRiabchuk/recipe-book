@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 890, protein: 30.8, fat: 37.4, carbs: 127.7 }
 nutrition_per_100g: { kcal: 297, protein: 10.3, fat: 12.5, carbs: 42.6 }
 cooked_g_est: 300
 nutrition_status: повний
+author_nutrition: { kcal: 294, protein: 10.2, fat: 13.4, carbs: 31.6, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Тісто на пироги та кіш.
 - На форму Ø 26 см; вихід 270 г (794 ккал). Підготовка 8 хв, випікання 22 хв.
-- За даними автора: 294 ккал на 100 г, Б/Ж/В 10.2/13.4/31.6 г.

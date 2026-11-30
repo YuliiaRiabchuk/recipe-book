@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 459, protein: 24.3, fat: 28.8, carbs: 27.9 }
 nutrition_per_100g: { kcal: 184, protein: 9.8, fat: 11.5, carbs: 11.2 }
 cooked_g_est: 249
 nutrition_status: повний
+author_nutrition: { kcal: 486, protein: 24, fat: 32, carbs: 27, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,4 +34,3 @@ added: 2026-11-15
 3. Додай бальзамічний крем і чорний перець.
 ## Поради
 - Розділ книги: Крекери, хлібці та хрусткі основи.
-- За даними автора: 486 ккал на порцію, Б/Ж/В 24/32/27 г.

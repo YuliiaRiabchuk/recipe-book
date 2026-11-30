@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 445, protein: 23.2, fat: 15.8, carbs: 55.3 }
 nutrition_per_100g: { kcal: 131, protein: 6.9, fat: 4.7, carbs: 16.3 }
 cooked_g_est: 339
 nutrition_status: повний
+author_nutrition: { kcal: 450, protein: 20, fat: 17, carbs: 55, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,5 +34,3 @@ added: 2026-11-15
 4. Зверху виклади полуницю.
 5. Поливай медом тонкою цівкою.
 6. Подрібни мигдаль, посип зверху й додай корицю.
-## Поради
-- За даними автора: 450 ккал на порцію, Б/Ж/В 20/17/55 г.

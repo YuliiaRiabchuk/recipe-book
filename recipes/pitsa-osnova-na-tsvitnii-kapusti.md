@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 27, protein: 2.1, fat: 1.5, carbs: 1.5 }
 nutrition_per_100g: { kcal: 79, protein: 6.2, fat: 4.4, carbs: 4.4 }
 cooked_g_est: 275
 nutrition_status: повний
+author_nutrition: { kcal: 19, protein: 1.6, fat: 0.9, carbs: 1.1, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,4 +34,3 @@ added: 2026-11-15
 5. Випікай 15 хв при 200 °C до щільної, злегка золотистої основи.
 ## Поради
 - Розділ книги: Піца основи.
-- За даними автора: 19 ккал на порцію, Б/Ж/В 1.6/0.9/1.1 г.

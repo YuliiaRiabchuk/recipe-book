@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 309, protein: 37.6, fat: 6.4, carbs: 26.4 }
 nutrition_per_100g: { kcal: 94, protein: 11.4, fat: 1.9, carbs: 8.0 }
 cooked_g_est: 329
 nutrition_status: повний
+author_nutrition: { kcal: 302, protein: 37, fat: 6, carbs: 28, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 4. Для соусу змішай йогурт, гірчицю, мед і лимонний сік. Подавай окремо.
 ## Поради
 - Розділ книги: Перекуси на шпажках.
-- За даними автора: 302 ккал на порцію, Б/Ж/В 37/6/28 г.

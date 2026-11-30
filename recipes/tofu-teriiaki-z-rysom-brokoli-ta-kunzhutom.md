@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 775, protein: 57.5, fat: 36.2, carbs: 68.8 }
 nutrition_per_100g: { kcal: 118, protein: 8.7, fat: 5.5, carbs: 10.4 }
 cooked_g_est: 659
 nutrition_status: повний
+author_nutrition: { kcal: 733, protein: 50, fat: 31, carbs: 67, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 6. Подавай рис з броколі та тофу в соусі, посип кунжутом і зеленою цибулею.
 ## Поради
 - Розділ книги: Вегетаріанські білкові.
-- За даними автора: 733 ккал на порцію, Б/Ж/В 50/31/67 г.

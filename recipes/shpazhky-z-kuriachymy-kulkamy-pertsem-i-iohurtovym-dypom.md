@@ -31,6 +31,7 @@ nutrition_per_serving: { kcal: 302, protein: 40.4, fat: 7.9, carbs: 19.1 }
 nutrition_per_100g: { kcal: 100, protein: 13.3, fat: 2.6, carbs: 6.3 }
 cooked_g_est: 303
 nutrition_status: повний
+author_nutrition: { kcal: 330, protein: 34, fat: 13, carbs: 20, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 4. Нанизай на шпажки кульки й перець. Для дипу змішай йогурт, лимонний сік, подрібнену петрушку, гірчицю та сіль.
 ## Поради
 - Розділ книги: Перекуси на шпажках.
-- За даними автора: 330 ккал на порцію, Б/Ж/В 34/13/20 г.

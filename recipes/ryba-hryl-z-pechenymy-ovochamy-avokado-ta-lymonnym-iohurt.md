@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 547, protein: 49.3, fat: 29.4, carbs: 26.2 }
 nutrition_per_100g: { kcal: 95, protein: 8.5, fat: 5.1, carbs: 4.5 }
 cooked_g_est: 578
 nutrition_status: повний
+author_nutrition: { kcal: 575, protein: 46, fat: 34, carbs: 27, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,4 +41,3 @@ added: 2026-11-15
 5. Збери тарілку: виклади печені овочі, поруч рибу. Додай авокадо скибками, полий йогурт-соусом і одразу подавай.
 ## Поради
 - Розділ книги: Середземноморські та «кафешні».
-- За даними автора: 575 ккал на порцію, Б/Ж/В 46/34/27 г.

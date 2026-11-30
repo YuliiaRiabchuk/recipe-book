@@ -17,6 +17,7 @@ ingredients:
 photo: img/apelsynovi-tsukaty-bez-tsukru.jpg
 nutrition_per_serving: { kcal: null, protein: null, fat: null, carbs: null }
 nutrition_status: немає
+author_nutrition: { kcal: 7, protein: 0.1, fat: 0, carbs: 1.9, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -29,4 +30,3 @@ added: 2026-11-15
 5. Після підсушування цукати готові до подачі.
 ## Поради
 - Розділ книги: Цукерки.
-- За даними автора: 7 ккал на порцію, Б/Ж/В 0.1/0/1.9 г.

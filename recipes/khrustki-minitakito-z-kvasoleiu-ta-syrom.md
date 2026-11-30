@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 456, protein: 22.1, fat: 13.9, carbs: 64.6 }
 nutrition_per_100g: { kcal: 160, protein: 7.8, fat: 4.9, carbs: 22.7 }
 cooked_g_est: 284
 nutrition_status: повний
+author_nutrition: { kcal: 470, protein: 22, fat: 14, carbs: 66, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 3. Виклади швом донизу, змасти оливковою олією та запікай 12–15 хв за 210°C до хрусткої скоринки.
 ## Поради
 - Розділ книги: Ситні рослинні перекуси.
-- За даними автора: 470 ккал на порцію, Б/Ж/В 22/14/66 г.

@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 416, protein: 17.0, fat: 22.7, carbs: 40.0 }
 nutrition_per_100g: { kcal: 193, protein: 7.9, fat: 10.5, carbs: 18.6 }
 cooked_g_est: 215
 nutrition_status: повний
+author_nutrition: { kcal: 408, protein: 17, fat: 22, carbs: 38, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,4 +34,3 @@ added: 2026-11-15
 3. Крекери змасти кремом із фети, додай виноград і фісташки.
 ## Поради
 - Розділ книги: Крекери, хлібці та хрусткі основи.
-- За даними автора: 408 ккал на порцію, Б/Ж/В 17/22/38 г.

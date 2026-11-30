@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 339, protein: 26.1, fat: 15.5, carbs: 26.7 }
 nutrition_per_100g: { kcal: 97, protein: 7.5, fat: 4.4, carbs: 7.6 }
 cooked_g_est: 350
 nutrition_status: повний
+author_nutrition: { kcal: 354, protein: 30, fat: 16, carbs: 26, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,4 +34,3 @@ added: 2026-11-15
 3. Виклади сирний крем у чашку, додай персик, мигдаль і корицю.
 ## Поради
 - Розділ книги: Йогуртові, сирні та фруктові чашки.
-- За даними автора: 354 ккал на порцію, Б/Ж/В 30/16/26 г.

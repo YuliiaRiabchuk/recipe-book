@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 463, protein: 60.9, fat: 9.3, carbs: 34.9 }
 nutrition_per_100g: { kcal: 53, protein: 7.0, fat: 1.1, carbs: 4.0 }
 cooked_g_est: 866
 nutrition_status: повний
+author_nutrition: { kcal: 454, protein: 59, fat: 8, carbs: 35, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,4 +41,3 @@ added: 2026-11-15
 6. Вимкни вогонь, виймі лавровий лист, додай часник і петрушку, накрий на 5 хв.
 ## Поради
 - Розділ книги: Білкові супи.
-- За даними автора: 454 ккал на порцію, Б/Ж/В 59/8/35 г.

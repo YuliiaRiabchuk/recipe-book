@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 315, protein: 4.5, fat: 12.2, carbs: 55.0 }
 nutrition_per_100g: { kcal: 67, protein: 1.0, fat: 2.6, carbs: 11.7 }
 cooked_g_est: 470
 nutrition_status: повний
+author_nutrition: { kcal: 365, protein: 4, fat: 13, carbs: 58, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,4 +35,3 @@ added: 2026-11-15
 4. Збий до однорідності.
 ## Поради
 - Розділ книги: Смузі.
-- За даними автора: 365 ккал на порцію, Б/Ж/В 4/13/58 г.

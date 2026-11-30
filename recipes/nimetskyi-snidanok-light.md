@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 459, protein: 38.1, fat: 15.1, carbs: 42.9 }
 nutrition_per_100g: { kcal: 124, protein: 10.3, fat: 4.1, carbs: 11.6 }
 cooked_g_est: 371
 nutrition_status: повний
+author_nutrition: { kcal: 394, protein: 35, fat: 13, carbs: 34, per: порція }
 nutrition_notes: ["філе індички: вага готового продукту, пораховано як 120 г сирого"]
 status: спробувати
 rating: null
@@ -37,4 +38,3 @@ added: 2026-11-15
 5. Посип чорним перцем, додай сіль і накрий сендвіч другою скибкою.
 ## Поради
 - Розділ книги: Сніданки країн світу.
-- За даними автора: 394 ккал на порцію, Б/Ж/В 35/13/34 г.

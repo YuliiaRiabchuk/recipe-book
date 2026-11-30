@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 635, protein: 31.2, fat: 19.0, carbs: 92.7 }
 nutrition_per_100g: { kcal: 87, protein: 4.3, fat: 2.6, carbs: 12.7 }
 cooked_g_est: 729
 nutrition_status: повний
+author_nutrition: { kcal: 660, protein: 30, fat: 20, carbs: 95, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,4 +44,3 @@ added: 2026-11-15
 6. Заправ лимонним соком та оливковою олією. Виклади салат на тарілку, зверху додай сирно-йогуртовий соус.
 ## Поради
 - Розділ книги: Бобові та зернові як основа.
-- За даними автора: 660 ккал на порцію, Б/Ж/В 30/20/95 г.

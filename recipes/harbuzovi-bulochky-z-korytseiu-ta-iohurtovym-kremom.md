@@ -26,6 +26,7 @@ photo: img/harbuzovi-bulochky-z-korytseiu-ta-iohurtovym-kremom.jpg
 nutrition_per_serving: { kcal: 252, protein: 9.6, fat: 4.9, carbs: 42.0 }
 nutrition_per_100g: { kcal: 194, protein: 7.4, fat: 3.8, carbs: 32.3 }
 nutrition_status: повний
+author_nutrition: { kcal: 256, protein: 9.7, fat: 5, carbs: 43.1, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,4 +41,3 @@ added: 2026-11-15
 - Час на сторінці — активний; підйом тіста й запікання гарбуза для пюре не входять.
 - Дріжджі, яким потрібна окрема активація, готуй за інструкцією на упаковці.
 - За даними автора на 6 порцій: 1538 ккал, близько 780 г.
-- За даними автора: 256 ккал на порцію, Б/Ж/В 9.7/5/43.1 г.

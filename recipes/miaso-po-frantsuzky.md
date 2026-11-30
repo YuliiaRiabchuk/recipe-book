@@ -25,6 +25,7 @@ photo: img/miaso-po-frantsuzky.jpg
 nutrition_per_serving: { kcal: 1337, protein: 160.4, fat: 61.3, carbs: 33.8 }
 nutrition_per_100g: { kcal: 149, protein: 17.8, fat: 6.8, carbs: 3.8 }
 nutrition_status: повний
+author_nutrition: { kcal: 140, protein: 17, fat: 6, carbs: 4, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -37,4 +38,4 @@ added: 2026-10-16
 5. Полий кожен шматок столовою ложкою (близько 15 г) йогурту й посип дрібно натертим сиром.
 6. Випікай у розігрітій до 180 °C духовці 25–30 хвилин до золотистої скоринки.
 ## Поради
-- За даними автора: 140 ккал на 100 г, Б/Ж/В 17/6/4 г. Вага готової страви 900 г.
+- Вага готової страви 900 г.

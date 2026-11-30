@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 206, protein: 14.5, fat: 14.2, carbs: 5.6 }
 nutrition_per_100g: { kcal: 103, protein: 7.3, fat: 7.1, carbs: 2.8 }
 cooked_g_est: 200
 nutrition_status: повний
+author_nutrition: { kcal: 236, protein: 15, fat: 16, carbs: 5, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,4 +32,3 @@ added: 2026-11-15
 4. Скріпи шпажкою й прикрась кропом.
 ## Поради
 - Розділ книги: Рибне.
-- За даними автора: 236 ккал на порцію, Б/Ж/В 15/16/5 г.

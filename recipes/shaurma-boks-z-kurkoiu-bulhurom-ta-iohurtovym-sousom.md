@@ -34,6 +34,7 @@ nutrition_per_serving: { kcal: 629, protein: 57.3, fat: 20.4, carbs: 57.2 }
 nutrition_per_100g: { kcal: 97, protein: 8.8, fat: 3.1, carbs: 8.8 }
 cooked_g_est: 651
 nutrition_status: повний
+author_nutrition: { kcal: 629, protein: 53, fat: 22, carbs: 57, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -46,4 +47,3 @@ added: 2026-11-15
 5. Збери бокс: булгур як основу, зверху курка, овочі, зелень. Полий соусом, збризни оливковою олією й одразу подавай.
 ## Поради
 - Розділ книги: Середземноморські та «кафешні».
-- За даними автора: 629 ккал на порцію, Б/Ж/В 53/22/57 г.

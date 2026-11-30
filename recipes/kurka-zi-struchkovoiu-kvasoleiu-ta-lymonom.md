@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 384, protein: 43.4, fat: 15.2, carbs: 21.0 }
 nutrition_per_100g: { kcal: 89, protein: 10.0, fat: 3.5, carbs: 4.9 }
 cooked_g_est: 432
 nutrition_status: повний
+author_nutrition: { kcal: 372, protein: 44, fat: 13, carbs: 20, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Білкові вечері з птиці.
 - P.S. Лимон додаємо наприкінці, так смак свіжий, а не варений.
-- За даними автора: 372 ккал на порцію, Б/Ж/В 44/13/20 г.

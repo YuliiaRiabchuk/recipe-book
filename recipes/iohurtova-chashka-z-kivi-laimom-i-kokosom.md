@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 369, protein: 22.4, fat: 16.5, carbs: 37.8 }
 nutrition_per_100g: { kcal: 105, protein: 6.4, fat: 4.7, carbs: 10.7 }
 cooked_g_est: 352
 nutrition_status: повний
+author_nutrition: { kcal: 358, protein: 19, fat: 17, carbs: 38, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,4 +34,3 @@ added: 2026-11-15
 3. Виклади в чашку йогурт, пюре та шматочки ківі. Посип кокосовою стружкою, подрібненими фісташками й цедрою лайма.
 ## Поради
 - Розділ книги: Йогуртові, сирні та фруктові чашки.
-- За даними автора: 358 ккал на порцію, Б/Ж/В 19/17/38 г.

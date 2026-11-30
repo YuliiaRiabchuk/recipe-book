@@ -26,6 +26,7 @@ photo: img/lazania-bez-tista.jpg
 nutrition_per_serving: { kcal: 1521, protein: 134.5, fat: 85.5, carbs: 59.3 }
 nutrition_per_100g: { kcal: 127, protein: 11.2, fat: 7.1, carbs: 4.9 }
 nutrition_status: повний
+author_nutrition: { kcal: 105, protein: 8, fat: 7, carbs: 3, per: 100г }
 nutrition_notes: ["яловичий фарш: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -40,4 +41,4 @@ added: 2026-10-16
 6. Заверши капустою й посип рештою сиру.
 7. Запікай у розігрітій до 180 °C духовці 35 хвилин до золотистої скоринки. Перед нарізанням дай охолонути 10 хвилин.
 ## Поради
-- За даними автора: 105 ккал на 100 г, Б/Ж/В 8/7/3 г. Вага готової страви 1200 г.
+- Вага готової страви 1200 г.

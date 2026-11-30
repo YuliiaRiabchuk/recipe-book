@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 595, protein: 53.2, fat: 22.4, carbs: 46.2 }
 nutrition_per_100g: { kcal: 142, protein: 12.7, fat: 5.3, carbs: 11.0 }
 cooked_g_est: 420
 nutrition_status: повний
+author_nutrition: { kcal: 654, protein: 59, fat: 26, carbs: 43, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,4 +37,3 @@ added: 2026-11-15
 - Розділ книги: Десертні, але збалансовані.
 - Гранолу додавай перед подачею, щоб лишалась хрусткою.
 - Варіація: замість вишні — малина або чорниця.
-- За даними автора: 654 ккал на порцію, Б/Ж/В 59/26/43 г.

@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 450, protein: 23.7, fat: 16.2, carbs: 52.0 }
 nutrition_per_100g: { kcal: 220, protein: 11.6, fat: 7.9, carbs: 25.3 }
 cooked_g_est: 205
 nutrition_status: повний
+author_nutrition: { kcal: 214, protein: 11, fat: 8.7, carbs: 22.8, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,4 +33,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Бейґли.
 - Порція 210 г: 450 ккал. Приготування 3 хв, підсушування 5 хв.
-- За даними автора: 214 ккал на 100 г, Б/Ж/В 11/8.7/22.8 г.

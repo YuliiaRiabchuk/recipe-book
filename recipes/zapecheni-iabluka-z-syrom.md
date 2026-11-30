@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 291, protein: 17.6, fat: 6.7, carbs: 43.5 }
 nutrition_per_100g: { kcal: 90, protein: 5.4, fat: 2.1, carbs: 13.5 }
 cooked_g_est: 323
 nutrition_status: повний
+author_nutrition: { kcal: 386, protein: 26, fat: 9, carbs: 50, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,4 +35,3 @@ added: 2026-11-15
 5. Подавай теплим, за бажанням трохи посип корицею зверху.
 ## Поради
 - Розділ книги: Десертні, але збалансовані.
-- За даними автора: 386 ккал на порцію, Б/Ж/В 26/9/50 г.

@@ -32,6 +32,7 @@ nutrition_per_serving: { kcal: 796, protein: 50.1, fat: 43.7, carbs: 63.9 }
 nutrition_per_100g: { kcal: 123, protein: 7.7, fat: 6.7, carbs: 9.8 }
 cooked_g_est: 649
 nutrition_status: повний
+author_nutrition: { kcal: 805, protein: 50, fat: 44, carbs: 64, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -45,4 +46,3 @@ added: 2026-11-15
 6. Змішай кіноа з огірком, едамаме та зеленню, додай олію льону. Подавай салат із кіноа, зверху темпе, поруч авокадо.
 ## Поради
 - Розділ книги: Вегетаріанські білкові.
-- За даними автора: 805 ккал на порцію, Б/Ж/В 50/44/64 г.

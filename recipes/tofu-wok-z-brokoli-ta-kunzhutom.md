@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 574, protein: 45.8, fat: 31.6, carbs: 42.3 }
 nutrition_per_100g: { kcal: 90, protein: 7.1, fat: 4.9, carbs: 6.6 }
 cooked_g_est: 640
 nutrition_status: повний
+author_nutrition: { kcal: 584, protein: 36, fat: 33, carbs: 38, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 - Розділ книги: Вегетаріанські вечері.
 - Подача: посип кунжутом.
 - P.S. Щоб тофу був як у ресторані, дуже добре промокни його, тоді скоринка виходить набагато краща.
-- За даними автора: 584 ккал на порцію, Б/Ж/В 36/33/38 г.

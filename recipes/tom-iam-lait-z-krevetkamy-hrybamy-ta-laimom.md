@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 561, protein: 44.6, fat: 38.9, carbs: 16.9 }
 nutrition_per_100g: { kcal: 91, protein: 7.3, fat: 6.3, carbs: 2.8 }
 cooked_g_est: 613
 nutrition_status: повний
+author_nutrition: { kcal: 381, protein: 43, fat: 17, carbs: 15, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 6. Вимкни вогонь, додай сік лайма й гострий перець. Накрий і дай настоятися 3–5 хв.
 ## Поради
 - Розділ книги: Білкові супи.
-- За даними автора: 381 ккал на порцію, Б/Ж/В 43/17/15 г.

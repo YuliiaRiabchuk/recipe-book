@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 610, protein: 63.4, fat: 20.6, carbs: 44.3 }
 nutrition_per_100g: { kcal: 113, protein: 11.7, fat: 3.8, carbs: 8.2 }
 cooked_g_est: 540
 nutrition_status: повний
+author_nutrition: { kcal: 632, protein: 62, fat: 22, carbs: 48, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 5. Виклади кабачок на тарілку, додай нут та індичку, полий йогуртовим соусом і посип петрушкою. Подавай теплим.
 ## Поради
 - Розділ книги: Курка та індичка.
-- За даними автора: 632 ккал на порцію, Б/Ж/В 62/22/48 г.

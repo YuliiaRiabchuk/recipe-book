@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 272, protein: 16.2, fat: 4.3, carbs: 45.6 }
 nutrition_per_100g: { kcal: 62, protein: 3.7, fat: 1.0, carbs: 10.5 }
 cooked_g_est: 435
 nutrition_status: повний
+author_nutrition: { kcal: 277, protein: 16, fat: 5, carbs: 46, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 3. Наповни огіркові чашечки нутовим салатом і подавай охолодженими.
 ## Поради
 - Розділ книги: Ситні рослинні перекуси.
-- За даними автора: 277 ккал на порцію, Б/Ж/В 16/5/46 г.

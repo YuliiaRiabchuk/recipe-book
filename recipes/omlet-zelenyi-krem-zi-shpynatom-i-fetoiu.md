@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 344, protein: 22.1, fat: 23.8, carbs: 12.2 }
 nutrition_per_100g: { kcal: 93, protein: 6.0, fat: 6.4, carbs: 3.3 }
 cooked_g_est: 369
 nutrition_status: повний
+author_nutrition: { kcal: 375, protein: 25, fat: 26, carbs: 13, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Яєчні та сирні вечері.
 - P.S. Омлет любить низький вогонь, так він ніжний, а не гумовий.
-- За даними автора: 375 ккал на порцію, Б/Ж/В 25/26/13 г.

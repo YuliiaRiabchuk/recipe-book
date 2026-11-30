@@ -206,19 +206,22 @@ nutrition_status: немає
 status: спробувати
 rating: null
 added: 2026-11-01
----
+{extra}---
 ## Кроки
 1. Приготувати.
-"""
+{tips}"""
 
 
-def write_recipe(book, rid, title, ingredients, category="салати", sub="легкі овочеві й сирні", tags="", cook=0, servings=1):
-    """Кладе в книгу новий рецепт. ingredients: [(назва, кількість або None, одиниця, примітка)]."""
+def write_recipe(book, rid, title, ingredients, category="салати", sub="легкі овочеві й сирні", tags="", cook=0, servings=1,
+                 extra="", tips=""):
+    """Кладе в книгу новий рецепт. ingredients: [(назва, кількість або None, одиниця, примітка)];
+    extra — додаткові рядки frontmatter, tips — рядки розділу «Поради»."""
     lines = "\n".join(f'  - {{ name: {n}, qty: {"null" if q is None else q}, unit: {u or chr(34) * 2}, note: "{note}" }}'
                       for n, q, u, note in ingredients)
     (book.recipes / f"{rid}.md").write_text(RECIPE_TEMPLATE.format(
         id=rid, title=title, category=category, subcategory=f"subcategory: {sub}\n" if sub else "", tags=tags,
-        servings=servings, cook=cook, ingredients=lines), encoding="utf-8")
+        servings=servings, cook=cook, ingredients=lines, extra=extra + "\n" if extra else "",
+        tips=f"## Поради\n{tips}\n" if tips else ""), encoding="utf-8")
 
 
 def seed_storage(page, values):

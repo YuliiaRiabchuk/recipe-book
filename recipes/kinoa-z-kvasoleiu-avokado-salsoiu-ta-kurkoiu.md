@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 732, protein: 46.9, fat: 26.0, carbs: 82.1 }
 nutrition_per_100g: { kcal: 106, protein: 6.8, fat: 3.8, carbs: 11.8 }
 cooked_g_est: 694
 nutrition_status: повний
+author_nutrition: { kcal: 723, protein: 52, fat: 22, carbs: 82, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 5. Змішай кіноа з квасолею та оливковою олією, обережно додай сальсу й авокадо. Подавай з куркою, посип зеленню.
 ## Поради
 - Розділ книги: Бобові та зернові як основа.
-- За даними автора: 723 ккал на порцію, Б/Ж/В 52/22/82 г.

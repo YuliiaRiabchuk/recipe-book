@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 514, protein: 52.3, fat: 23.8, carbs: 24.2 }
 nutrition_per_100g: { kcal: 100, protein: 10.2, fat: 4.6, carbs: 4.7 }
 cooked_g_est: 514
 nutrition_status: повний
+author_nutrition: { kcal: 505, protein: 39, fat: 29, carbs: 23, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -41,6 +42,5 @@ photo: img/shvydka-lazania-z-tsvitnoi-kapusty.jpg
 6. Запікай з обдувом при 200 °C 15–20 хвилин.
 ## Поради
 - Раціон 1550 ккал, тиждень 2, день 3–4, вечеря.
-- За даними автора: 505 ккал на порцію, Б/Ж/В 39/29/23 г.
 - Заміни в тій самій вазі: куряче філе → телятина, кролик, індичка або риба; цвітна капуста → інші овочі.
 - Автор робить капустяними лише нижній і верхній шари, а середину заповнює фаршем.

@@ -31,6 +31,7 @@ nutrition_per_serving: { kcal: 443, protein: 19.2, fat: 7.6, carbs: 75.5 }
 nutrition_per_100g: { kcal: 114, protein: 4.9, fat: 2.0, carbs: 19.4 }
 cooked_g_est: 389
 nutrition_status: повний
+author_nutrition: { kcal: 446, protein: 18, fat: 8, carbs: 79, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 4. Змасти рештою олії та запікай 15–18 хв за 200°C, перевернувши на середині. Для соусу змішай йогурт, м’яту, лимонний сік і сіль.
 ## Поради
 - Розділ книги: Ситні рослинні перекуси.
-- За даними автора: 446 ккал на порцію, Б/Ж/В 18/8/79 г.

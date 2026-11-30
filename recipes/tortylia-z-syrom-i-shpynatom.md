@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 380, protein: 17.6, fat: 22.7, carbs: 27.2 }
 nutrition_per_100g: { kcal: 273, protein: 12.7, fat: 16.3, carbs: 19.6 }
 cooked_g_est: 139
 nutrition_status: повний
+author_nutrition: { kcal: 389, protein: 20, fat: 22, carbs: 29, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,4 +35,3 @@ added: 2026-11-15
 4. За бажанням посип сушеними спеціями й подавай гарячим.
 ## Поради
 - Розділ книги: Street-style сніданки.
-- За даними автора: 389 ккал на порцію, Б/Ж/В 20/22/29 г.

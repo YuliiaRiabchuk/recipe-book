@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 364, protein: 20.1, fat: 14.8, carbs: 40.2 }
 nutrition_per_100g: { kcal: 71, protein: 3.9, fat: 2.9, carbs: 7.9 }
 cooked_g_est: 510
 nutrition_status: повний
+author_nutrition: { kcal: 387, protein: 22, fat: 16, carbs: 38, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,5 +40,3 @@ added: 2026-11-15
 6. Додай яйця й перемішуй до ніжної консистенції 2–3 хв.
 7. Дрібно наріж зелень і додай наприкінці.
 8. Подавай з підсушеним хлібом.
-## Поради
-- За даними автора: 387 ккал на порцію, Б/Ж/В 22/16/38 г.

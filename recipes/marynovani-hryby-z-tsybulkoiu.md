@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 102, protein: 4.9, fat: 7.0, carbs: 7.6 }
 nutrition_per_100g: { kcal: 55, protein: 2.7, fat: 3.8, carbs: 4.1 }
 cooked_g_est: 184
 nutrition_status: повний
+author_nutrition: { kcal: 112, protein: 4, fat: 7, carbs: 9, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,4 +33,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Овочеве та квашене.
 - Час 5 хв без маринування: гриби мають бути вже готові.
-- За даними автора: 112 ккал на порцію, Б/Ж/В 4/7/9 г.

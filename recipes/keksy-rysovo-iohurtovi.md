@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 65, protein: 2.8, fat: 1.2, carbs: 10.5 }
 nutrition_per_100g: { kcal: 209, protein: 8.9, fat: 3.7, carbs: 33.6 }
 cooked_g_est: 375
 nutrition_status: повний
+author_nutrition: { kcal: 61, protein: 2.9, fat: 1.6, carbs: 7.1, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 6. Вийми з форм і остуди на решітці.
 ## Поради
 - Розділ книги: Фітнес-випічка для сніданку.
-- За даними автора: 61 ккал на порцію, Б/Ж/В 2.9/1.6/7.1 г.

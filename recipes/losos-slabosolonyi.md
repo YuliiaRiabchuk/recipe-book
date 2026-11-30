@@ -22,6 +22,7 @@ photo: img/losos-slabosolonyi.jpg
 nutrition_per_serving: { kcal: 1196, protein: 105.0, fat: 67.8, carbs: 39.0 }
 nutrition_per_100g: { kcal: 235, protein: 20.6, fat: 13.3, carbs: 7.7 }
 nutrition_status: повний
+author_nutrition: { kcal: 208, protein: 20, fat: 13, carbs: 1, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -34,4 +35,4 @@ added: 2026-10-16
 5. Перед подачею промий рибу від солі, обсуши й наріж.
 ## Поради
 - Автор сам не змиває суміш перед подачею, так смак виходить автентичнішим.
-- За даними автора: 208 ккал на 100 г філе, Б/Ж/В 20/13/1 г. Вага страви 510 г.
+- Дані автора — на 100 г філе. Вага страви 510 г.

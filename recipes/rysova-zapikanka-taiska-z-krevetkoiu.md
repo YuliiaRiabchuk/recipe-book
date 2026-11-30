@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 638, protein: 36.0, fat: 22.1, carbs: 75.6 }
 nutrition_per_100g: { kcal: 107, protein: 6.0, fat: 3.7, carbs: 12.7 }
 cooked_g_est: 595
 nutrition_status: повний
+author_nutrition: { kcal: 664, protein: 36, fat: 25, carbs: 78, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,4 +44,3 @@ added: 2026-11-15
 6. Запікай 14 хв при 190°C, потім 2 хв при 210°C. Дай постояти 3 хв, посип зеленню та подавай.
 ## Поради
 - Розділ книги: Ситні запечені обіди.
-- За даними автора: 664 ккал на порцію, Б/Ж/В 36/25/78 г.

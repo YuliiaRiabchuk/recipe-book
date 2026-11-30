@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 475, protein: 30.6, fat: 23.6, carbs: 34.4 }
 nutrition_per_100g: { kcal: 163, protein: 10.5, fat: 8.1, carbs: 11.8 }
 cooked_g_est: 292
 nutrition_status: повний
+author_nutrition: { kcal: 605, protein: 42, fat: 30, carbs: 32, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,5 +34,3 @@ added: 2026-11-15
 3. Сформуй сирники середнього розміру (≈4 шт.).
 4. Обсмаж на сковороді з олією на середньому вогні по 2–3 хв з кожного боку до золотистої скоринки.
 5. Подавай теплими.
-## Поради
-- За даними автора: 605 ккал на порцію, Б/Ж/В 42/30/32 г.

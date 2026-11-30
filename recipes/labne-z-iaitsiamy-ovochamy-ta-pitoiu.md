@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 684, protein: 30.3, fat: 42.2, carbs: 49.5 }
 nutrition_per_100g: { kcal: 132, protein: 5.9, fat: 8.1, carbs: 9.6 }
 cooked_g_est: 518
 nutrition_status: повний
+author_nutrition: { kcal: 630, protein: 32, fat: 32, carbs: 49, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Швидкі та прості солоні сніданки.
 - P.S.: розподіли лабне тонким шаром, щоб у кожному шматочку поєдналися лабне, олія, зелень та овочі.
-- За даними автора: 630 ккал на порцію, Б/Ж/В 32/32/49 г.

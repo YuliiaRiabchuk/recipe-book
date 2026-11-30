@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 680, protein: 61.3, fat: 19.6, carbs: 70.3 }
 nutrition_per_100g: { kcal: 113, protein: 10.2, fat: 3.2, carbs: 11.7 }
 cooked_g_est: 603
 nutrition_status: повний
+author_nutrition: { kcal: 675, protein: 63, fat: 20, carbs: 72, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 5. Зніми з вогню, додай базилік, посип пармезаном і подавай гарячою.
 ## Поради
 - Розділ книги: Середземноморські та «кафешні».
-- За даними автора: 675 ккал на порцію, Б/Ж/В 63/20/72 г.

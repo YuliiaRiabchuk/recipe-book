@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 687, protein: 57.9, fat: 36.3, carbs: 35.2 }
 nutrition_per_100g: { kcal: 104, protein: 8.7, fat: 5.5, carbs: 5.3 }
 cooked_g_est: 663
 nutrition_status: повний
+author_nutrition: { kcal: 764, protein: 53, fat: 47, carbs: 36, per: порція }
 nutrition_notes: ["фарш яловичий: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -44,4 +45,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Котлетки та фрикадельки.
 - Квашена капуста (50 г) працює як «кислий гарнір»: підкреслює грибний соус і дає клітковину, не обтяжуючи вечерю калоріями.
-- За даними автора: 764 ккал на порцію, Б/Ж/В 53/47/36 г.

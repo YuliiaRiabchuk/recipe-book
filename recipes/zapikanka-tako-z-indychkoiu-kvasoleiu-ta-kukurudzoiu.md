@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 655, protein: 58.8, fat: 16.6, carbs: 77.7 }
 nutrition_per_100g: { kcal: 88, protein: 7.9, fat: 2.2, carbs: 10.5 }
 cooked_g_est: 742
 nutrition_status: повний
+author_nutrition: { kcal: 685, protein: 62, fat: 17, carbs: 68, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,4 +44,3 @@ added: 2026-11-15
 7. Переклади у форму ~16×16 см, посип сиром. Запікай 14 хв при 190°C і 2 хв при 210°C. Дай постояти 3 хв.
 ## Поради
 - Розділ книги: Ситні запечені обіди.
-- За даними автора: 685 ккал на порцію, Б/Ж/В 62/17/68 г.

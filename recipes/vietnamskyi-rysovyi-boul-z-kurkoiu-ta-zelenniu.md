@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 422, protein: 36.2, fat: 6.7, carbs: 53.6 }
 nutrition_per_100g: { kcal: 89, protein: 7.6, fat: 1.4, carbs: 11.3 }
 cooked_g_est: 476
 nutrition_status: повний
+author_nutrition: { kcal: 410, protein: 40, fat: 6, carbs: 48, per: порція }
 nutrition_notes: ["рис: вага готового продукту, пораховано як 46 г сухого"]
 status: спробувати
 rating: null
@@ -40,5 +41,3 @@ added: 2026-11-15
 6. Виклади курку зверху.
 7. Поліви соєвим соусом та лаймовим або лимонним соком, посип кунжутом.
 8. Кінзу порви руками або крупно наріж і додай зверху.
-## Поради
-- За даними автора: 410 ккал на порцію, Б/Ж/В 40/6/48 г.

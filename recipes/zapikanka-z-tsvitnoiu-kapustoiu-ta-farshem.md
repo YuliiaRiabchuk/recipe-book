@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 652, protein: 47.8, fat: 41.6, carbs: 26.5 }
 nutrition_per_100g: { kcal: 118, protein: 8.7, fat: 7.5, carbs: 4.8 }
 cooked_g_est: 552
 nutrition_status: повний
+author_nutrition: { kcal: 737, protein: 48, fat: 50, carbs: 26, per: порція }
 nutrition_notes: ["фарш індички: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -41,4 +42,3 @@ added: 2026-11-15
 6. Запікай 16 хв при 190°C, потім 2 хв при 210°C. Дай постояти 3 хв і подавай.
 ## Поради
 - Розділ книги: Овочеві запіканки з білком.
-- За даними автора: 737 ккал на порцію, Б/Ж/В 48/50/26 г.

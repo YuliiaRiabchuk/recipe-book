@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 346, protein: 27.7, fat: 16.8, carbs: 25.1 }
 nutrition_per_100g: { kcal: 210, protein: 16.8, fat: 10.2, carbs: 15.2 }
 cooked_g_est: 330
 nutrition_status: повний
+author_nutrition: { kcal: 730, protein: 59, fat: 37, carbs: 48, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,4 +33,3 @@ added: 2026-11-15
 4. Заморозь на 2–3 год і наріж на бари. Тримай у холодильнику чи морозилці.
 ## Поради
 - Розділ книги: Батончики і бари.
-- За даними автора: 730 ккал на порцію, Б/Ж/В 59/37/48 г.

@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 116, protein: 5.1, fat: 3.6, carbs: 15.9 }
 nutrition_per_100g: { kcal: 182, protein: 8.0, fat: 5.7, carbs: 25.0 }
 cooked_g_est: 891
 nutrition_status: повний
+author_nutrition: { kcal: 207, protein: 11.6, fat: 7.3, carbs: 24.4, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 - Розділ книги: Корисний хліб.
 - Без глютену: заміни пшеничне борошно на рисове (150 г).
 - Порція 45 г: 93 ккал; вихід 640 г. Замочування 7 год, робота 25 хв, випікання 43 хв.
-- За даними автора: 207 ккал на 100 г, Б/Ж/В 11.6/7.3/24.4 г.

@@ -19,6 +19,7 @@ nutrition_per_serving: { kcal: 190, protein: 3.1, fat: 1.4, carbs: 46.5 }
 nutrition_per_100g: { kcal: 61, protein: 1.0, fat: 0.5, carbs: 15.0 }
 cooked_g_est: 310
 nutrition_status: повний
+author_nutrition: { kcal: 175, protein: 2, fat: 0.9, carbs: 43, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -30,6 +31,5 @@ photo: img/iahidnyi-salat-z-medom.jpg
 3. Змішай ягоди, грейпфрут і ківі, додай мед.
 ## Поради
 - Раціон 1550 ккал, тиждень 2, день 1–2, перекус.
-- За даними автора: 175 ккал на порцію, Б/Ж/В 2/0,9/43 г.
 - Заміни в тій самій вазі: фрукти й ягоди → будь-які інші; мед → сироп агави або кленовий.
 - Якщо немає часу на салат, просто зʼїж складники окремо.

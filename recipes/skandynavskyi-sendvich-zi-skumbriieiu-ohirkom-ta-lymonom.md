@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 402, protein: 32.5, fat: 14.1, carbs: 36.0 }
 nutrition_per_100g: { kcal: 122, protein: 9.9, fat: 4.3, carbs: 10.9 }
 cooked_g_est: 330
 nutrition_status: повний
+author_nutrition: { kcal: 372, protein: 27, fat: 12, carbs: 39, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -30,5 +31,3 @@ added: 2026-11-15
 1. Огірок наріж тонко.
 2. Підсуши хліб, виклади руколу та рибу, розділивши її виделкою на великі шматочки.
 3. Додай огірок, збризни лимонним соком, поперчи.
-## Поради
-- За даними автора: 372 ккал на порцію, Б/Ж/В 27/12/39 г.

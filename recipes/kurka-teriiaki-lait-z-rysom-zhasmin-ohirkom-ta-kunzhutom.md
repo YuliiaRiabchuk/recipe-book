@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 610, protein: 49.8, fat: 15.5, carbs: 68.1 }
 nutrition_per_100g: { kcal: 107, protein: 8.8, fat: 2.7, carbs: 12.0 }
 cooked_g_est: 569
 nutrition_status: повний
+author_nutrition: { kcal: 564, protein: 50, fat: 10, carbs: 67, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 6. Виклади рис, зверху курку в глазурі, поруч салат. Посип кунжутом і рештою зеленої цибулі.
 ## Поради
 - Розділ книги: Курка та індичка.
-- За даними автора: 564 ккал на порцію, Б/Ж/В 50/10/67 г.

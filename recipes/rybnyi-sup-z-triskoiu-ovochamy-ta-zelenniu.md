@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 271, protein: 32.5, fat: 11.6, carbs: 9.5 }
 nutrition_per_100g: { kcal: 46, protein: 5.5, fat: 2.0, carbs: 1.6 }
 cooked_g_est: 586
 nutrition_status: повний
+author_nutrition: { kcal: 265, protein: 32, fat: 11, carbs: 8, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,4 +44,3 @@ added: 2026-11-15
 6. Вимкни вогонь, додай лимонний сік і зелень.
 ## Поради
 - Розділ книги: Білкові супи.
-- За даними автора: 265 ккал на порцію, Б/Ж/В 32/11/8 г.

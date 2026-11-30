@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 390, protein: 44.0, fat: 18.5, carbs: 13.9 }
 nutrition_per_100g: { kcal: 167, protein: 18.9, fat: 7.9, carbs: 5.9 }
 cooked_g_est: 233
 nutrition_status: повний
+author_nutrition: { kcal: 403, protein: 46, fat: 19, carbs: 14, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,4 +33,3 @@ added: 2026-11-15
 4. Подавай одразу або охолоди.
 ## Поради
 - Розділ книги: Муси і креми в склянках.
-- За даними автора: 403 ккал на порцію, Б/Ж/В 46/19/14 г.

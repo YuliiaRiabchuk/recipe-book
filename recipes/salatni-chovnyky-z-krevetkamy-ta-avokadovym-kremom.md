@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 314, protein: 32.4, fat: 15.2, carbs: 16.3 }
 nutrition_per_100g: { kcal: 77, protein: 8.0, fat: 3.7, carbs: 4.0 }
 cooked_g_est: 407
 nutrition_status: повний
+author_nutrition: { kcal: 290, protein: 29, fat: 15, carbs: 14, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 3. Наріж огірок дрібними кубиками, томати четвертинками. На листя салату виклади авокадовий крем, овочі та креветки.
 ## Поради
 - Розділ книги: Листки салату, норі та спрінг-роли.
-- За даними автора: 290 ккал на порцію, Б/Ж/В 29/15/14 г.

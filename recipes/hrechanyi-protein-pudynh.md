@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 288, protein: 29.9, fat: 5.3, carbs: 32.3 }
 nutrition_per_100g: { kcal: 125, protein: 13.0, fat: 2.3, carbs: 14.1 }
 cooked_g_est: 230
 nutrition_status: повний
+author_nutrition: { kcal: 295, protein: 30.5, fat: 5.5, carbs: 29.8, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,4 +33,3 @@ added: 2026-11-15
 5. Переклади в креманку й залиш на 10 хв.
 ## Поради
 - Розділ книги: Десерти з протеїном.
-- За даними автора: 295 ккал на порцію, Б/Ж/В 30.5/5.5/29.8 г.

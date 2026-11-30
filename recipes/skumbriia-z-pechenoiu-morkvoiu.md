@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 450, protein: 22.1, fat: 24.9, carbs: 37.1 }
 nutrition_per_100g: { kcal: 109, protein: 5.3, fat: 6.0, carbs: 9.0 }
 cooked_g_est: 414
 nutrition_status: повний
+author_nutrition: { kcal: 465, protein: 23, fat: 25, carbs: 40, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 - Розділ книги: Рибні страви.
 - Подача: посип чебрецем, збризни лимоном.
 - P.S. Якщо хочеш легше по жирах, роби цю страву раз на тиждень, а в інші вечері бери білу рибу.
-- За даними автора: 465 ккал на порцію, Б/Ж/В 23/25/40 г.

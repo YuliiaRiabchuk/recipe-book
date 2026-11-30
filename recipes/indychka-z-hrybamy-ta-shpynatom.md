@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 443, protein: 57.6, fat: 16.1, carbs: 19.8 }
 nutrition_per_100g: { kcal: 79, protein: 10.3, fat: 2.9, carbs: 3.5 }
 cooked_g_est: 562
 nutrition_status: повний
+author_nutrition: { kcal: 439, protein: 56, fat: 16, carbs: 20, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Білкові вечері з птиці.
 - P.S. Йогурт завжди вводь на зниженій температурі, тоді соус виходить гладкий.
-- За даними автора: 439 ккал на порцію, Б/Ж/В 56/16/20 г.

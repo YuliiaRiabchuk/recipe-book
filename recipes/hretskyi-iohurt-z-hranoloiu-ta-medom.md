@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 411, protein: 23.5, fat: 19.7, carbs: 35.3 }
 nutrition_per_100g: { kcal: 166, protein: 9.5, fat: 8.0, carbs: 14.3 }
 cooked_g_est: 247
 nutrition_status: повний
+author_nutrition: { kcal: 477, protein: 17, fat: 25, carbs: 49, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -29,5 +30,3 @@ added: 2026-11-15
 2. Додай гранолу.
 3. Полий медом, за бажанням посип корицею або ваніллю.
 4. Подавай одразу.
-## Поради
-- За даними автора: 477 ккал на порцію, Б/Ж/В 17/25/49 г.

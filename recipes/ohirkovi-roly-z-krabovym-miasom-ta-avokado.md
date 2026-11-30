@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 256, protein: 13.3, fat: 12.0, carbs: 27.6 }
 nutrition_per_100g: { kcal: 69, protein: 3.6, fat: 3.2, carbs: 7.4 }
 cooked_g_est: 371
 nutrition_status: повний
+author_nutrition: { kcal: 281, protein: 11, fat: 14, carbs: 33, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 3. Клади по трохи начинки на край кожного огіркового слайса й згортай щільним ролом. Посип кунжутом і подавай охолодженими.
 ## Поради
 - Розділ книги: Тости, роли та мінісендвічі.
-- За даними автора: 281 ккал на порцію, Б/Ж/В 11/14/33 г.

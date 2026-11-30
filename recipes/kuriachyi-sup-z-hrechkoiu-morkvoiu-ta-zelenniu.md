@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 463, protein: 47.1, fat: 11.2, carbs: 44.8 }
 nutrition_per_100g: { kcal: 64, protein: 6.6, fat: 1.6, carbs: 6.2 }
 cooked_g_est: 719
 nutrition_status: повний
+author_nutrition: { kcal: 443, protein: 49, fat: 10, carbs: 43, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 6. Вимкни, додай лимонний сік, дістань лавровий лист, всип зелень. Накрий на 5 хв.
 ## Поради
 - Розділ книги: Білкові супи.
-- За даними автора: 443 ккал на порцію, Б/Ж/В 49/10/43 г.

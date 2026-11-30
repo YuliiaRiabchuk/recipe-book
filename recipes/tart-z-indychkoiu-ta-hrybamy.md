@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 438, protein: 24.0, fat: 17.2, carbs: 47.8 }
 nutrition_per_100g: { kcal: 202, protein: 11.1, fat: 7.9, carbs: 22.1 }
 cooked_g_est: 217
 nutrition_status: повний
+author_nutrition: { kcal: 415, protein: 22.4, fat: 17.8, carbs: 39.6, per: порція }
 nutrition_notes: ["індичка: вага готового продукту, пораховано як 47 г сирого"]
 status: спробувати
 rating: null
@@ -41,4 +42,3 @@ added: 2026-11-15
 5. Збий йогурт з яйцем, сіллю й перцем, залий шпинат, індичку та гриби у формі. Випікай 22–25 хв при 180 °C.
 ## Поради
 - Розділ книги: Тарти.
-- За даними автора: 415 ккал на порцію, Б/Ж/В 22.4/17.8/39.6 г.

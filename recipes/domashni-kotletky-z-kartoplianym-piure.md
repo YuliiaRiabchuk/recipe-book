@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 683, protein: 52.5, fat: 29.3, carbs: 53.5 }
 nutrition_per_100g: { kcal: 138, protein: 10.6, fat: 5.9, carbs: 10.8 }
 cooked_g_est: 495
 nutrition_status: повний
+author_nutrition: { kcal: 611, protein: 53, fat: 19, carbs: 51, per: порція }
 nutrition_notes: ["фарш індички: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -41,4 +42,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Котлетки та фрикадельки.
 - Додай квашену капусту (50 г): вона балансує пюре кислинкою, дає клітковину й майже не піднімає калорійність.
-- За даними автора: 611 ккал на порцію, Б/Ж/В 53/19/51 г.

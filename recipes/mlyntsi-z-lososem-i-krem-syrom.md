@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 691, protein: 43.0, fat: 36.6, carbs: 50.9 }
 nutrition_per_100g: { kcal: 137, protein: 8.5, fat: 7.3, carbs: 10.1 }
 cooked_g_est: 504
 nutrition_status: повний
+author_nutrition: { kcal: 660, protein: 43, fat: 32, carbs: 51, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Street-style сніданки.
 - P.S.: після відпочинку борошно краще вбирає рідину, тому млинці виходять еластичнішими.
-- За даними автора: 660 ккал на порцію, Б/Ж/В 43/32/51 г.

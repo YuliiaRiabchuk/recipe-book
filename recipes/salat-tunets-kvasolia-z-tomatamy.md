@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 562, protein: 45.9, fat: 13.3, carbs: 70.8 }
 nutrition_per_100g: { kcal: 77, protein: 6.3, fat: 1.8, carbs: 9.7 }
 cooked_g_est: 726
 nutrition_status: повний
+author_nutrition: { kcal: 534, protein: 49, fat: 12, carbs: 58, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Легкі вечері з овочами.
 - Якщо цибуля різка, залий її окропом на 20 с і злий: стане м’якшою.
-- За даними автора: 534 ккал на порцію, Б/Ж/В 49/12/58 г.

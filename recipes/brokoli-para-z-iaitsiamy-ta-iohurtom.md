@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 416, protein: 32.3, fat: 21.8, carbs: 28.0 }
 nutrition_per_100g: { kcal: 81, protein: 6.3, fat: 4.2, carbs: 5.5 }
 cooked_g_est: 514
 nutrition_status: повний
+author_nutrition: { kcal: 447, protein: 35, fat: 23, carbs: 28, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Легкі вечері з овочами.
 - Це ідеальна «легка вечеря на відновлення»: багато клітковини й білка, і сон зазвичай кращий.
-- За даними автора: 447 ккал на порцію, Б/Ж/В 35/23/28 г.

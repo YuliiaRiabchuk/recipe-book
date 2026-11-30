@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 442, protein: 27.2, fat: 20.2, carbs: 41.3 }
 nutrition_per_100g: { kcal: 78, protein: 4.8, fat: 3.6, carbs: 7.3 }
 cooked_g_est: 569
 nutrition_status: повний
+author_nutrition: { kcal: 442, protein: 25, fat: 19, carbs: 43, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Котлетки та фрикадельки.
 - Квашена капуста (50 г) ідеальна як «легкий гарнір»: додає клітковину, ферментовану нотку й майже не збільшує калорійність.
-- За даними автора: 442 ккал на порцію, Б/Ж/В 25/19/43 г.

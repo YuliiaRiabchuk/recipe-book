@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 377, protein: 43.7, fat: 17.5, carbs: 11.0 }
 nutrition_per_100g: { kcal: 97, protein: 11.2, fat: 4.5, carbs: 2.8 }
 cooked_g_est: 390
 nutrition_status: повний
+author_nutrition: { kcal: 548, protein: 48, fat: 25, carbs: 39, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Сендвічі й бутерброди.
 - Варіація: замість огірка можна взяти помідор скибками 4–5 мм.
-- За даними автора: 548 ккал на порцію, Б/Ж/В 48/25/39 г.

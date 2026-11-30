@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 563, protein: 8.3, fat: 49.3, carbs: 32.0 }
 nutrition_per_100g: { kcal: 166, protein: 2.5, fat: 14.5, carbs: 9.4 }
 cooked_g_est: 340
 nutrition_status: повний
+author_nutrition: { kcal: 408, protein: 10.2, fat: 25.5, carbs: 34, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,4 +34,3 @@ added: 2026-11-15
 5. Перед подачею присип цедрою лайма.
 ## Поради
 - Розділ книги: Десерти без запікання.
-- За даними автора: 408 ккал на порцію, Б/Ж/В 10.2/25.5/34 г.

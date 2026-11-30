@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 362, protein: 14.2, fat: 7.7, carbs: 62.2 }
 nutrition_per_100g: { kcal: 114, protein: 4.5, fat: 2.4, carbs: 19.7 }
 cooked_g_est: 316
 nutrition_status: повний
+author_nutrition: { kcal: 356, protein: 15, fat: 8, carbs: 65, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,4 +32,3 @@ added: 2026-11-15
 3. Перед подачею наріж банан, додай мед і акуратно перемішай.
 ## Поради
 - Розділ книги: Сніданок у банці.
-- За даними автора: 356 ккал на порцію, Б/Ж/В 15/8/65 г.

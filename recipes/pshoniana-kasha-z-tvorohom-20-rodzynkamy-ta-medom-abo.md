@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 581, protein: 29.9, fat: 13.3, carbs: 87.0 }
 nutrition_per_100g: { kcal: 110, protein: 5.6, fat: 2.5, carbs: 16.4 }
 cooked_g_est: 530
 nutrition_status: повний
+author_nutrition: { kcal: 747, protein: 35, fat: 34, carbs: 86, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Ситні зернові сніданки.
 - Варіація: родзинки можна замінити курагою, нарізаною дрібним кубиком 5 мм.
-- За даними автора: 747 ккал на порцію, Б/Ж/В 35/34/86 г.

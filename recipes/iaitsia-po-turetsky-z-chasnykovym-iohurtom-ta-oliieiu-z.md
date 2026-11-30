@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 500, protein: 35.3, fat: 24.6, carbs: 34.0 }
 nutrition_per_100g: { kcal: 149, protein: 10.5, fat: 7.3, carbs: 10.1 }
 cooked_g_est: 336
 nutrition_status: повний
+author_nutrition: { kcal: 500, protein: 36, fat: 25, carbs: 34, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,4 +41,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Сніданки з яєць.
 - Не перегрівай олію з паприкою: паприка швидко підгорає та стає гіркою.
-- За даними автора: 500 ккал на порцію, Б/Ж/В 36/25/34 г.

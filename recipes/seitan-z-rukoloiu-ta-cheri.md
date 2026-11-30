@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 443, protein: 58.3, fat: 13.2, carbs: 28.0 }
 nutrition_per_100g: { kcal: 79, protein: 10.3, fat: 2.3, carbs: 5.0 }
 cooked_g_est: 564
 nutrition_status: повний
+author_nutrition: { kcal: 420, protein: 50, fat: 15, carbs: 28, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 - Розділ книги: Вегетаріанські вечері.
 - Подача: сейтан на салат.
 - P.S. Сейтан легко пересушити, не тримай довго, достатньо рум’яності.
-- За даними автора: 420 ккал на порцію, Б/Ж/В 50/15/28 г.

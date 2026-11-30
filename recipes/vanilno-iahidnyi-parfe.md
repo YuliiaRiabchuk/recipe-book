@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 293, protein: 37.9, fat: 8.5, carbs: 17.4 }
 nutrition_per_100g: { kcal: 101, protein: 13.1, fat: 2.9, carbs: 6.0 }
 cooked_g_est: 290
 nutrition_status: повний
+author_nutrition: { kcal: 258, protein: 36, fat: 6, carbs: 17, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,4 +32,3 @@ added: 2026-11-15
 4. Прикрась цілими ягодами й подавай одразу.
 ## Поради
 - Розділ книги: Муси і креми в склянках.
-- За даними автора: 258 ккал на порцію, Б/Ж/В 36/6/17 г.

@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 295, protein: 7.9, fat: 15.5, carbs: 36.2 }
 nutrition_per_100g: { kcal: 134, protein: 3.6, fat: 7.0, carbs: 16.4 }
 cooked_g_est: 221
 nutrition_status: повний
+author_nutrition: { kcal: 307, protein: 8, fat: 15, carbs: 39, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,4 +32,3 @@ added: 2026-11-15
 4. Подавай одразу.
 ## Поради
 - Розділ книги: Фрукти, ягоди, мед.
-- За даними автора: 307 ккал на порцію, Б/Ж/В 8/15/39 г.

@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 450, protein: 8.0, fat: 33.4, carbs: 38.7 }
 nutrition_per_100g: { kcal: 184, protein: 3.3, fat: 13.6, carbs: 15.8 }
 cooked_g_est: 245
 nutrition_status: повний
+author_nutrition: { kcal: 369, protein: 8, fat: 13, carbs: 55, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,4 +33,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Смузі.
 - Якщо замінити молоко густим йогуртом, їж смузі ложечкою або заморозь, вийде морозиво.
-- За даними автора: 369 ккал на порцію, Б/Ж/В 8/13/55 г.

@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 486, protein: 20.5, fat: 22.0, carbs: 56.5 }
 nutrition_per_100g: { kcal: 237, protein: 10.0, fat: 10.7, carbs: 27.6 }
 cooked_g_est: 205
 nutrition_status: повний
+author_nutrition: { kcal: 497, protein: 22, fat: 23, carbs: 55, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,4 +37,3 @@ added: 2026-11-15
 3. Розподіли у 4–5 форм для мінімафінів, посип подрібненим арахісом і випікай 16–18 хв при 180°C.
 ## Поради
 - Розділ книги: Мафіни, брауні та корисна випічка.
-- За даними автора: 497 ккал на порцію, Б/Ж/В 22/23/55 г.

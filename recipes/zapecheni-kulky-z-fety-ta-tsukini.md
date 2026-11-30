@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 427, protein: 22.8, fat: 26.7, carbs: 24.9 }
 nutrition_per_100g: { kcal: 159, protein: 8.5, fat: 10.0, carbs: 9.3 }
 cooked_g_est: 268
 nutrition_status: повний
+author_nutrition: { kcal: 418, protein: 25, fat: 27, carbs: 22, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,4 +36,3 @@ added: 2026-11-15
 3. Сформуй 6–7 кульок, виклади на пергамент і злегка змасти олією. Запікай 18–20 хв за 200°C до золотистого кольору.
 ## Поради
 - Розділ книги: Перекуси з яєць, сиру та йогурту.
-- За даними автора: 418 ккал на порцію, Б/Ж/В 25/27/22 г.

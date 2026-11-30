@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 526, protein: 51.3, fat: 14.6, carbs: 51.1 }
 nutrition_per_100g: { kcal: 92, protein: 8.9, fat: 2.5, carbs: 8.9 }
 cooked_g_est: 575
 nutrition_status: повний
+author_nutrition: { kcal: 500, protein: 51, fat: 13, carbs: 51, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 4. Виклади гречку на тарілку, зверху індичку, посип петрушкою. Салат подай поруч.
 ## Поради
 - Розділ книги: Курка та індичка.
-- За даними автора: 500 ккал на порцію, Б/Ж/В 51/13/51 г.

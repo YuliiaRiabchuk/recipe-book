@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 592, protein: 66.4, fat: 19.8, carbs: 38.5 }
 nutrition_per_100g: { kcal: 120, protein: 13.4, fat: 4.0, carbs: 7.8 }
 cooked_g_est: 495
 nutrition_status: повний
+author_nutrition: { kcal: 678, protein: 57, fat: 34, carbs: 36, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Котлетки та фрикадельки.
 - Чука (40 г) додасть «суші-бар» вайб і мінеральний післясмак; порція маленька, тож калорійність зміниться мінімально.
-- За даними автора: 678 ккал на порцію, Б/Ж/В 57/34/36 г.

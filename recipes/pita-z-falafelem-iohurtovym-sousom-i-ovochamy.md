@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 743, protein: 34.8, fat: 27.8, carbs: 97.2 }
 nutrition_per_100g: { kcal: 109, protein: 5.1, fat: 4.1, carbs: 14.3 }
 cooked_g_est: 680
 nutrition_status: повний
+author_nutrition: { kcal: 712, protein: 30, fat: 32, carbs: 82, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,4 +40,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Street-style сніданки.
 - Варіація: замість капусти можна взяти руколу.
-- За даними автора: 712 ккал на порцію, Б/Ж/В 30/32/82 г.

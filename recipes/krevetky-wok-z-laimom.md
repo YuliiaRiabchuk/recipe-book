@@ -31,6 +31,7 @@ nutrition_per_serving: { kcal: 381, protein: 37.0, fat: 12.6, carbs: 36.1 }
 nutrition_per_100g: { kcal: 68, protein: 6.6, fat: 2.3, carbs: 6.5 }
 cooked_g_est: 558
 nutrition_status: повний
+author_nutrition: { kcal: 415, protein: 43, fat: 12, carbs: 38, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -45,4 +46,3 @@ added: 2026-11-15
 - Розділ книги: Рибні страви.
 - Подача: посип кунжутом і зеленню.
 - P.S. Не перетримуй креветки на вогні, інакше будуть гумовими.
-- За даними автора: 415 ккал на порцію, Б/Ж/В 43/12/38 г.

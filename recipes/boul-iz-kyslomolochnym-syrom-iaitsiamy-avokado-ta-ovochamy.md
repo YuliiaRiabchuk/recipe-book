@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 604, protein: 39.5, fat: 40.7, carbs: 24.8 }
 nutrition_per_100g: { kcal: 103, protein: 6.7, fat: 6.9, carbs: 4.2 }
 cooked_g_est: 588
 nutrition_status: повний
+author_nutrition: { kcal: 600, protein: 40, fat: 40, carbs: 23, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Поживні сніданки.
 - Додавай авокадо безпосередньо перед подаванням, щоб воно зберегло колір і текстуру.
-- За даними автора: 600 ккал на порцію, Б/Ж/В 40/40/23 г.

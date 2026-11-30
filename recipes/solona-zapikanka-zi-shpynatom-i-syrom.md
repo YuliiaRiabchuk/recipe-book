@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 513, protein: 45.1, fat: 31.7, carbs: 11.8 }
 nutrition_per_100g: { kcal: 121, protein: 10.6, fat: 7.5, carbs: 2.8 }
 cooked_g_est: 424
 nutrition_status: повний
+author_nutrition: { kcal: 591, protein: 60, fat: 35, carbs: 12, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,4 +38,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Страви з яєць.
 - Для ніжнішої текстури додай у масу 50 г йогурту.
-- За даними автора: 591 ккал на порцію, Б/Ж/В 60/35/12 г.

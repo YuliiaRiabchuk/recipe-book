@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 461, protein: 57.6, fat: 17.8, carbs: 21.6 }
 nutrition_per_100g: { kcal: 70, protein: 8.8, fat: 2.7, carbs: 3.3 }
 cooked_g_est: 654
 nutrition_status: повний
+author_nutrition: { kcal: 458, protein: 57, fat: 17, carbs: 21, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,4 +44,3 @@ added: 2026-11-15
 - Розділ книги: Легкі вечері з овочами.
 - Подача: посип петрушкою.
 - Йогурт додавай після зниження температури: тоді соус виходить ніжним і не згортається.
-- За даними автора: 458 ккал на порцію, Б/Ж/В 57/17/21 г.

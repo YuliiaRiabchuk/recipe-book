@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 324, protein: 15.5, fat: 11.5, carbs: 44.3 }
 nutrition_per_100g: { kcal: 109, protein: 5.2, fat: 3.9, carbs: 14.9 }
 cooked_g_est: 297
 nutrition_status: повний
+author_nutrition: { kcal: 343, protein: 18, fat: 12, carbs: 46, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,4 +35,3 @@ added: 2026-11-15
 3. Постав у невелику форму, налий на дно 20–30 г води й запікай 20–25 хв за 190°C, доки яблуко стане м'яким, але збереже форму.
 ## Поради
 - Розділ книги: Йогуртові, сирні та фруктові чашки.
-- За даними автора: 343 ккал на порцію, Б/Ж/В 18/12/46 г.

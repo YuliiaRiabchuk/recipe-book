@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 643, protein: 49.0, fat: 20.9, carbs: 67.7 }
 nutrition_per_100g: { kcal: 101, protein: 7.7, fat: 3.3, carbs: 10.6 }
 cooked_g_est: 638
 nutrition_status: повний
+author_nutrition: { kcal: 676, protein: 46, fat: 24, carbs: 70, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,4 +44,3 @@ added: 2026-11-15
 6. Виклади кускус, зверху яловичину з соусом. Посип зеленню й подавай гарячим.
 ## Поради
 - Розділ книги: Яловичина та телятина.
-- За даними автора: 676 ккал на порцію, Б/Ж/В 46/24/70 г.

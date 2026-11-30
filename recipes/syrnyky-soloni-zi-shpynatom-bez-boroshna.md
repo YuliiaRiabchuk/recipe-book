@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 507, protein: 40.9, fat: 26.1, carbs: 28.2 }
 nutrition_per_100g: { kcal: 113, protein: 9.1, fat: 5.8, carbs: 6.3 }
 cooked_g_est: 450
 nutrition_status: повний
+author_nutrition: { kcal: 556, protein: 52, fat: 29, carbs: 26, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 5. Соус: змішай йогурт, лимон, кріп і дрібку солі.
 ## Поради
 - Якщо сир дуже вологий, додай ще 5 г вівсянки й дай масі постояти 2 хв.
-- За даними автора: 556 ккал на порцію, Б/Ж/В 52/29/26 г.

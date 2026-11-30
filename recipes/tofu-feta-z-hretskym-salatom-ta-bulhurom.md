@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 706, protein: 48.5, fat: 33.6, carbs: 68.7 }
 nutrition_per_100g: { kcal: 80, protein: 5.5, fat: 3.8, carbs: 7.8 }
 cooked_g_est: 877
 nutrition_status: повний
+author_nutrition: { kcal: 659, protein: 39, fat: 29, carbs: 67, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,4 +42,3 @@ added: 2026-11-15
 5. Додай маринований тофу разом із заправкою й перемішай. Викладі булгур у тарілку, поруч грецький салат із тофу.
 ## Поради
 - Розділ книги: Вегетаріанські білкові.
-- За даними автора: 659 ккал на порцію, Б/Ж/В 39/29/67 г.

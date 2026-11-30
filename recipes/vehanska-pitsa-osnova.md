@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 55, protein: 1.4, fat: 0.7, carbs: 10.5 }
 nutrition_per_100g: { kcal: 254, protein: 6.5, fat: 3.3, carbs: 48.4 }
 cooked_g_est: 174
 nutrition_status: повний
+author_nutrition: { kcal: 55, protein: 1.7, fat: 1.5, carbs: 8.7, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,4 +35,3 @@ added: 2026-11-15
 4. Випікай 12–15 хв при 190 °C до пружності й легкого рум'янцю.
 ## Поради
 - Розділ книги: Піца основи.
-- За даними автора: 55 ккал на порцію, Б/Ж/В 1.7/1.5/8.7 г.

@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 821, protein: 50.4, fat: 43.5, carbs: 60.2 }
 nutrition_per_100g: { kcal: 119, protein: 7.3, fat: 6.3, carbs: 8.8 }
 cooked_g_est: 687
 nutrition_status: повний
+author_nutrition: { kcal: 829, protein: 50, fat: 43, carbs: 61, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 6. У миску виклади рис, зверху секторами розклади лосось, овочі та авокадо, полий заправкою й подавай.
 ## Поради
 - Розділ книги: Середземноморські та «кафешні».
-- За даними автора: 829 ккал на порцію, Б/Ж/В 50/43/61 г.

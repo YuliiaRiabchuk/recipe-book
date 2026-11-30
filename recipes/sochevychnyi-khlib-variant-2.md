@@ -25,6 +25,7 @@ photo: img/sochevychnyi-khlib-variant-2.jpg
 nutrition_per_serving: { kcal: 1483, protein: 89.1, fat: 66.1, carbs: 138.3 }
 nutrition_per_100g: { kcal: 198, protein: 11.9, fat: 8.8, carbs: 18.4 }
 nutrition_status: повний
+author_nutrition: { kcal: 157, protein: 9, fat: 10, carbs: 7, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -39,4 +40,4 @@ added: 2026-10-16
 7. Залиш хліб у формі на 10 хвилин, потім вийми й остуди на решітці.
 ## Поради
 - Цей варіант виходить пухкішим. Щільніший — [[sochevychnyi-khlib-variant-1]].
-- За даними автора: 157 ккал на 100 г, Б/Ж/В 9/10/7 г. Вага готового хліба 750 г.
+- Вага готового хліба 750 г.

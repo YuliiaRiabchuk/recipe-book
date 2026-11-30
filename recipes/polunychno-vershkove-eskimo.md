@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 356, protein: 27.3, fat: 22.8, carbs: 15.3 }
 nutrition_per_100g: { kcal: 127, protein: 9.7, fat: 8.1, carbs: 5.5 }
 cooked_g_est: 280
 nutrition_status: повний
+author_nutrition: { kcal: 323, protein: 25, fat: 19, carbs: 15, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,4 +32,3 @@ added: 2026-11-15
 4. Заморозь на 4–5 год.
 ## Поради
 - Розділ книги: Заморожене/морозиво.
-- За даними автора: 323 ккал на порцію, Б/Ж/В 25/19/15 г.

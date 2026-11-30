@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 432, protein: 18.5, fat: 13.4, carbs: 61.5 }
 nutrition_per_100g: { kcal: 197, protein: 8.5, fat: 6.1, carbs: 28.1 }
 cooked_g_est: 219
 nutrition_status: повний
+author_nutrition: { kcal: 369, protein: 12, fat: 12, carbs: 56, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 3. Подавай квасолевий крем з охолодженими томатними кріспами.
 ## Поради
 - Розділ книги: Ситні рослинні перекуси.
-- За даними автора: 369 ккал на порцію, Б/Ж/В 12/12/56 г.

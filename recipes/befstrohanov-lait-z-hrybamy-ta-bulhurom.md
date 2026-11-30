@@ -31,6 +31,7 @@ nutrition_per_serving: { kcal: 654, protein: 58.1, fat: 25.4, carbs: 54.5 }
 nutrition_per_100g: { kcal: 108, protein: 9.6, fat: 4.2, carbs: 9.0 }
 cooked_g_est: 608
 nutrition_status: повний
+author_nutrition: { kcal: 704, protein: 49, fat: 34, carbs: 54, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,4 +45,3 @@ added: 2026-11-15
 6. Поверни яловичину, прогрій 30–40 с. Подавай з булгуром, посип петрушкою та кропом.
 ## Поради
 - Розділ книги: Яловичина та телятина.
-- За даними автора: 704 ккал на порцію, Б/Ж/В 49/34/54 г.

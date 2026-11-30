@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 205, protein: 18.4, fat: 3.9, carbs: 27.6 }
 nutrition_per_100g: { kcal: 39, protein: 3.5, fat: 0.7, carbs: 5.2 }
 cooked_g_est: 527
 nutrition_status: повний
+author_nutrition: { kcal: 209, protein: 16, fat: 4, carbs: 29, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,4 +39,3 @@ added: 2026-11-15
 2. Наріж овочі довгими брусочками й подавай з охолодженим йогуртовим ранчем.
 ## Поради
 - Розділ книги: Перекуси з яєць, сиру та йогурту.
-- За даними автора: 209 ккал на порцію, Б/Ж/В 16/4/29 г.

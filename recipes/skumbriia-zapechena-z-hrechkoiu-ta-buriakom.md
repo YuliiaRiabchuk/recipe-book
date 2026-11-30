@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 743, protein: 43.7, fat: 36.8, carbs: 63.1 }
 nutrition_per_100g: { kcal: 127, protein: 7.5, fat: 6.3, carbs: 10.8 }
 cooked_g_est: 583
 nutrition_status: повний
+author_nutrition: { kcal: 763, protein: 45, fat: 39, carbs: 62, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,4 +43,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Риба та морепродукти.
 - Якщо буряк сирий і вариться, загальний час до 95 хв.
-- За даними автора: 763 ккал на порцію, Б/Ж/В 45/39/62 г.
