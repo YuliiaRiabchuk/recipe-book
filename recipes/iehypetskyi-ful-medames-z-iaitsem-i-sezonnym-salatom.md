@@ -26,11 +26,10 @@ ingredients:
   - { name: чилі, qty: null, unit: "", note: "за смаком" }
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
 photo: img/iehypetskyi-ful-medames-z-iaitsem-i-sezonnym-salatom.jpg
-nutrition_per_serving: { kcal: 248, protein: 13.8, fat: 8.5, carbs: 31.7 }
-nutrition_per_100g: { kcal: 57, protein: 3.2, fat: 2.0, carbs: 7.3 }
+nutrition_per_serving: { kcal: 291, protein: 17.2, fat: 8.9, carbs: 38.7 }
+nutrition_per_100g: { kcal: 67, protein: 4.0, fat: 2.1, carbs: 8.9 }
 cooked_g_est: 433
 nutrition_status: повний
-nutrition_notes: ["боби фава: вага готового продукту, пораховано як 40 г сухого"]
 status: спробувати
 rating: null
 added: 2026-11-15

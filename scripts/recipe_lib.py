@@ -132,6 +132,10 @@ def parse_steps(text):
             if cur is not None:
                 steps.append(cur.strip())
             cur = m.group(1)
+        elif cur is not None and re.match(r"^\s*(#|>)", line):
+            # заголовок наступного етапу або його рядок «коли»: крок закінчився
+            steps.append(cur.strip())
+            cur = None
         elif cur is not None and line.strip():
             cur += " " + line.strip()
     if cur is not None:

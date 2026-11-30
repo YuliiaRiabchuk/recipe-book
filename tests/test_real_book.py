@@ -267,3 +267,19 @@ def test_week_menu_becomes_one_shopping_list(menu_page):
     assert not dup, f"продукт повторюється у списку: {dup}"
     names = {name for name, _ in items}
     assert not names & {"вода", "сіль"}, "у списку покупок є вода або сіль"
+
+
+def test_new_week_starts_with_no_items_marked_as_bought(menu_page):
+    page = menu_page
+    generate(page)
+    page.locator("#menuShop").click()
+    page.locator("#sheet ul.shop").wait_for()
+    for i in range(3):
+        page.locator("#sheet ul.shop li:not(.done) input").first.click()  # рядок після позначки переїжджає вниз
+        expect(page.locator("#sheet ul.shop li.done")).to_have_count(i + 1)
+    expect(page.locator("#sheet ul.shop li.done")).to_have_count(3)
+    page.locator("#sheet a", has_text="Меню на тиждень").click()
+    generate(page)
+    page.goto(page.url.split("#")[0] + "#cart")
+    page.locator("#sheet ul.shop").wait_for()
+    expect(page.locator("#sheet ul.shop li.done")).to_have_count(0)

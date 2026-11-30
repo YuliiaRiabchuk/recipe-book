@@ -27,7 +27,8 @@ GRAIN_YIELD = [
     (r"\brice\b", 2.8), (r"buckwheat", 3.0), (r"quinoa", 3.0), (r"bulgur", 3.0), (r"millet", 3.0),
     (r"barley", 3.0), (r"couscous", 2.5),
     (r"pasta|spaghetti|macaroni|noodles", 2.3),
-    (r"(lentils|beans|chickpeas|peas).*(mature seeds|dry)|(mature seeds|dry).*(lentils|beans|chickpeas|peas)", 2.5),
+    # «immature seeds» — свіжі боби, не сухі
+    (r"(lentils|beans|chickpeas|peas).*((?<!im)mature seeds|dry)|((?<!im)mature seeds|dry).*(lentils|beans|chickpeas|peas)", 2.5),
     (r"^lentils,(?!.*sprouted).*\braw\b", 2.5),  # у USDA суха сочевиця — «Lentils, raw»
 ]
 DRY_HINT = re.compile(r"\b(dry|dehydrated|uncooked|raw|mature seeds)\b")
@@ -37,7 +38,8 @@ MEAT = [(r"\bground\b", 0.75), (r"chicken|turkey|duck|poultry", 0.75),
         (r"shrimp|squid|mussel|seafood|octopus|scallop|crab", 0.85),
         (r"fish|salmon|cod|tilapia|herring|mackerel|tuna, fresh|pike|carp|trout|pollock|hake|perch|catfish", 0.82)]
 FATTY_MEAT = re.compile(r"\bground\b|pork|bacon|sausage")
-OIL = re.compile(r"\boil\b|shortening|lard|butter")
+# жир як продукт: «Oil, olive», «Butter, without salt»; не сардини «canned in oil» і не арахісова паста «Peanut butter»
+OIL = re.compile(r"^(oil|shortening|lard|butter|margarine)\b")
 VEG = re.compile(r"vegetable|squash|pumpkin|carrot|onion|cabbage|broccoli|cauliflower|pepper|tomato|potato|"
                  r"zucchini|eggplant|beet|spinach|mushroom|celery|leek|garlic|bean, snap|peas, green|corn, sweet|asparagus")
 LIQUID = re.compile(r"^(water|beverages|milk|cream|broth|soup|stock)|\bbroth\b|\bstock\b|milk, |^cream, ")
@@ -72,7 +74,7 @@ def meat_factor(desc):
 
 def is_precooked(name, note):
     """Вага в рецепті — вже готового продукту: «рис, відварений». «Сире або запечене» і «слабосолений або запечений» — ні."""
-    first = f"{name} {(note or '').split(' або ')[0]}".lower()
+    first = f"{name} {re.split(r'(?:^|[\s,;(])або\s', (note or '').lower())[0]}".lower()
     return bool(PRECOOKED.search(first)) and not RAW_WORD.search(first)
 
 

@@ -102,3 +102,22 @@ def test_oil_in_a_marinade_is_counted_in_full(page, book):
     marinated, _ = kcal_per_100g(page, book, "Гриби мариновані тестові", base, category="закуски", sub="мариновані", cook=0)
     plain, _ = kcal_per_100g(page, book, "Гриби з олією тестові", base, category="закуски", sub="хумуси й намазки", cook=0)
     assert marinated == plain
+
+
+def test_fresh_beans_marked_as_boiled_are_not_dry_legumes(page, book):
+    boiled, _ = kcal_per_100g(page, book, "Боби відварені тестові", [("боби фава", 100, "г", "відварені")], category="салати", sub="легкі овочеві й сирні", cook=0)
+    plain, _ = kcal_per_100g(page, book, "Боби тестові", [("боби фава", 100, "г", "")], category="салати", sub="легкі овочеві й сирні", cook=0)
+    assert boiled == plain
+
+
+def test_alternative_at_the_start_of_a_note_is_not_the_state_of_the_ingredient(page, book):
+    alt, _ = kcal_per_100g(page, book, "Лосось з альтернативою тестовий", [("лосось слабосолоний", 100, "г", "або запечена телятина чи куряче філе")], category="салати", sub="з рибою й морепродуктами", cook=0)
+    plain, _ = kcal_per_100g(page, book, "Лосось тестовий", [("лосось слабосолоний", 100, "г", "")], category="салати", sub="з рибою й морепродуктами", cook=0)
+    assert alt == plain
+
+
+def test_fish_canned_in_oil_is_not_frying_oil(page, book):
+    dish = [("сардини консервовані", 110, "г", ""), ("кабачок", 250, "г", "")]
+    pan, _ = kcal_per_100g(page, book, "Сардини на сковороді тестові", dish, sub="риба та морепродукти", tags="на-сковороді")
+    oven, _ = kcal_per_100g(page, book, "Сардини в духовці тестові", dish, sub="риба та морепродукти", tags="в-духовці")
+    assert pan >= oven * 0.95
