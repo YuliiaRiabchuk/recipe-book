@@ -65,7 +65,6 @@ def make_book(root, base_url, recipes, guides):
         shutil.copy(REPO / "data" / name, root / "data" / name)
     (root / "sources").mkdir()
     (root / "site").mkdir()
-    shutil.copy(REPO / PAGE, root / PAGE)  # шаблон сторінки — той, що в репозиторії
     shutil.copy(REPO / "index.html", root / "index.html")
     (root / "site" / "img").symlink_to(REPO / "site" / "img", target_is_directory=True)
     return Book(root, base_url)

@@ -1,4 +1,6 @@
-"""Валідує recipes/*.md, генерує data/recipes.json і вбудовує дані в site/index.html.
+"""Валідує recipes/*.md і збирає сторінку: site/src (шаблон, стилі, скрипти) + дані → один файл site/index.html.
+
+Побіжно пише data/recipes.json і data/guides.json. Усе зібране в git не зберігається.
 
 Запуск: python scripts/build.py [--check]   (--check: тільки валідація, без запису)
 """
@@ -7,6 +9,7 @@ import json
 import math
 import re
 import sys
+from pathlib import Path
 
 from recipe_lib import (
     CATEGORIES, DATA_DIR, GUIDES_DIR, NOTES_DIR, ROOT, NUTRIENT_KEYS, NUTRITION_STATUSES, SCHEMA, SITE_FILE, SOURCE_TYPES,
@@ -18,7 +21,8 @@ from measures import entry_for, grams, is_home, load_map, load_products, norm, p
 
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 TAG_RE = re.compile(r"^[a-zа-яіїєґʼ'0-9]+(-[a-zа-яіїєґʼ'0-9]+)*$")
-MARKER_RE = re.compile(r"(<!-- DATA:START -->)(.*?)(<!-- DATA:END -->)", re.S)
+# вихідний код сторінки лежить поруч зі скриптами (це код, а не дані книги): шаблон, стилі й скрипти за розділами
+SRC_DIR = Path(__file__).resolve().parent.parent / "site" / "src"
 WARNINGS = []
 REQUIRED = ["id", "title", "source", "category", "tags", "servings", "time", "ingredients",
             "nutrition_per_serving", "nutrition_status", "status", "rating", "added"]
@@ -370,6 +374,22 @@ def load_guides(problems):
     return sorted(guides, key=lambda g: (g["section"], g["order"]))
 
 
+def assemble_page(data):
+    """Один самодостатній site/index.html із site/src: шаблон + style.css + js/*.js (за іменами, в одній функції) + дані."""
+    template = (SRC_DIR / "index.html").read_text(encoding="utf-8")
+    style = (SRC_DIR / "style.css").read_text(encoding="utf-8").rstrip("\n")
+    scripts = sorted((SRC_DIR / "js").glob("*.js"))
+    body = "\n\n".join(f"// ===== {p.name} =====\n{p.read_text(encoding='utf-8').rstrip()}" for p in scripts)
+    script = "(function () {\n'use strict';\n\n" + body.replace("</script", "<\\/script") + "\n})();"
+    parts = {"<!-- BUILD:STYLE -->": style, "<!-- BUILD:DATA -->": data, "<!-- BUILD:SCRIPT -->": script}
+    for mark, content in parts.items():
+        if template.count(mark) != 1:
+            print(f"У {SRC_DIR / 'index.html'} має бути рівно один маркер {mark}")
+            sys.exit(1)
+    # одним проходом: текст рецептів чи скриптів може випадково містити сам маркер
+    return re.sub("|".join(map(re.escape, parts)), lambda m: parts[m.group()], template)
+
+
 def main():
     utf8_stdout()
     check_only = "--check" in sys.argv
@@ -433,20 +453,16 @@ def main():
     (DATA_DIR / "recipes.json").write_text(payload + "\n", encoding="utf-8")
     (DATA_DIR / "guides.json").write_text(json.dumps(guides, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    html = SITE_FILE.read_text(encoding="utf-8")
-    if not MARKER_RE.search(html):
-        print(f"У {SITE_FILE} немає маркерів <!-- DATA:START --> / <!-- DATA:END -->")
-        sys.exit(1)
     inline = json.dumps(records, ensure_ascii=False).replace("</", "<\\/")
     inline_g = json.dumps(guides, ensure_ascii=False).replace("</", "<\\/")
     inline_p = json.dumps(products, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     inline_s = json.dumps(SCHEMA, ensure_ascii=False).replace("</", "<\\/")
-    block = (f'\n<script id="schema-data" type="application/json">{inline_s}</script>\n'
-             f'<script id="products-data" type="application/json">{inline_p}</script>\n'
-             f'<script id="recipes-data" type="application/json">{inline}</script>\n'
-             f'<script id="guides-data" type="application/json">{inline_g}</script>\n')
-    html = MARKER_RE.sub(lambda m: m.group(1) + block + m.group(3), html, count=1)
-    SITE_FILE.write_text(html, encoding="utf-8", newline="\n")
+    data = (f'<script id="schema-data" type="application/json">{inline_s}</script>\n'
+            f'<script id="products-data" type="application/json">{inline_p}</script>\n'
+            f'<script id="recipes-data" type="application/json">{inline}</script>\n'
+            f'<script id="guides-data" type="application/json">{inline_g}</script>')
+    SITE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    SITE_FILE.write_text(assemble_page(data), encoding="utf-8", newline="\n")
     print("Записано data/recipes.json, data/guides.json і site/index.html")
 
 
