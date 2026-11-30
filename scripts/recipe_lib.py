@@ -27,6 +27,8 @@ NUTRITION_STATUSES = SCHEMA["nutrition_statuses"]
 UNITS = SCHEMA["units"]
 NUTRIENT_KEYS = SCHEMA["nutrient_keys"]
 
+# libyaml у десять разів швидший за чистий Python; результат той самий
+YAML_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 FRONTMATTER_RE = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n?(.*)\Z", re.S)
 
 
@@ -62,7 +64,7 @@ def read_recipe(path):
     if not parts:
         raise ValueError("немає YAML frontmatter між рядками '---'")
     try:
-        meta = yaml.safe_load(parts[0])
+        meta = yaml.load(parts[0], Loader=YAML_LOADER)
     except yaml.YAMLError as e:
         raise ValueError(f"помилка YAML: {e}") from None
     if not isinstance(meta, dict):

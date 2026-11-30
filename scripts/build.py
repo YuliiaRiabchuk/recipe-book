@@ -332,6 +332,9 @@ def to_record(meta, body, mapping, products):
     note = NOTES_DIR / f"{meta['id']}.md"
     rec["notes"] = note.read_text(encoding="utf-8").strip() if note.is_file() else ""
     author = author_nutrition(rec["tips"])
+    if not author and "За даними автора" in rec["tips"]:
+        WARNINGS.append(f"recipes/{meta['id']}.md: рядок «За даними автора» не розібрано; формат: "
+                        "«За даними автора: 250 ккал на порцію, Б/Ж/В 20/10/15 г.»")
     if author:
         rec["author_nutrition"] = author
     shown = shown_nutrition(rec, author)
@@ -405,21 +408,22 @@ def main():
         except ValueError as e:
             errs = [str(e)]
         if errs:
-            problems[path.name] = errs
+            problems[f"recipes/{path.name}"] = errs
             continue
         key = meta["title"].strip().lower()
         if key in seen:
-            problems[path.name] = [f"така сама назва, як у {seen[key]}"]
+            problems[f"recipes/{path.name}"] = [f"така сама назва, як у {seen[key]}"]
             continue
         seen[key] = path.name
         records.append(to_record(meta, body, mapping, products))
         new_names.update(norm(i["name"]) for i in meta["ingredients"] if norm(i["name"]) not in products)
 
+    stems = {p.stem for p in files}
     for note in sorted(NOTES_DIR.glob("*.md")):
-        if note.stem not in {p.stem for p in files}:
+        if note.stem not in stems:
             WARNINGS.append(f"notes/{note.name}: нотатка до рецепта, якого немає в книзі")
     if product_errs:
-        problems["../data/products.json"] = product_errs
+        problems["data/products.json"] = product_errs
     if new_names and products:
         WARNINGS.append("назви інгредієнтів, яких немає в data/products.json (допиши до наявного продукту або новим): "
                         + ", ".join(sorted(new_names)))
@@ -428,7 +432,7 @@ def main():
     for c in recipe_ids & guide_ids:
         problems[f"guides/{c}.md"] = ["id збігається з id рецепта"]
     ids = recipe_ids | guide_ids
-    for item, prefix in [(r, "") for r in records] + [(g, "guides/") for g in guides]:
+    for item, prefix in [(r, "recipes/") for r in records] + [(g, "guides/") for g in guides]:
         missing = [x for x in item.get("related") or [] if x not in ids]
         if missing:
             problems[prefix + item["id"] + ".md"] = [f"related: немає рецептів чи статей {', '.join(missing)}"]
@@ -436,7 +440,7 @@ def main():
     if problems:
         print(f"Помилки валідації ({len(problems)} з {len(files)} файлів):")
         for name, errs in problems.items():
-            print(f"\n  {name[3:] if name.startswith('../') else name if name.startswith('guides/') else 'recipes/' + name}")
+            print(f"\n  {name}")
             for e in errs:
                 print(f"    - {e}")
         print("\nНічого не записано. Виправ і запусти ще раз.")
@@ -453,14 +457,10 @@ def main():
     (DATA_DIR / "recipes.json").write_text(payload + "\n", encoding="utf-8")
     (DATA_DIR / "guides.json").write_text(json.dumps(guides, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    inline = json.dumps(records, ensure_ascii=False).replace("</", "<\\/")
-    inline_g = json.dumps(guides, ensure_ascii=False).replace("</", "<\\/")
-    inline_p = json.dumps(products, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    inline_s = json.dumps(SCHEMA, ensure_ascii=False).replace("</", "<\\/")
-    data = (f'<script id="schema-data" type="application/json">{inline_s}</script>\n'
-            f'<script id="products-data" type="application/json">{inline_p}</script>\n'
-            f'<script id="recipes-data" type="application/json">{inline}</script>\n'
-            f'<script id="guides-data" type="application/json">{inline_g}</script>')
+    blocks = {"schema-data": SCHEMA, "products-data": products, "recipes-data": records, "guides-data": guides}
+    data = "\n".join(f'<script id="{name}" type="application/json">'
+                     + json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + "</script>"
+                     for name, value in blocks.items())
     SITE_FILE.parent.mkdir(parents=True, exist_ok=True)
     SITE_FILE.write_text(assemble_page(data), encoding="utf-8", newline="\n")
     print("Записано data/recipes.json, data/guides.json і site/index.html")

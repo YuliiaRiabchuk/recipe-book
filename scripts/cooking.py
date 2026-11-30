@@ -160,7 +160,7 @@ def adjust(meta, rows):
         for k in totals:
             totals[k] += v[k] * g / 100 * factor_nutr
         # жир, що стікає з жирного мʼяса
-        if FATTY_MEAT.search(d) and m in ("cooked", "baked") and "raw" in d:
+        if FATTY_MEAT.search(d) and fried and "raw" in d:
             drip = v["fat"] * g / 100 * 0.2
             totals["fat"] -= drip
             totals["kcal"] -= drip * 9
@@ -193,9 +193,9 @@ def yield_weight(d, g, m):
         return g * 0.9
     if LIQUID.search(d):
         return g * (0.9 if m == "soup" else 0.7)
-    for pat, f in MEAT:
-        if re.search(pat, d) and "raw" in d:
-            return g * f
+    f = meat_factor(d)
+    if f:
+        return g * f
     if grain_factor(d):
         return g  # набрану воду додає adjust() через grain_absorb
     if VEG.search(d) and "raw" in d:
@@ -207,8 +207,6 @@ def yield_weight(d, g, m):
 ALREADY_COOKED = re.compile(r"варен|відварен|готов|запечен|консерв|у власному соку|солон|солен|копчен|вʼялен")
 
 
-# назва чи примітка інгредієнта каже, що продукт уже готовий: вага не змінюється
-ALREADY_COOKED = re.compile(r"варен|відварен|готов|запечен|консерв|у власному соку|солон|солен|копчен|вʼялен")
 
 
 def plate_weight(desc, name, note, grams):

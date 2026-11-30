@@ -1,7 +1,7 @@
 /* ---------- список покупок: чиста логіка, без DOM і без сховища ----------
    Читає лише: cart (рецепти в кошику з порціями), manual (додане вручну), bought (куплене), menu.cells і cartMenu
    (страви з меню на тиждень), BY_ID (книга). Продукт рядка (product) і «є вдома» (home) приходять готовими з build.py.
-     shoppingList()       → { buy: [{ key, name, qty, unit, amount, dept, from }] }: один рядок на продукт і одиницю
+     shoppingList()       → [{ key, name, qty, unit, amount, dept, from }]: один рядок на продукт і одиницю
      shoppingText(list)   → текст списку за відділами без уже купленого
      parseManual(text)    → { name, qty, unit } з рядка «молоко 1 л»
      deptOf(name)         → відділ магазину */
@@ -16,7 +16,6 @@ function fmtAmount(unit, v) {
   return fmtNum(v) + (unit ? ' ' + unit : '');
 }
 
-// сіль і спеції вважаються наявними вдома: у список покупок не йдуть, навіть із кількістю
 // відділи магазину в порядку обходу; перший збіг виграє, тому вузькі правила стоять раніше
 var DEPT_ORDER = ['Овочі, фрукти, зелень', 'Мʼясо й птиця', 'Риба й морепродукти', 'Молочне та яйця', 'Хліб', 'Бакалія',
   'Горіхи, насіння, сухофрукти', 'Консерви й соуси', 'Олія та оцет', 'Заморожене', 'Інше'];
@@ -75,7 +74,7 @@ function shopSources() {
 // рядок списку = продукт + одиниця: г і кг, мл і л сумуються, а шт і г того самого продукту йдуть окремими рядками
 function shoppingList() {
   var buy = {};
-  var addBuy = function (pk, nm, name, from, qty, unit) {
+  var addBuy = function (pk, name, from, qty, unit) {
     var base = typeof qty === 'number' && isFinite(qty) ? (UNIT_BASE[unit] || [unit || '', 1]) : null;
     var key = pk + '|' + (base ? 'u:' + base[0] : '-');
     // рядок називається продуктом; своє, чого в книзі немає, — як ввела людина
@@ -88,13 +87,13 @@ function shoppingList() {
     var r = BY_ID[b.id], f = cartFactor(b);
     (r.ingredients || []).forEach(function (i) {
       if (!i || !i.name) return;
-      var nm = norm(i.name), pk = productOf(i);
-      // вода, сіль і спеції вважаються наявними вдома й у список не йдуть
+      var pk = productOf(i);
+      // вода, сіль і спеції (home, з build.py) є вдома й у список не йдуть
       if (i.home) return;
-      addBuy(pk, nm, i.name, r.title, typeof i.qty === 'number' ? i.qty * f : null, i.unit);
+      addBuy(pk, i.name, r.title, typeof i.qty === 'number' ? i.qty * f : null, i.unit);
     });
   });
-  manual.forEach(function (m) { addBuy(productKey(m.name), norm(m.name), m.name, 'додано вручну', m.qty, m.unit); });
+  manual.forEach(function (m) { addBuy(productKey(m.name), m.name, 'додано вручну', m.qty, m.unit); });
   // рядок без кількості зливається з рядком того самого продукту, де кількість є
   Object.keys(buy).forEach(function (k) {
     var x = buy[k]; if (x.unit != null) return;
@@ -107,13 +106,13 @@ function shoppingList() {
     x.qty = x.unit != null ? fmtAmount(x.unit, x.amount) : '';
     return x;
   });
-  return { buy: items };
+  return items;
 }
 
 function shoppingText(list) {
   var lines = ['Список покупок'];
   DEPT_ORDER.forEach(function (dep) {
-    var items = list.buy.filter(function (x) { return x.dept === dep && !bought[x.key]; });
+    var items = list.filter(function (x) { return x.dept === dep && !bought[x.key]; });
     if (!items.length) return;
     lines.push('', dep + ':');
     items.forEach(function (x) { lines.push('• ' + x.name + (x.qty ? ' — ' + x.qty : '')); });

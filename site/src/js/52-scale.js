@@ -24,7 +24,7 @@ function platePart(i) {
 
 // тарілка на одну людину з урахуванням порції в меню
 function plateFor(r, portion) {
-  var k = (portion || 1) / (r.servings || 1), parts = [];
+  var k = (portion || 1) / baseServ(r), parts = [];
   (r.ingredients || []).forEach(function (i) { var p = platePart(i); if (p) { p.g *= k; parts.push(p); } });
   var total = parts.reduce(function (s, p) { return s + p.g; }, 0), veg = parts.reduce(function (s, p) { return s + (p.veg ? p.g : 0); }, 0);
   var r10 = function (x) { return Math.round(x / 10) * 10; };

@@ -8,6 +8,7 @@
 Ключ API: FDC_API_KEY у .env (https://api.data.gov/signup).
 """
 import argparse
+import functools
 import hashlib
 import json
 import os
@@ -23,7 +24,7 @@ from recipe_lib import (
 )
 import cooking
 import usda_local
-from measures import MAP_FILE, WEIGHT_ONLY_UNITS, entry_for, norm, to_grams
+from measures import MAP_FILE, WEIGHT_ONLY_UNITS, entry_for, load_map, norm, to_grams
 
 API = "https://api.nal.usda.gov/fdc/v1"
 DATA_TYPES = ["Foundation", "SR Legacy"]
@@ -38,10 +39,11 @@ SKIP_NAMES = {
     "вода", "кориця", "мускатний горіх", "куркума", "паприка", "кмин", "гвоздика", "ванілін",
     "сода", "харчова сода", "розпушувач", "лимонна кислота",
 }
+TBSP_ML, TSP_ML = 14.787, 4.929  # американські ложки в порціях USDA
 US_VOLUME_ML = [  # (шаблон у foodPortions, мл в одиниці)
-    (r"\btbsp\b|tablespoon", 14.787),
+    (r"\btbsp\b|tablespoon", TBSP_ML),
     (r"\bcup\b", 236.588),
-    (r"\btsp\b|teaspoon", 4.929),
+    (r"\btsp\b|teaspoon", TSP_ML),
     (r"fl oz", 29.574),
     (r"\bml\b", 1.0),
 ]
@@ -124,6 +126,7 @@ def search(query, key):
     )).get("foods", [])[:3]
 
 
+@functools.lru_cache(maxsize=None)  # той самий продукт трапляється в сотнях рецептів
 def food(fdc_id, key):
     if key == LOCAL:
         try:
@@ -230,7 +233,7 @@ def compute(meta, mapping, key, pending):
             missing.append(f"{ing['name']} (немає у словнику)")
             continue
         food_data = food(entry["fdc_id"], key)
-        grams, reason = to_grams(ing, entry, density_from_portions(food_data), piece_from_portions(food_data))
+        grams, reason = to_grams(ing, entry)
         if grams is None:
             missing.append(f"{ing['name']} ({reason})")
             continue
@@ -270,15 +273,18 @@ def set_line(fm, key, line, after):
         return pat.sub("", fm)
     if pat.search(fm):
         return pat.sub(line + "\n", fm, count=1).rstrip("\n")
-    return re.sub(rf"^({after}:.*)$", lambda m: m.group(1) + "\n" + line, fm, count=1, flags=re.M)
+    out, n = re.subn(rf"^({after}:.*)$", lambda m: m.group(1) + "\n" + line, fm, count=1, flags=re.M) if after else (fm, 0)
+    if not n:
+        raise ValueError(f"у frontmatter немає рядка «{key}:»" + (f" і рядка «{after}:», після якого його вставити" if after else ""))
+    return out
 
 
-def write_back(path, per, status, missing, per100=None, weight_est=None, notes=()):
+def write_back(path, per, status, missing, per100, weight_est, notes):
     text = path.read_text(encoding="utf-8")
     fm, body = split_frontmatter(text)
     nut = "nutrition_per_serving: { " + ", ".join(f"{k}: {yaml_num(per[k])}" for k in NUTRIENT_NUMBERS) + " }"
-    fm = re.sub(r"^nutrition_per_serving:.*$", nut, fm, count=1, flags=re.M)
-    fm = re.sub(r"^nutrition_status:.*$", f"nutrition_status: {status}", fm, count=1, flags=re.M)
+    fm = set_line(fm, "nutrition_per_serving", nut, None)
+    fm = set_line(fm, "nutrition_status", f"nutrition_status: {status}", None)
     has100 = per100 and per100.get("kcal") is not None
     fm = set_line(fm, "nutrition_per_100g", ("nutrition_per_100g: { " + ", ".join(
         f"{k}: {yaml_num(per100[k])}" for k in NUTRIENT_NUMBERS) + " }") if has100 else None, "nutrition_per_serving")
@@ -329,7 +335,7 @@ def candidates_block(name, recipes, key, hints):
         lines.append("Нічого не знайдено. Зміни запит у data/search_hints.json.")
     for i, f in enumerate(foods, 1):
         kcal = next((n.get("value") for n in f.get("foodNutrients", [])
-                     if str(n.get("nutrientNumber")) in ("208", "957", "958")), None)
+                     if str(n.get("nutrientNumber")) in NUTRIENT_NUMBERS["kcal"]), None)
         kcal_s = f" — {round(kcal)} ккал/100 г" if kcal is not None else ""
         lines.append(f"{i}. `{f['fdcId']}` {f['description']} ({f.get('dataType')}){kcal_s}")
     return "\n".join(lines)
@@ -339,7 +345,7 @@ def candidates_block(name, recipes, key, hints):
 
 def cmd_compute(refs, compute_all):
     key = api_key()
-    mapping = load_json(MAP_FILE, {})
+    mapping = load_map()
     hints = {norm(k): v for k, v in load_json(HINTS_FILE, {}).items()}
     paths = recipe_files() if compute_all else []
     for ref in refs:
@@ -357,7 +363,11 @@ def cmd_compute(refs, compute_all):
         for path in paths:
             meta, _ = read_recipe(path)
             per, status, missing, per100, weight_est, notes = compute(meta, mapping, key, pending)
-            write_back(path, per, status, missing, per100, weight_est, notes)
+            try:
+                write_back(path, per, status, missing, per100, weight_est, notes)
+            except ValueError as e:
+                print(f"{path.name}: КБЖВ не записано — {e}")
+                sys.exit(1)
             summary.append((path.stem, status, per100, missing))
         blocks = read_unmatched()
         for name in list(blocks):
@@ -378,6 +388,16 @@ def cmd_compute(refs, compute_all):
     print(f"Чекають підтвердження в data/unmatched.md: {len(read_unmatched())}")
 
 
+def set_entry(name, entry):
+    """Записує запис у словник і прибирає назву з черги на підтвердження."""
+    mapping = load_map()
+    mapping[name] = entry
+    save_json(MAP_FILE, mapping)
+    blocks = read_unmatched()
+    blocks.pop(name, None)
+    write_unmatched(blocks)
+
+
 def cmd_confirm(name, fdc_id, per_args):
     key = api_key()
     name = norm(name)
@@ -391,8 +411,8 @@ def cmd_confirm(name, fdc_id, per_args):
         sys.exit(1)
     density = density_from_portions(food_data)
     grams_per = {"шт": piece_from_portions(food_data),
-                 "ст.л.": round(density * 14.787, 1) if density else None,
-                 "ч.л.": round(density * 4.929, 1) if density else None}
+                 "ст.л.": round(density * TBSP_ML, 1) if density else None,
+                 "ч.л.": round(density * TSP_ML, 1) if density else None}
     for item in per_args or []:
         unit, _, grams = item.partition("=")
         try:
@@ -400,24 +420,14 @@ def cmd_confirm(name, fdc_id, per_args):
         except ValueError:
             print(f"--per {item}: формат одиниця=грами, наприклад шт=60")
             sys.exit(1)
-    mapping = load_json(MAP_FILE, {})
-    mapping[name] = {"fdc_id": int(fdc_id), "fdc_name": food_data.get("description"),
-                     "grams_per": grams_per, "g_per_ml": density}
-    save_json(MAP_FILE, mapping)
-    blocks = read_unmatched()
-    blocks.pop(name, None)
-    write_unmatched(blocks)
+    set_entry(name, {"fdc_id": int(fdc_id), "fdc_name": food_data.get("description"),
+                     "grams_per": grams_per, "g_per_ml": density})
     print(f"{name} → {food_data.get('description')} ({fdc_id}); grams_per={grams_per}, g_per_ml={density}")
 
 
 def cmd_ignore(name):
     name = norm(name)
-    mapping = load_json(MAP_FILE, {})
-    mapping[name] = {"ignore": True}
-    save_json(MAP_FILE, mapping)
-    blocks = read_unmatched()
-    blocks.pop(name, None)
-    write_unmatched(blocks)
+    set_entry(name, {"ignore": True})
     print(f"{name}: більше не рахується")
 
 

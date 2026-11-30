@@ -12,7 +12,6 @@
 import argparse
 import io
 import sys
-from pathlib import Path
 
 import pypdf
 from PIL import Image, ImageDraw

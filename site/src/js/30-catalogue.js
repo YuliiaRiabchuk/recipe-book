@@ -74,7 +74,7 @@ function render() {
     syncNavFab();
     return;
   }
-  var filtered = q || state.category || state.status || state.time || state.kmin !== '' || state.kmax !== '' || state.tags.length;
+  var filtered = !!q || nf > 0;
   $('grid').innerHTML = (filtered ? '' : tocHtml(list)) + CATEGORIES.map(function (c) {
     var items = list.filter(function (r) { return r.category === c; });
     if (!items.length) return '';
@@ -247,7 +247,7 @@ function subGroups(c, items) {
   }).filter(function (g) { return g.items.length; });
 }
 
-// Зміст: картка на розділ — фото страви з розділу, підрозділи, три приклади; без пошуку й фільтрів
+// Зміст: картка на розділ — фото страви з розділу й підрозділи; без пошуку й фільтрів
 var TOC_EMOJI = { 'сніданки': '🍳', 'супи': '🍲', 'салати': '🥗', 'закуски': '🧀', 'основні': '🍽️', 'соуси': '🥣',
   'випічка': '🥖', 'десерти': '🍰', 'напої': '🥤', 'заготовки': '🫙', 'основи': '🥄' };
 var DAY_NO = Math.floor(Date.now() / 864e5);  // фото розділу змінюється раз на день
@@ -273,17 +273,10 @@ function tocHtml(list) {
     if (!items.length) return '';
     var groups = subGroups(c, items), withPhoto = items.filter(function (r) { return r.photo; });
     var cover = withPhoto.length ? withPhoto[DAY_NO % withPhoto.length] : null;
-    // приклади: по одній страві з кожного підрозділу по черзі, обкладинка першою
-    var pool = groups.map(function (g) { return g.items.slice(); }), ex = cover ? [cover] : [];
-    for (var k = 0; ex.length < 3 && pool.some(function (p) { return p.length; }); k++) {
-      var p = pool[k % pool.length], r = p.shift();
-      if (r && ex.indexOf(r) === -1) ex.push(r);
-    }
     return tocCard({
       title: cap(c), count: items.length, jump: 'sec-' + CATEGORIES.indexOf(c), emoji: TOC_EMOJI[c] || '🍴',
       photo: cover && cover.photo,
-      subs: groups[0].name ? groups.map(function (g) { return { name: g.name, count: g.items.length, jump: g.anchor }; }) : [],
-      examples: ex.map(function (r) { return { title: r.title, href: '#' + r.id }; })
+      subs: groups[0].name ? groups.map(function (g) { return { name: g.name, count: g.items.length, jump: g.anchor }; }) : []
     });
   }).join('');
   var sections = [];
@@ -293,8 +286,7 @@ function tocHtml(list) {
     var pic = null;  // обкладинка довідника — фото рецепта, на який посилаються статті
     items.some(function (g) { return (g.related || []).some(function (id) { if (BY_ID[id] && BY_ID[id].photo) { pic = BY_ID[id].photo; return true; } }); });
     return tocCard({
-      title: 'Довідник: ' + s, count: items.length, jump: 'guides-' + i, emoji: '📖', photo: pic, subs: [],
-      examples: items.slice(0, 3).map(function (g) { return { title: g.title, href: '#g/' + g.id }; })
+      title: 'Довідник: ' + s, count: items.length, jump: 'guides-' + i, emoji: '📖', photo: pic, subs: []
     });
   }).join('');
   return '<nav class="toc" id="toc" aria-label="Зміст"><h2 class="group-title">Зміст</h2><div class="toc-grid">' + cards + '</div></nav>';

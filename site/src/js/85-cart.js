@@ -36,10 +36,10 @@ function cartPortions(b) {
 }
 
 
-function shopItem(x, withQty, extra) {
-  return '<li class="' + (bought[x.key] ? 'done ' : '') + (extra ? 'row-x' : '') + '"><label><input type="checkbox" data-key="' + esc(x.key) + '"' + (bought[x.key] ? ' checked' : '') + '>' +
+function shopItem(x) {
+  return '<li class="' + (bought[x.key] ? 'done' : '') + '"><label><input type="checkbox" data-key="' + esc(x.key) + '"' + (bought[x.key] ? ' checked' : '') + '>' +
     '<span class="what">' + esc(x.name) + '<span class="from">' + esc(x.from.join(', ')) + '</span></span>' +
-    (withQty ? '<span class="q">' + esc(x.qty) + '</span>' : '') + '</label>' + (extra || '') + '</li>';
+    '<span class="q">' + esc(x.qty) + '</span></label></li>';
 }
 // групи за відділами; у кожній куплене опускається вниз і закреслюється
 function shopRowsByDept(list) {
@@ -48,7 +48,7 @@ function shopRowsByDept(list) {
     if (!items.length) return '';
     items = items.filter(function (x) { return !bought[x.key]; }).concat(items.filter(function (x) { return bought[x.key]; }));
     return '<li class="shop-dept">' + esc(dep) + '</li>' + items.map(function (x) {
-      return shopItem(x, true);
+      return shopItem(x);
     }).join('');
   }).join('');
 }
@@ -58,7 +58,7 @@ function renderCart() {
   var list = shoppingList(), mn = cartMenu ? menuIds().length : 0, menuAvail = menuIds().length, sig = focusSig();
   // позначка «куплено» живе, доки продукт є в списку: прибрали рецепт — зникла й позначка
   var live = {}, stale = false;
-  list.buy.forEach(function (x) { live[x.key] = true; });
+  list.forEach(function (x) { live[x.key] = true; });
   Object.keys(bought).forEach(function (k) { if (!live[k]) { delete bought[k]; stale = true; } });
   if (stale) store('cartBought', JSON.stringify(bought));
   var any = cart.length || mn || manual.length;
@@ -86,25 +86,25 @@ function renderCart() {
     // число — страви з вкладки «Меню», а не з кошика
     html += '<button class="icon-btn add-menu" id="menuOn">+ Додати страви з меню на тиждень (' + menuAvail + ') у покупки</button>';
   }
-  var left = list.buy.filter(function (x) { return !bought[x.key]; }).length;
-  html += '<div class="section"><h4>Купити' + (list.buy.length ? ' · ' + (left ? 'лишилось ' + left + ' з ' + list.buy.length : 'усе куплено') : '') + '</h4>' +
-    (list.buy.length ? '<ul class="shop">' + shopRowsByDept(list.buy) + '</ul>' : '') +
+  var left = list.filter(function (x) { return !bought[x.key]; }).length;
+  html += '<div class="section"><h4>Купити' + (list.length ? ' · ' + (left ? 'лишилось ' + left + ' з ' + list.length : 'усе куплено') : '') + '</h4>' +
+    (list.length ? '<ul class="shop">' + shopRowsByDept(list) + '</ul>' : '') +
     '<form class="shop-add" id="shopAdd" autocomplete="off"><input id="shopAddIn" placeholder="Додати своє: серветки, молоко 1 л" enterkeyhint="done" aria-label="Додати в список вручну">' +
     '<button class="icon-btn" type="submit">Додати</button></form>' +
     (manual.length ? '<div class="manual">' + manual.map(function (m, i) {
       return '<span class="chip">' + esc(m.name) + (m.qty != null ? ' · ' + esc(fmtNum(m.qty) + ' ' + m.unit) : '') +
         '<button type="button" data-mdel="' + i + '" aria-label="Прибрати «' + esc(m.name) + '»">✕</button></span>';
     }).join('') + '</div>' : '') + '</div>';
-  if (list.buy.length) {
+  if (list.length) {
     html += '<div class="shop-actions"><button class="primary" id="shopShare">' + (navigator.share ? 'Поділитися списком' : 'Скопіювати список') + '</button>' +
-      (list.buy.some(function (x) { return bought[x.key]; }) ? '<button class="icon-btn" id="shopReset">Зняти всі позначки</button>' : '') + '</div>';
+      (list.some(function (x) { return bought[x.key]; }) ? '<button class="icon-btn" id="shopReset">Зняти всі позначки</button>' : '') + '</div>';
   }
   $('sheet').innerHTML = back + html + '</article>';
   refocus(sig);
   $('backBtn').onclick = goBack;
   if ($('cartClear')) $('cartClear').onclick = function () {
     if (!confirm('Очистити кошик? Рецепти, меню і додане вручну зникнуть зі списку покупок (саме меню лишиться).')) return;
-    cart = []; bought = {}; manual = []; cartMenu = false; saveCart(); renderCart(); render();
+    cart = []; bought = {}; manual = []; cartMenu = false; saveCart(); renderCart();
   };
   if ($('menuOn')) $('menuOn').onclick = function () { cartMenu = true; saveCart(); renderCart(); };
   if ($('menuOff')) $('menuOff').onclick = function () { cartMenu = false; saveCart(); renderCart(); };
@@ -120,7 +120,7 @@ function renderCart() {
   $('sheet').querySelector('article').onclick = function (e) {
     var t = e.target.closest('button'); if (!t) return;
     var id, v;
-    if ((id = t.getAttribute('data-del'))) { cartRemove(id); renderCart(); render(); return; }
+    if ((id = t.getAttribute('data-del'))) { cartRemove(id); renderCart(); return; }
     if ((v = t.getAttribute('data-mdel')) != null) { manual.splice(+v, 1); saveCart(); renderCart(); return; }
     var inc = t.getAttribute('data-inc'), dec = t.getAttribute('data-dec');
     if (inc || dec) {

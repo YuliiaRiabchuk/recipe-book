@@ -14,7 +14,7 @@ function dayName(d) { return DAYS[wdOf(d)]; }
 function dayShort(d) { var dp = addDays(menu.start, d).split('-'); return DAYS_SHORT[wdOf(d)] + ' ' + dp[2] + '.' + dp[1]; }
 var DAYS_ACC = ['понеділок', 'вівторок', 'середу', 'четвер', 'пʼятницю', 'суботу', 'неділю'];
 var menu = loadKey('weekMenu', null, function (v) { return isObj(v) && Array.isArray(v.cells) && v.cells.length === 7; });
-if (!menu) menu = { start: mondayOf(new Date()), people: 2, cells: emptyCells(), fallback: 0, short: 0 };
+if (!menu) menu = { start: mondayOf(new Date()), people: 2, cells: emptyCells(), short: 0 };
 // ціль на одну людину на день; за замовчуванням — SPEC.md (60 кг, 1500 ккал, білок 1,2–1,4 г/кг)
 var GOAL_DEF = { kcal: 1500, protein: 100, fat: 50, carbs: 162, weight: 60 };
 if (!isObj(menu.goal)) menu.goal = {};
@@ -22,7 +22,7 @@ if (!isObj(menu.goal)) menu.goal = {};
 if (!menu.goal.kcal) menu.goal.kcal = GOAL_DEF.kcal;
 if (!ISO_RE.test(menu.start)) menu.start = mondayOf(new Date());
 menu.people = clampInt(menu.people, 1, SERV_MAX, 2);
-menu.fallback = 0; menu.short = clampInt(menu.short, 0, 21, 0);  // fallback був у старому випадковому підборі
+menu.short = clampInt(menu.short, 0, 21, 0);
 // страви, яких уже немає в книзі, лишаються з позначкою «рецепт видалено», щоб їх можна було прибрати
 menu.cells = menu.cells.map(function (day) {
   return [0, 1, 2].map(function (m) {
@@ -32,7 +32,9 @@ menu.cells = menu.cells.map(function (day) {
     return { id: c.id, servings: clampInt(c.servings, 1, SERV_MAX, menu.people), pinned: !!c.pinned, portion: pt };
   });
 });
-var menuUi = { open: null, mode: null, q: '', msg: '' };
+var menuUi;
+function closeMenuPanel() { menuUi = { open: null, mode: null, q: '', msg: '' }; }
+closeMenuPanel();
 function saveMenu() { store('weekMenu', JSON.stringify(menu)); }
 function menuIds() {  // тільки живі рецепти
   var ids = [];
@@ -50,7 +52,7 @@ function fmtPortion(x) {  // 0.75 → ¾, 1.25 → 1¼
 }
 function generateMenu() {
   var res = planWeek(menu.cells);
-  menu.cells = res.cells; menu.fallback = 0; menu.short = res.short;
+  menu.cells = res.cells; menu.short = res.short;
   saveMenu();
   // новий тиждень — нові закупи: позначки «куплено» з минулого меню не переносяться
   if (cartMenu && Object.keys(bought).length) { bought = {}; saveCart(); }
@@ -229,7 +231,7 @@ function renderMenu() {
     menu.cells.forEach(function (day) { day.forEach(function (c) { if (!c || !c.pinned || !BY_ID[c.id]) free++; }); });
     if (!free) { toast('Усі страви закріплені, перескладати нічого. Зніми 📌 з тих, які хочеш замінити.'); return; }
     if (menuIds().length && !confirm('Підібрати меню заново? Страви, які готуєш на кілька днів, лишаться.')) return;
-    generateMenu(); menuUi = { open: null, mode: null, q: '', msg: '' }; renderMenu();
+    generateMenu(); closeMenuPanel(); renderMenu();
   };
   $('goalGen').onclick = gen;
   // ціль і кількість людей зберігаються одразу; підсумки днів перераховуються, страви лишаються
@@ -265,7 +267,7 @@ function renderMenu() {
     if ((v = b.getAttribute('data-pick'))) {
       var pr = BY_ID[v];
       menu.cells[d][m] = pr.nutrition_per_serving && pr.nutrition_per_serving.kcal ? makeCell(pr, m, true) : { id: v, portion: 1, servings: menu.people, pinned: true };
-      menuUi = { open: null, mode: null, q: '', msg: '' }; saveMenu(); renderMenu(); return;
+      closeMenuPanel(); saveMenu(); renderMenu(); return;
     }
     if ((v = b.getAttribute('data-copy')) != null && !b.disabled) {
       var t = +v, src = menu.cells[d][m];

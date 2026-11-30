@@ -75,10 +75,10 @@ def entry_for(ing, mapping):
     return mapping.get(n)
 
 
-def to_grams(ing, entry, density=None, piece=None):
+def to_grams(ing, entry):
     """Вага інгредієнта за словником → (грами, None) або (None, причина).
 
-    density (г/мл) і piece (г/шт) — запасні значення з порцій USDA, якщо їх немає у словнику.
+    Густина (g_per_ml) і вага одиниці (grams_per) беруться тільки зі словника: `nutrition.py confirm` записує їх туди з порцій USDA.
     """
     qty, unit, name = ing["qty"], ing["unit"], norm(ing["name"])
     grams_per = entry.get("grams_per") or {}
@@ -92,12 +92,9 @@ def to_grams(ing, entry, density=None, piece=None):
         ml = qty * ML_PER[unit]
         if name in WATER_LIKE:
             return ml, None
-        density = entry.get("g_per_ml") or density
-        if density:
-            return ml * density, None
+        if entry.get("g_per_ml"):
+            return ml * entry["g_per_ml"], None
         return None, f"невідома густина для «{unit}»"
-    if unit == "шт" and piece:
-        return qty * piece, None
     return None, f"невідома вага одиниці «{unit}» (додай --per {unit}=<г> у confirm)"
 
 

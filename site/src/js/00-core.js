@@ -11,12 +11,9 @@ var CATEGORIES = SCHEMA.categories || [], SUBCATEGORIES = SCHEMA.subcategories |
 var CATEGORY_HINTS ={ 'основи': 'Тісто, креми й топінги: готуються окремо і йдуть в інші страви', 'заготовки': 'Консервація й маринади на запас' };
 // тег «хелзі» — рецепти, адаптовані дієтологом під корисне харчування; на сторінці це позначка Healthy
 var TAG_LABEL = { 'хелзі': '🌿 Healthy' };
-// КБЖУ на 100 г: повний розрахунок USDA; інакше дані автора книги з «Порад» (на порцію → на 100 г через вагу страви); інакше неповний розрахунок
-// КБЖВ на 100 г (nutrition_shown: розрахунок USDA, дані автора або неповний розрахунок) і дані автора книги рахує build.py
-function authorNut(r) { return r.author_nutrition || null; }
-function nut100(r) { return r.nutrition_shown || null; }
+// КБЖВ на 100 г (r.nutrition_shown: розрахунок USDA, дані автора або неповний розрахунок) і дані автора книги (r.author_nutrition) рахує build.py
 function nutCardHtml(r) {
-  var n = nut100(r); if (!n) return '';
+  var n = r.nutrition_shown; if (!n) return '';
   var mark = n.src === 'author-est' ? '≈ ' : '', star = n.src === 'partial' ? '*' : '';
   var f = function (v) { return v == null ? '—' : fmtNum(v); };
   return '<div class="meta nut-line" title="' + (n.src === 'calc' ? 'пораховано за USDA' : n.src === 'partial' ? 'пораховано не все' : 'за даними автора книги') + '">' +

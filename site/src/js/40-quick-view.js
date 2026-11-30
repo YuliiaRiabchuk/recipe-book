@@ -27,7 +27,7 @@ function quickHtml(r) {
   if (t.prep) bits.push('підготовка ' + fmtTime(t.prep));
   if (t.cook) bits.push('готування ' + fmtTime(t.cook));
   bits.push(r.form_cm > 0 ? 'форма ' + r.form_cm + ' см' : baseServ(r) + ' ' + plural(baseServ(r), 'порція', 'порції', 'порцій'));
-  var n = nut100(r);
+  var n = r.nutrition_shown;
   var kc = n ? (n.src === 'author-est' ? '≈ ' : '') + Math.round(n.kcal) + ' ккал на 100 г' + (n.src === 'partial' ? ' (неповне)' : n.src === 'calc' ? '' : ' (за автором)') : 'КБЖВ не пораховано';
   var steps = (r.steps || []).length;
   return (r.photo ? '<img class="qv-img" alt="" src="' + esc(r.photo) + '">' : '') +

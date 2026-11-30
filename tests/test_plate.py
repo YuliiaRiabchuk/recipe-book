@@ -12,7 +12,7 @@ CELL = lambda rid, portion=1: {"id": rid, "servings": 2, "pinned": True, "portio
 def open_menu(page, book, monday):
     cells = [[None, None, None] for _ in range(7)]
     cells[0] = monday
-    seed_storage(page, {"weekMenu": json.dumps({"start": "2026-11-23", "people": 2, "cells": cells, "fallback": 0, "short": 0})})
+    seed_storage(page, {"weekMenu": json.dumps({"start": "2026-11-23", "people": 2, "cells": cells, "short": 0})})
     page.goto(book.url + "#menu")
     page.locator("#sheet section.day").first.wait_for()
 

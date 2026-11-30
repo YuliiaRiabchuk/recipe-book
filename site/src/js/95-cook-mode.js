@@ -108,7 +108,7 @@ document.addEventListener('keydown', function (e) {
   if ($('sheet').classList.contains('open')) {
     // спершу закривається відкрита панель дій у меню, потім уся панель
     if (location.hash === '#menu' && menuUi.open) {
-      var key = menuUi.open; menuUi = { open: null, mode: null, q: '', msg: '' }; renderMenu();
+      var key = menuUi.open; closeMenuPanel(); renderMenu();
       var mm = $('sheet').querySelector('li[data-cell="' + key + '"] .mact'); if (mm) mm.focus();
       return;
     }

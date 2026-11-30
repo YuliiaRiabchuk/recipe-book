@@ -82,7 +82,7 @@ function renderSheet() {
   var r = current, factor = scaleFactor(r);
   var t = r.time || {};
   // КБЖВ лише на 100 г готової страви
-  var h = nut100(r) || {}, nutHtml = '', an = authorNut(r);
+  var h = r.nutrition_shown || {}, nutHtml = '', an = r.author_nutrition;
   if (h.kcal != null) {
     var chip = function (label, v) { return '<span class="kb"><b>' + (v == null ? '—' : fmtNum(v)) + '</b> ' + label + '</span>'; };
     nutHtml = '<div class="kbzhv"><span class="kb-label">КБЖУ на 100 г</span><span class="kb kb-kcal"><b>' + Math.round(h.kcal) + '</b> ккал</span>' +
