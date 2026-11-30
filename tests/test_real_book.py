@@ -292,6 +292,7 @@ def test_same_seed_gives_the_same_week(page, real_book, browser):
         return generate(target)
     first = week(page, 7)
     other = browser.new_page()
+    other.on("dialog", lambda d: d.accept())  # «Підібрати меню заново?»
     assert week(other, 7) == first
     assert week(other, 8) != first
     other.close()
