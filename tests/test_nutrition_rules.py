@@ -2,41 +2,15 @@
 інгредієнт без кількості, вода, яку зливають, хрумка випічка, олія в маринаді. Потребує даних USDA."""
 import pytest
 
-from conftest import add_nutrition_inputs, open_recipe, usda_available
+from conftest import NEEDS_USDA, add_nutrition_inputs, open_recipe, write_recipe
 
-pytestmark = [pytest.mark.usda,
-              pytest.mark.skipif(not usda_available(), reason="немає даних USDA: ні data/fdc_cache/usda, ні FDC_API_KEY у .env")]
-
-HEAD = """---
-id: {id}
-title: {title}
-source:
-  type: own
-  name: тестова книга
-  ref: ""
-category: {category}
-subcategory: {sub}
-tags: [{tags}]
-servings: 1
-time: {{ prep: 5, cook: {cook} }}
-ingredients:
-{ingredients}
-nutrition_per_serving: {{ kcal: null, protein: null, fat: null, carbs: null }}
-nutrition_status: немає
-status: спробувати
-rating: null
-added: 2026-11-01
----
-## Кроки
-1. Приготувати.
-"""
+pytestmark = NEEDS_USDA
 
 
 def kcal_per_100g(page, book, title, ingredients, category="основні", sub="крупа + білок", tags="", cook=20):
     """Додає рецепт, рахує КБЖВ конвеєром і повертає те, що показує сторінка: (ккал на 100 г, позначка «неповне» або None)."""
     rid = "test-" + str(abs(hash((title, tuple(ingredients)))))[:10]
-    lines = "\n".join(f'  - {{ name: {n}, qty: {"null" if q is None else q}, unit: {u or chr(34) * 2}, note: "{note}" }}' for n, q, u, note in ingredients)
-    (book.recipes / f"{rid}.md").write_text(HEAD.format(id=rid, title=title, category=category, sub=sub, tags=tags, cook=cook, ingredients=lines), encoding="utf-8")
+    write_recipe(book, rid, title, ingredients, category=category, sub=sub, tags=tags, cook=cook)
     res = book.run("nutrition", rid)
     assert res.returncode == 0, res.stdout + res.stderr
     book.build()

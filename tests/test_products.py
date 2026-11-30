@@ -3,44 +3,11 @@ import json
 
 from playwright.sync_api import expect
 
-from conftest import card
-
-RECIPE = """---
-id: {id}
-title: {title}
-source:
-  type: own
-  name: тестова книга
-  ref: ""
-category: салати
-subcategory: легкі овочеві й сирні
-tags: []
-servings: 2
-time: {{ prep: 10, cook: 0 }}
-ingredients:
-{ingredients}
-nutrition_per_serving: {{ kcal: null, protein: null, fat: null, carbs: null }}
-nutrition_status: немає
-status: спробувати
-rating: null
-added: 2026-11-01
----
-## Кроки
-1. Змішати все.
-"""
+from conftest import card, shop, write_recipe
 
 
 def add_recipe(book, rid, title, ingredients):
-    lines = "\n".join(f'  - {{ name: {n}, qty: {q}, unit: {u}, note: "" }}' for n, q, u in ingredients)
-    (book.recipes / f"{rid}.md").write_text(RECIPE.format(id=rid, title=title, ingredients=lines), encoding="utf-8")
-
-
-def shop(page):
-    """Список покупок: {назва рядка: кількість}."""
-    page.locator("#sheet ul.shop").wait_for()
-    rows = page.locator("#sheet ul.shop li:not(.shop-dept)").evaluate_all(
-        "els => els.map(e => [e.querySelector('.what').firstChild.textContent.trim(), e.querySelector('.q').textContent.trim()])")
-    return dict(rows)
+    write_recipe(book, rid, title, [(n, q, u, "") for n, q, u in ingredients], servings=2)
 
 
 def book_with_synonyms(book):

@@ -2,8 +2,7 @@
 нотатка з іншого пристрою, позначки «куплено», кнопка «Назад», пробіл у режимі «готую»."""
 from playwright.sync_api import expect
 
-from conftest import DOUBLE_TAP_MS, card, open_recipe
-from test_notes import FakeGitHub, connect_and_edit
+from conftest import DOUBLE_TAP_MS, FakeGitHub, card, connect_and_edit, open_recipe
 
 
 def test_last_step_of_a_stage_does_not_swallow_the_next_stage_heading(page, small_book):

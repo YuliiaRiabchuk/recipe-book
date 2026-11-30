@@ -7,15 +7,13 @@
 import json
 import os
 
-import pytest
 
-from conftest import FIXTURES, add_nutrition_inputs, open_recipe, usda_available
+from conftest import FIXTURES, NEEDS_USDA, add_nutrition_inputs, open_recipe
 
 EXPECTED = FIXTURES / "expected_nutrition.json"
 DISHES = ["sup-sochevychnyi", "kotlety-kuriachi", "zapikanka-syrna", "ohirky-marynovani", "kasha-hrechana", "salat-ovochevyi"]
 
-pytestmark = [pytest.mark.usda,
-              pytest.mark.skipif(not usda_available(), reason="немає даних USDA: ні data/fdc_cache/usda, ні FDC_API_KEY у .env")]
+pytestmark = NEEDS_USDA
 
 
 def shown_nutrition(page, book, recipe_id):

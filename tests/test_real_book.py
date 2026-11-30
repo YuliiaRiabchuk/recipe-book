@@ -4,7 +4,7 @@ import re
 import pytest
 from playwright.sync_api import expect
 
-from conftest import REPO, card
+from conftest import DOUBLE_TAP_MS, REPO, card
 
 TOTAL = len(list((REPO / "recipes").glob("*.md")))
 GOAL = {"kcal": 1500, "protein": 100, "fat": 50}  # ціль за замовчуванням на сторінці
@@ -161,7 +161,7 @@ def day_totals(text):
 def generate(page):
     page.locator("#goalGen").click()
     page.locator("#sheet section.day").first.wait_for()
-    page.wait_for_timeout(450)  # та сама кнопка не спрацьовує двічі за 400 мс
+    page.wait_for_timeout(DOUBLE_TAP_MS)
     return read_menu(page)
 
 

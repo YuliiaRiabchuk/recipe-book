@@ -2,63 +2,12 @@
 
 GitHub підмінено в браузері: запити до api.github.com перехоплюються, а «репозиторієм» служить тека тестової книги.
 """
-import base64
-import json
-import re
 
 from playwright.sync_api import expect
 
-from conftest import DOUBLE_TAP_MS, open_recipe
+from conftest import DOUBLE_TAP_MS, TOKEN, FakeGitHub, connect_and_edit, open_recipe
 
-TOKEN = "github_pat_TEST"
 RECIPE = "kasha-hrechana"
-
-
-class FakeGitHub:
-    """Contents API поверх теки книги: GET віддає файл або 404, PUT записує, DELETE видаляє."""
-
-    def __init__(self, page, book, write_statuses=(), read_status=None):
-        self.book, self.writes, self.auth = book, [], set()
-        self.write_statuses, self.read_status = list(write_statuses), read_status
-        page.route(re.compile(r"^https://api\.github\.com/"), self.handle)
-
-    def handle(self, route):
-        req = route.request
-        self.auth.add(req.headers.get("authorization"))
-        m = re.search(r"/repos/[^/]+/[^/]+(?:/contents/([^?]+))?(?:\?.*)?$", req.url)
-        path = m and m.group(1)
-        if not path:  # перевірка токена під час підключення
-            return self.reply(route, 200, {"permissions": {"push": True}})
-        file = self.book.root / path
-        if req.method == "GET":
-            if self.read_status:
-                return self.reply(route, self.read_status, {"message": "Bad credentials"})
-            if not file.exists():
-                return self.reply(route, 404, {"message": "Not Found"})
-            return self.reply(route, 200, {"sha": "sha-1", "content": base64.encodebytes(file.read_bytes()).decode()})
-        body = json.loads(req.post_data)
-        self.writes.append((req.method, path, body))
-        status = self.write_statuses.pop(0) if self.write_statuses else 200
-        if status == 200 and req.method == "PUT":
-            assert file.exists() == ("sha" in body), "sha передається тоді й лише тоді, коли файл уже є"
-            file.parent.mkdir(exist_ok=True)
-            file.write_bytes(base64.b64decode(body["content"]))
-        elif status == 200 and req.method == "DELETE":
-            file.unlink()
-        return self.reply(route, status, {})
-
-    @staticmethod
-    def reply(route, status, data):
-        route.fulfill(status=status, content_type="application/json", body=json.dumps(data),
-                      headers={"access-control-allow-origin": "*"})
-
-
-def connect_and_edit(page):
-    """Перша нотатка на пристрої: сторінка просить токен GitHub і відкриває редактор."""
-    page.locator("#notesEdit").click()
-    page.locator("#ghTokenIn").fill(TOKEN)
-    page.locator("#ghConnect").click()
-    page.locator("#notesText").wait_for()
 
 
 def sheet_without_notes(page):

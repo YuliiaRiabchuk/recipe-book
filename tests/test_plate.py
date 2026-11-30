@@ -4,7 +4,7 @@ import json
 
 from playwright.sync_api import expect
 
-from test_storage import seed_storage
+from conftest import seed_storage
 
 CELL = lambda rid, portion=1: {"id": rid, "servings": 2, "pinned": True, "portion": portion}
 

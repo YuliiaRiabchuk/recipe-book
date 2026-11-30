@@ -4,22 +4,9 @@ import json
 import pytest
 from playwright.sync_api import expect
 
-from conftest import FIXTURES, card, open_recipe
+from conftest import FIXTURES, card, open_recipe, seed_storage, shop_row
 
 SNAPSHOTS = sorted((FIXTURES / "storage").glob("*.json"))
-
-
-def seed_storage(page, values):
-    """Кладе значення в localStorage до першого скрипта сторінки, один раз (перезавантаження їх не перезаписує)."""
-    page.add_init_script("""(values => {
-        if (sessionStorage.getItem('__seeded')) return;
-        sessionStorage.setItem('__seeded', '1');
-        for (const [k, v] of Object.entries(values)) localStorage.setItem(k, v);
-    })(%s)""" % json.dumps(values))
-
-
-def shop_row(page, name):
-    return page.locator("#sheet ul.shop li:not(.shop-dept)").filter(has=page.locator(".what", has_text=name))
 
 
 # ---------- перезавантаження ----------

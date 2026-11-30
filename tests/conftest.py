@@ -3,10 +3,13 @@
 Тести не читають проміжних файлів конвеєра (data/*.json, DATA-блок, поля frontmatter, які пише nutrition.py).
 Єдине, що вони знають про конвеєр, — команди в PIPELINE нижче. Після рефакторингу конвеєра міняється лише цей блок.
 """
+import base64
 import functools
 import itertools
+import json
 import http.server
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -23,7 +26,6 @@ PIPELINE = {
     "build": [sys.executable, str(REPO / "scripts" / "build.py")],
     "nutrition": [sys.executable, str(REPO / "scripts" / "nutrition.py")],
 }
-PAGE = "site/index.html"  # сторінка відносно кореня книги
 # сторінка ігнорує повторний дотик до тієї самої кнопки протягом 400 мс; тест чекає трохи довше
 DOUBLE_TAP_MS = 450
 
@@ -52,8 +54,6 @@ class Book:
         assert res.returncode == 0, f"конвеєр не зібрав сторінку:\n{res.stdout}\n{res.stderr}"
         return res
 
-    def page_bytes(self):
-        return (self.root / PAGE).read_bytes()
 
 
 def make_book(root, base_url, recipes, guides):
@@ -181,3 +181,112 @@ def ingredient(page, name, scope="#ingList"):
     """Кількість навпроти інгредієнта у відкритому рецепті."""
     row = page.locator(f"{scope} li").filter(has=page.locator("span:not(.q)", has_text=name)).first
     return row.locator(".q").inner_text().strip()
+
+
+# ---------- спільні помічники тестів ----------
+
+NEEDS_USDA = [pytest.mark.usda,
+              pytest.mark.skipif(not usda_available(), reason="немає даних USDA: ні data/fdc_cache/usda, ні FDC_API_KEY у .env")]
+
+RECIPE_TEMPLATE = """---
+id: {id}
+title: {title}
+source:
+  type: own
+  name: тестова книга
+  ref: ""
+category: {category}
+{subcategory}tags: [{tags}]
+servings: {servings}
+time: {{ prep: 5, cook: {cook} }}
+ingredients:
+{ingredients}
+nutrition_per_serving: {{ kcal: null, protein: null, fat: null, carbs: null }}
+nutrition_status: немає
+status: спробувати
+rating: null
+added: 2026-11-01
+---
+## Кроки
+1. Приготувати.
+"""
+
+
+def write_recipe(book, rid, title, ingredients, category="салати", sub="легкі овочеві й сирні", tags="", cook=0, servings=1):
+    """Кладе в книгу новий рецепт. ingredients: [(назва, кількість або None, одиниця, примітка)]."""
+    lines = "\n".join(f'  - {{ name: {n}, qty: {"null" if q is None else q}, unit: {u or chr(34) * 2}, note: "{note}" }}'
+                      for n, q, u, note in ingredients)
+    (book.recipes / f"{rid}.md").write_text(RECIPE_TEMPLATE.format(
+        id=rid, title=title, category=category, subcategory=f"subcategory: {sub}\n" if sub else "", tags=tags,
+        servings=servings, cook=cook, ingredients=lines), encoding="utf-8")
+
+
+def seed_storage(page, values):
+    """Кладе значення в localStorage до першого скрипта сторінки, один раз (перезавантаження їх не перезаписує)."""
+    page.add_init_script("""(values => {
+        if (sessionStorage.getItem('__seeded')) return;
+        sessionStorage.setItem('__seeded', '1');
+        for (const [k, v] of Object.entries(values)) localStorage.setItem(k, v);
+    })(%s)""" % json.dumps(values))
+
+
+def shop_row(page, name):
+    return page.locator("#sheet ul.shop li:not(.shop-dept)").filter(has=page.locator(".what", has_text=name))
+
+
+TOKEN = "github_pat_TEST"
+
+
+class FakeGitHub:
+    """Contents API поверх теки книги: GET віддає файл або 404, PUT записує, DELETE видаляє."""
+
+    def __init__(self, page, book, write_statuses=(), read_status=None):
+        self.book, self.writes, self.auth = book, [], set()
+        self.write_statuses, self.read_status = list(write_statuses), read_status
+        page.route(re.compile(r"^https://api\.github\.com/"), self.handle)
+
+    def handle(self, route):
+        req = route.request
+        self.auth.add(req.headers.get("authorization"))
+        m = re.search(r"/repos/[^/]+/[^/]+(?:/contents/([^?]+))?(?:\?.*)?$", req.url)
+        path = m and m.group(1)
+        if not path:  # перевірка токена під час підключення
+            return self.reply(route, 200, {"permissions": {"push": True}})
+        file = self.book.root / path
+        if req.method == "GET":
+            if self.read_status:
+                return self.reply(route, self.read_status, {"message": "Bad credentials"})
+            if not file.exists():
+                return self.reply(route, 404, {"message": "Not Found"})
+            return self.reply(route, 200, {"sha": "sha-1", "content": base64.encodebytes(file.read_bytes()).decode()})
+        body = json.loads(req.post_data)
+        self.writes.append((req.method, path, body))
+        status = self.write_statuses.pop(0) if self.write_statuses else 200
+        if status == 200 and req.method == "PUT":
+            assert file.exists() == ("sha" in body), "sha передається тоді й лише тоді, коли файл уже є"
+            file.parent.mkdir(exist_ok=True)
+            file.write_bytes(base64.b64decode(body["content"]))
+        elif status == 200 and req.method == "DELETE":
+            file.unlink()
+        return self.reply(route, status, {})
+
+    @staticmethod
+    def reply(route, status, data):
+        route.fulfill(status=status, content_type="application/json", body=json.dumps(data),
+                      headers={"access-control-allow-origin": "*"})
+
+
+def connect_and_edit(page):
+    """Перша нотатка на пристрої: сторінка просить токен GitHub і відкриває редактор."""
+    page.locator("#notesEdit").click()
+    page.locator("#ghTokenIn").fill(TOKEN)
+    page.locator("#ghConnect").click()
+    page.locator("#notesText").wait_for()
+
+
+def shop(page):
+    """Список покупок: {назва рядка: кількість}."""
+    page.locator("#sheet ul.shop").wait_for()
+    rows = page.locator("#sheet ul.shop li:not(.shop-dept)").evaluate_all(
+        "els => els.map(e => [e.querySelector('.what').firstChild.textContent.trim(), e.querySelector('.q').textContent.trim()])")
+    return dict(rows)
