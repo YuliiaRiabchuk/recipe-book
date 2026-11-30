@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 646, protein: 51.5, fat: 27.6, carbs: 59.2 }
 nutrition_per_100g: { kcal: 93, protein: 7.4, fat: 4.0, carbs: 8.6 }
 cooked_g_est: 691
 nutrition_status: повний
+author_nutrition: { kcal: 624, protein: 39, fat: 25, carbs: 62, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 6. Додай йогуртовий соус поза вогнем, перемішай. Зверху зелена цибуля або кінза.
 ## Поради
 - Розділ книги: Wok-обіди.
-- За даними автора: 624 ккал на порцію, Б/Ж/В 39/25/62 г.
-## Мої нотатки

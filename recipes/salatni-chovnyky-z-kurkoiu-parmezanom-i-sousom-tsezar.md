@@ -26,10 +26,11 @@ ingredients:
   - { name: часник, qty: 1, unit: г, note: "для соусу" }
   - { name: анчоуси, qty: 5, unit: г, note: "для соусу" }
 photo: img/salatni-chovnyky-z-kurkoiu-parmezanom-i-sousom-tsezar.jpg
-nutrition_per_serving: { kcal: 321, protein: 36.9, fat: 14.2, carbs: 11.4 }
-nutrition_per_100g: { kcal: 105, protein: 12.1, fat: 4.6, carbs: 3.7 }
+nutrition_per_serving: { kcal: 310, protein: 37.3, fat: 12.8, carbs: 11.4 }
+nutrition_per_100g: { kcal: 102, protein: 12.2, fat: 4.2, carbs: 3.7 }
 cooked_g_est: 305
 nutrition_status: повний
+author_nutrition: { kcal: 294, protein: 36, fat: 28, carbs: 9, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,5 +41,3 @@ added: 2026-11-15
 3. Листя салату розклади у формі човників, наповни куркою та половинками томатів. Полий соусом і посип пармезаном.
 ## Поради
 - Розділ книги: Тости, роли та мінісендвічі.
-- За даними автора: 294 ккал на порцію, Б/Ж/В 36/28/9 г.
-## Мої нотатки

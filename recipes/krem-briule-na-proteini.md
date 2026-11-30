@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 196, protein: 29.3, fat: 4.2, carbs: 11.4 }
 nutrition_per_100g: { kcal: 85, protein: 12.7, fat: 1.8, carbs: 4.9 }
 cooked_g_est: 231
 nutrition_status: повний
+author_nutrition: { kcal: 202, protein: 27.7, fat: 6.2, carbs: 11.7, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,5 +34,3 @@ added: 2026-11-15
 4. Перед подачею посип какао.
 ## Поради
 - Розділ книги: Десерти з протеїном.
-- За даними автора: 202 ккал на порцію, Б/Ж/В 27.7/6.2/11.7 г.
-## Мої нотатки

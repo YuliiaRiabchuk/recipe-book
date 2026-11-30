@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 176, protein: 3.7, fat: 9.3, carbs: 23.3 }
 nutrition_per_100g: { kcal: 407, protein: 8.4, fat: 21.4, carbs: 53.9 }
 cooked_g_est: 260
 nutrition_status: повний
+author_nutrition: { kcal: 176, protein: 3.2, fat: 7.1, carbs: 19.1, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 5. Охолоджуй 1 год, наріж на 6 батончиків.
 ## Поради
 - Розділ книги: Raw батончики.
-- За даними автора: 176 ккал на порцію, Б/Ж/В 3.2/7.1/19.1 г.
-## Мої нотатки

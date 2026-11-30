@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 651, protein: 53.5, fat: 22.5, carbs: 67.7 }
 nutrition_per_100g: { kcal: 108, protein: 8.8, fat: 3.7, carbs: 11.2 }
 cooked_g_est: 605
 nutrition_status: повний
+author_nutrition: { kcal: 708, protein: 52, fat: 25, carbs: 70, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 - Розділ книги: Повноцінна тарілка: крупа + білок.
 - Подача: гречка з м’ясом і грибами, зверху петрушка.
 - Для ніжнішого результату наріж м’ясо тонше, а не кубиками.
-- За даними автора: 708 ккал на порцію, Б/Ж/В 52/25/70 г.
-## Мої нотатки

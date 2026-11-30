@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 322, protein: 39.7, fat: 14.5, carbs: 14.4 }
 nutrition_per_100g: { kcal: 39, protein: 4.9, fat: 1.8, carbs: 1.8 }
 cooked_g_est: 818
 nutrition_status: повний
+author_nutrition: { kcal: 369, protein: 44, fat: 12, carbs: 22, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Супи та рагу.
 - Лимон/лайм клади тільки після вимкнення: смак свіжий, не «варений».
-- За даними автора: 369 ккал на порцію, Б/Ж/В 44/12/22 г.
-## Мої нотатки

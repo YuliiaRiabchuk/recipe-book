@@ -19,10 +19,12 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: перець, qty: null, unit: "", note: "за смаком" }
 photo: img/syrnyi-boul-z-indychkoiu-ta-ovochamy.jpg
-nutrition_per_serving: { kcal: 442, protein: 55.0, fat: 16.7, carbs: 17.8 }
-nutrition_per_100g: { kcal: 72, protein: 8.9, fat: 2.7, carbs: 2.9 }
+nutrition_per_serving: { kcal: 487, protein: 64.4, fat: 17.3, carbs: 17.9 }
+nutrition_per_100g: { kcal: 79, protein: 10.5, fat: 2.8, carbs: 2.9 }
 cooked_g_est: 615
 nutrition_status: повний
+author_nutrition: { kcal: 529, protein: 63, fat: 20, carbs: 16, per: порція }
+nutrition_notes: ["філе індички: вага готового продукту, пораховано як 160 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +38,3 @@ added: 2026-11-15
 - Розділ книги: Поживні сніданки.
 - Сир перемішуй лише кілька разів ложкою, так він збереже структуру.
 - Варіація: замість індички — курка.
-- За даними автора: 529 ккал на порцію, Б/Ж/В 63/20/16 г.
-## Мої нотатки

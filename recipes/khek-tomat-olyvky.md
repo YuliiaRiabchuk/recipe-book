@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 372, protein: 39.7, fat: 16.6, carbs: 17.2 }
 nutrition_per_100g: { kcal: 68, protein: 7.3, fat: 3.0, carbs: 3.2 }
 cooked_g_est: 545
 nutrition_status: повний
+author_nutrition: { kcal: 380, protein: 39, fat: 15, carbs: 23, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 5. За 1–2 хв до кінця додай оливки, вимкни вогонь, додай лимон і зелень.
 ## Поради
 - Не кип’ятіть сильно: хек розпадається й стає сухішим.
-- За даними автора: 380 ккал на порцію, Б/Ж/В 39/15/23 г.
-## Мої нотатки

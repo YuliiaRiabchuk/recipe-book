@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 396, protein: 20.0, fat: 28.2, carbs: 19.0 }
 nutrition_per_100g: { kcal: 139, protein: 7.0, fat: 9.9, carbs: 6.7 }
 cooked_g_est: 285
 nutrition_status: повний
+author_nutrition: { kcal: 512, protein: 23, fat: 36, carbs: 23, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,5 +35,3 @@ added: 2026-11-15
 3. Змішай оливкову олію з лимонним соком, збризни шпажки, додай бальзамічний крем і чорний перець.
 ## Поради
 - Розділ книги: Перекуси на шпажках.
-- За даними автора: 512 ккал на порцію, Б/Ж/В 23/36/23 г.
-## Мої нотатки

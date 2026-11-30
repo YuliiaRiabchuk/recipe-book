@@ -24,10 +24,12 @@ ingredients:
   - { name: рисовий оцет, qty: 5, unit: г, note: "" }
   - { name: кунжут, qty: 1, unit: г, note: "" }
 photo: img/iaponskyi-onigirazu-z-lososem-ta-omletom.jpg
-nutrition_per_serving: { kcal: 553, protein: 23.4, fat: 12.9, carbs: 84.2 }
-nutrition_per_100g: { kcal: 116, protein: 4.9, fat: 2.7, carbs: 17.7 }
-cooked_g_est: 476
+nutrition_per_serving: { kcal: 341, protein: 19.3, fat: 12.6, carbs: 37.9 }
+nutrition_per_100g: { kcal: 109, protein: 6.1, fat: 4.0, carbs: 12.1 }
+cooked_g_est: 314
 nutrition_status: повний
+author_nutrition: { kcal: 350, protein: 21, fat: 13, carbs: 39, per: порція }
+nutrition_notes: ["рис: вага готового продукту, пораховано як 32 г сухого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +44,3 @@ added: 2026-11-15
 7. Загорни кути норі до центру, щільно обгорни плівкою та залиш на 5 хв. Розріж навпіл гострим ножем і подавай одразу.
 ## Поради
 - Час 25 хв розрахований із готовим рисом.
-- За даними автора: 350 ккал на порцію, Б/Ж/В 21/13/39 г.
-## Мої нотатки

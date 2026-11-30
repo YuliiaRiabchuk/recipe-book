@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 9, protein: 0.3, fat: 0.0, carbs: 2.1 }
 nutrition_per_100g: { kcal: 31, protein: 1.0, fat: 0.1, carbs: 7.4 }
 cooked_g_est: 449
 nutrition_status: повний
+author_nutrition: { kcal: 9, protein: 0.3, fat: 0, carbs: 2.1, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,5 +35,3 @@ added: 2026-11-15
 6. Залиш при кімнатній температурі на 6–8 год до застигання.
 ## Поради
 - Розділ книги: Десерти з підсолоджувачем.
-- За даними автора: 9 ккал на порцію, Б/Ж/В 0.3/0/2.1 г.
-## Мої нотатки

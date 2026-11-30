@@ -24,10 +24,12 @@ ingredients:
   - { name: сіль, qty: 1, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/bilkovi-takos-z-indychkoiu.jpg
-nutrition_per_serving: { kcal: 602, protein: 42.4, fat: 27.7, carbs: 48.4 }
-nutrition_per_100g: { kcal: 135, protein: 9.6, fat: 6.2, carbs: 10.9 }
-cooked_g_est: 444
+nutrition_per_serving: { kcal: 620, protein: 49.2, fat: 26.5, carbs: 48.4 }
+nutrition_per_100g: { kcal: 134, protein: 10.6, fat: 5.7, carbs: 10.4 }
+cooked_g_est: 464
 nutrition_status: повний
+author_nutrition: { kcal: 570, protein: 38, fat: 27, carbs: 49, per: порція }
+nutrition_notes: ["філе індички: вага готового продукту, пораховано як 107 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +43,3 @@ added: 2026-11-15
 6. Подавай одразу.
 ## Поради
 - Прогрівай тортильї безпосередньо перед наповненням: так вони м’якші й ароматніші.
-- За даними автора: 570 ккал на порцію, Б/Ж/В 38/27/49 г.
-## Мої нотатки

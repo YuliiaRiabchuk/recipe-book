@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 619, protein: 59.8, fat: 23.7, carbs: 45.6 }
 nutrition_per_100g: { kcal: 104, protein: 10.0, fat: 4.0, carbs: 7.6 }
 cooked_g_est: 597
 nutrition_status: повний
+author_nutrition: { kcal: 694, protein: 58, fat: 33, carbs: 45, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 6. Влий соус і прогрій 20–40 с, зніми з вогню та всип зелену цибулю або петрушку.
 ## Поради
 - Розділ книги: Wok-обіди.
-- За даними автора: 694 ккал на порцію, Б/Ж/В 58/33/45 г.
-## Мої нотатки

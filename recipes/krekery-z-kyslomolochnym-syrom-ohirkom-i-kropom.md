@@ -21,10 +21,11 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/krekery-z-kyslomolochnym-syrom-ohirkom-i-kropom.jpg
-nutrition_per_serving: { kcal: 214, protein: 15.5, fat: 5.0, carbs: 28.4 }
-nutrition_per_100g: { kcal: 91, protein: 6.6, fat: 2.1, carbs: 12.1 }
+nutrition_per_serving: { kcal: 235, protein: 16.5, fat: 8.4, carbs: 25.2 }
+nutrition_per_100g: { kcal: 100, protein: 7.0, fat: 3.6, carbs: 10.7 }
 cooked_g_est: 235
 nutrition_status: повний
+author_nutrition: { kcal: 246, protein: 19, fat: 9, carbs: 24, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +38,3 @@ added: 2026-11-15
 5. Додай огірок і подавай одразу.
 ## Поради
 - Розділ книги: Хрумкі перекуси на крекерах.
-- За даними автора: 246 ккал на порцію, Б/Ж/В 19/9/24 г.
-## Мої нотатки

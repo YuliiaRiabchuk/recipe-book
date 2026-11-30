@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 463, protein: 54.3, fat: 20.4, carbs: 16.7 }
 nutrition_per_100g: { kcal: 90, protein: 10.5, fat: 3.9, carbs: 3.2 }
 cooked_g_est: 516
 nutrition_status: повний
+author_nutrition: { kcal: 462, protein: 55, fat: 21, carbs: 16, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 - Розділ книги: Білкові вечері з птиці.
 - Подача: посип пармезаном і петрушкою.
 - P.S. Пармезан дає смак умамі, 10 г достатньо, більше не треба.
-- За даними автора: 462 ккал на порцію, Б/Ж/В 55/21/16 г.
-## Мої нотатки

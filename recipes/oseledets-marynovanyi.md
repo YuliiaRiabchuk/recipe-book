@@ -22,11 +22,12 @@ ingredients:
   - { name: гвоздика, qty: null, unit: "", note: "за бажанням; також калина, горобина, червоний перець" }
   - { name: олія соняшникова, qty: 50, unit: мл, note: "рафінована" }
 photo: img/oseledets-marynovanyi.jpg
-nutrition_per_serving: { kcal: 1152, protein: 109.6, fat: 65.9, carbs: 23.6 }
-nutrition_per_100g: { kcal: 103, protein: 9.8, fat: 5.9, carbs: 2.1 }
-cooked_g_est: 1115
+nutrition_per_serving: { kcal: 1457, protein: 109.6, fat: 100.4, carbs: 23.6 }
+nutrition_per_100g: { kcal: 127, protein: 9.5, fat: 8.7, carbs: 2.1 }
+cooked_g_est: 1150
 nutrition_status: повний
-nutrition_notes: ["олія соняшникова: у розсолі, враховано 25 %", "цукор: у розсолі, враховано 25 %"]
+author_nutrition: { kcal: 160, protein: 14, fat: 11, carbs: 2, per: 100г }
+nutrition_notes: ["цукор: у розсолі, враховано 25 %"]
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -40,5 +41,4 @@ added: 2026-10-16
 6. Залий охолодженим маринадом, зверху додай олію.
 7. Накрий кришкою або плівкою й залиш у холодильнику на 24 години.
 ## Поради
-- За даними автора: 160 ккал на 100 г філе без маринаду, Б/Ж/В 14/11/2 г. Вага страви 590 г.
-## Мої нотатки
+- Дані автора — на 100 г філе без маринаду. Вага страви 590 г.

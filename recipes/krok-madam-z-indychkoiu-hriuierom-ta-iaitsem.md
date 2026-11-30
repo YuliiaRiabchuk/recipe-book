@@ -21,10 +21,12 @@ ingredients:
   - { name: шпинат, qty: 40, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "до смаку" }
 photo: img/krok-madam-z-indychkoiu-hriuierom-ta-iaitsem.jpg
-nutrition_per_serving: { kcal: 646, protein: 53.0, fat: 27.1, carbs: 46.6 }
-nutrition_per_100g: { kcal: 197, protein: 16.2, fat: 8.3, carbs: 14.2 }
-cooked_g_est: 328
+nutrition_per_serving: { kcal: 666, protein: 59.7, fat: 26.3, carbs: 46.6 }
+nutrition_per_100g: { kcal: 191, protein: 17.2, fat: 7.5, carbs: 13.4 }
+cooked_g_est: 348
 nutrition_status: повний
+author_nutrition: { kcal: 620, protein: 49, fat: 28, carbs: 47, per: порція }
+nutrition_notes: ["філе індички: вага готового продукту, пораховано як 107 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,5 +42,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Сендвічі й бутерброди.
 - P.S.: спочатку запеки сендвіч, а потім додай підсмажене яйце, так жовток лишиться м'яким, а хліб хрустким.
-- За даними автора: 620 ккал на порцію, Б/Ж/В 49/28/47 г.
-## Мої нотатки

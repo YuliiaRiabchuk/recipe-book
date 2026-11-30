@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 632, protein: 25.9, fat: 26.3, carbs: 80.7 }
 nutrition_per_100g: { kcal: 121, protein: 5.0, fat: 5.0, carbs: 15.5 }
 cooked_g_est: 521
 nutrition_status: повний
+author_nutrition: { kcal: 638, protein: 27, fat: 28, carbs: 79, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 5. Посип петрушкою та легкою щіпкою копченої паприки. Подавай теплим.
 ## Поради
 - Розділ книги: Бобові та зернові як основа.
-- За даними автора: 638 ккал на порцію, Б/Ж/В 27/28/79 г.
-## Мої нотатки

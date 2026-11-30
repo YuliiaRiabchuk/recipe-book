@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 473, protein: 37.7, fat: 21.7, carbs: 32.1 }
 nutrition_per_100g: { kcal: 121, protein: 9.7, fat: 5.6, carbs: 8.2 }
 cooked_g_est: 390
 nutrition_status: повний
+author_nutrition: { kcal: 620, protein: 27, fat: 30, carbs: 64, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,5 +40,3 @@ added: 2026-11-15
 - Розділ книги: Сніданки з яєць.
 - Знімай скрембл з вогню, коли він ще трохи м'який: він дійде від тепла сковороди.
 - Варіація: молоко можна замінити водою.
-- За даними автора: 620 ккал на порцію, Б/Ж/В 27/30/64 г.
-## Мої нотатки

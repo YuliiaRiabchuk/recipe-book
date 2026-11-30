@@ -20,10 +20,12 @@ ingredients:
   - { name: лимонний сік, qty: 0.5, unit: ч.л., note: "за бажанням, для авокадо" }
   - { name: свіжа зелень, qty: 5, unit: г, note: "петрушка або кріп, за бажанням" }
 photo: img/boul-z-hrechkoiu-iaitsem-i-avokado.jpg
-nutrition_per_serving: { kcal: 757, protein: 25.5, fat: 24.9, carbs: 119.7 }
-nutrition_per_100g: { kcal: 129, protein: 4.3, fat: 4.2, carbs: 20.4 }
-cooked_g_est: 588
+nutrition_per_serving: { kcal: 411, protein: 13.8, fat: 22.2, carbs: 44.7 }
+nutrition_per_100g: { kcal: 143, protein: 4.8, fat: 7.7, carbs: 15.5 }
+cooked_g_est: 288
 nutrition_status: повний
+author_nutrition: { kcal: 411, protein: 12, fat: 26, carbs: 37, per: порція }
+nutrition_notes: ["гречка: вага готового продукту, пораховано як 50 г сухого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +39,3 @@ added: 2026-11-15
 6. Подавай теплим.
 ## Поради
 - Розділ книги: Здорові сніданкові тарілки.
-- За даними автора: 411 ккал на порцію, Б/Ж/В 12/26/37 г.
-## Мої нотатки

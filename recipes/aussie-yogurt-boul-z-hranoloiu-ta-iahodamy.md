@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 572, protein: 30.2, fat: 28.2, carbs: 53.5 }
 nutrition_per_100g: { kcal: 129, protein: 6.8, fat: 6.4, carbs: 12.1 }
 cooked_g_est: 443
 nutrition_status: повний
+author_nutrition: { kcal: 624, protein: 18, fat: 36, carbs: 57, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,5 +34,3 @@ added: 2026-11-15
 5. Додай арахісову пасту тонкою цівкою або маленькими крапками.
 ## Поради
 - Розділ книги: Сніданки країн світу.
-- За даними автора: 624 ккал на порцію, Б/Ж/В 18/36/57 г.
-## Мої нотатки

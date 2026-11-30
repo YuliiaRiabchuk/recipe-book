@@ -19,10 +19,11 @@ ingredients:
   - { name: лимонний сік, qty: 4, unit: г, note: "" }
   - { name: кориця, qty: 0.3, unit: г, note: "" }
 photo: img/zhytni-krispy-z-kyslomolochnym-syrom-hrusheiu-ta-horikhamy.jpg
-nutrition_per_serving: { kcal: 292, protein: 13.2, fat: 7.3, carbs: 46.7 }
-nutrition_per_100g: { kcal: 125, protein: 5.7, fat: 3.1, carbs: 20.1 }
+nutrition_per_serving: { kcal: 315, protein: 13.9, fat: 10.9, carbs: 43.8 }
+nutrition_per_100g: { kcal: 135, protein: 6.0, fat: 4.7, carbs: 18.8 }
 cooked_g_est: 233
 nutrition_status: повний
+author_nutrition: { kcal: 316, protein: 17, fat: 11, carbs: 39, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,5 +34,3 @@ added: 2026-11-15
 3. Виклади на кріспи сир і грушу, додай мед, корицю та подрібнені горіхи.
 ## Поради
 - Розділ книги: Крекери, хлібці та хрусткі основи.
-- За даними автора: 316 ккал на порцію, Б/Ж/В 17/11/39 г.
-## Мої нотатки

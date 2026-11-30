@@ -22,10 +22,12 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/krekery-z-sochevychnym-pashtetom-i-hrybamy.jpg
-nutrition_per_serving: { kcal: 512, protein: 30.1, fat: 5.9, carbs: 89.5 }
-nutrition_per_100g: { kcal: 218, protein: 12.8, fat: 2.5, carbs: 38.1 }
+nutrition_per_serving: { kcal: 301, protein: 15.3, fat: 5.2, carbs: 51.5 }
+nutrition_per_100g: { kcal: 128, protein: 6.5, fat: 2.2, carbs: 21.9 }
 cooked_g_est: 235
 nutrition_status: повний
+author_nutrition: { kcal: 259, protein: 15, fat: 8, carbs: 36, per: порція }
+nutrition_notes: ["сочевиця: вага готового продукту, пораховано як 40 г сухого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +40,3 @@ added: 2026-11-15
 5. Зверху виклади решту грибів і подавай теплими або охолодженими.
 ## Поради
 - Розділ книги: Хрумкі перекуси на крекерах.
-- За даними автора: 259 ккал на порцію, Б/Ж/В 15/8/36 г.
-## Мої нотатки

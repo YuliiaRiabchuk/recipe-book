@@ -27,6 +27,7 @@ photo: img/holubtsi-v-khelzi-styli.jpg
 nutrition_per_serving: { kcal: 735, protein: 81.8, fat: 20.0, carbs: 63.9 }
 nutrition_per_100g: { kcal: 82, protein: 9.1, fat: 2.2, carbs: 7.1 }
 nutrition_status: повний
+author_nutrition: { kcal: 93, protein: 12, fat: 2, carbs: 6, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -39,5 +40,4 @@ added: 2026-10-16
 5. У сотейнику розведи томатну пасту водою, додай спеції. Виклади голубці й тушкуй 30 хвилин.
 6. Перед подачею полий грецьким йогуртом і прикрась зеленню.
 ## Поради
-- За даними автора: 93 ккал на 100 г, Б/Ж/В 12/2/6 г. Вага страви 900 г.
-## Мої нотатки
+- Вага страви 900 г.

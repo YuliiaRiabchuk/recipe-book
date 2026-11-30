@@ -35,9 +35,9 @@ form_cm: 20
 videos:
   - { title: "Відео рецепта в Instagram", url: "https://www.instagram.com/p/DdvkPfgsfcW/" }
 related: [hrybna-iushka]
-nutrition_per_serving: { kcal: 276, protein: 8.5, fat: 17.3, carbs: 24.4 }
-nutrition_per_100g: { kcal: 124, protein: 3.8, fat: 7.7, carbs: 10.9 }
-cooked_g_est: 1785
+nutrition_per_serving: { kcal: 342, protein: 8.5, fat: 25.0, carbs: 23.8 }
+nutrition_per_100g: { kcal: 149, protein: 3.7, fat: 10.9, carbs: 10.3 }
+cooked_g_est: 1839
 nutrition_status: повний
 status: спробувати
 rating: null
@@ -66,4 +66,3 @@ added: 2026-10-25
 - Дикорослі гриби бери лише ті, які безпомилково визначаєш як їстівні; сумнівні краще лишити в лісі.
 - Сир у заливку: в описі він є серед інгредієнтів заливки, але в кроках не згаданий. Найлогічніше — натерти й вмішати в заливку або посипати зверху перед випіканням.
 - Порції: авторка не вказала, 8 шматків — оцінка для форми 20–22 см.
-## Мої нотатки

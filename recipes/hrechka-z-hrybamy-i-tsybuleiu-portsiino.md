@@ -16,10 +16,12 @@ ingredients:
   - { name: цибуля, qty: 0.5, unit: шт, note: "" }
   - { name: олія, qty: 5, unit: мл, note: "" }
 photo: img/hrechka-z-hrybamy-i-tsybuleiu-portsiino.jpg
-nutrition_per_serving: { kcal: 604, protein: 21.3, fat: 9.1, carbs: 120.8 }
-nutrition_per_100g: { kcal: 103, protein: 3.6, fat: 1.5, carbs: 20.6 }
-cooked_g_est: 586
+nutrition_per_serving: { kcal: 258, protein: 9.6, fat: 6.4, carbs: 45.9 }
+nutrition_per_100g: { kcal: 90, protein: 3.3, fat: 2.2, carbs: 16.0 }
+cooked_g_est: 286
 nutrition_status: повний
+author_nutrition: { kcal: 221, protein: 9, fat: 6, carbs: 38, per: порція }
+nutrition_notes: ["гречка: вага готового продукту, пораховано як 50 г сухого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +34,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Гречка та зернові.
 - Час 15 хв без варіння гречки: гречка має бути вже готова.
-- За даними автора: 221 ккал на порцію, Б/Ж/В 9/6/38 г.
-## Мої нотатки

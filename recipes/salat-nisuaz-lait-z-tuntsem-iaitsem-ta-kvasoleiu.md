@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 543, protein: 54.5, fat: 22.2, carbs: 34.9 }
 nutrition_per_100g: { kcal: 78, protein: 7.8, fat: 3.2, carbs: 5.0 }
 cooked_g_est: 695
 nutrition_status: повний
+author_nutrition: { kcal: 605, protein: 66, fat: 23, carbs: 35, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 5. Збери салат: листя, овочі, квасоля, тунець шматочками. Розклади яйця зверху, полий заправкою й подавай.
 ## Поради
 - Розділ книги: Середземноморські та «кафешні».
-- За даними автора: 605 ккал на порцію, Б/Ж/В 66/23/35 г.
-## Мої нотатки

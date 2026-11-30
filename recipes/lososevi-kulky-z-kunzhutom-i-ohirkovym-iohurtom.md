@@ -25,10 +25,11 @@ ingredients:
   - { name: кріп, qty: 4, unit: г, note: "для соусу" }
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
 photo: img/lososevi-kulky-z-kunzhutom-i-ohirkovym-iohurtom.jpg
-nutrition_per_serving: { kcal: 426, protein: 36.1, fat: 23.9, carbs: 16.1 }
-nutrition_per_100g: { kcal: 167, protein: 14.1, fat: 9.3, carbs: 6.3 }
+nutrition_per_serving: { kcal: 412, protein: 36.6, fat: 22.1, carbs: 16.1 }
+nutrition_per_100g: { kcal: 161, protein: 14.3, fat: 8.6, carbs: 6.3 }
 cooked_g_est: 256
 nutrition_status: повний
+author_nutrition: { kcal: 401, protein: 35, fat: 22, carbs: 16, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,6 +39,3 @@ added: 2026-11-15
 2. Змішай рибу з білком, сухарями, нарізаною зеленою цибулею, соєвим соусом, тертим імбиром і перцем. Сформуй 5 кульок і обкачай у кунжуті.
 3. Виклади на пергамент і запікай 12–14 хв при 200 °C, один раз перевернувши.
 4. Соус: натри огірок, злегка відтисни й змішай з йогуртом, лимонним соком, кропом і сіллю. Подавай з теплими кульками.
-## Поради
-- За даними автора: 401 ккал на порцію, Б/Ж/В 35/22/16 г.
-## Мої нотатки

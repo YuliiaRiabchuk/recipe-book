@@ -22,8 +22,8 @@ ingredients:
   - { name: молочний шоколад, qty: 30, unit: г, part: глазур, note: "" }
   - { name: олія соняшникова, qty: 3, unit: г, part: глазур, note: "рафінована, 3–4 г" }
 photo: img/syrna-paska-try-shokolady.jpg
-nutrition_per_serving: { kcal: 2262, protein: 78.8, fat: 132.6, carbs: 191.8 }
-nutrition_per_100g: { kcal: 237, protein: 8.3, fat: 13.9, carbs: 20.1 }
+nutrition_per_serving: { kcal: 2513, protein: 78.4, fat: 162.1, carbs: 190.1 }
+nutrition_per_100g: { kcal: 263, protein: 8.2, fat: 17.0, carbs: 19.9 }
 cooked_g_est: 954
 nutrition_status: повний
 status: спробувати
@@ -50,4 +50,3 @@ added: 2026-10-16
 1. Розтопи молочний шоколад імпульсами по 5 секунд, вмішай олію. Нанеси ложкою при 28–34 °C, щоб утворились шоколадні потоки, і прикрась на свій смак.
 ## Поради
 - Нестійку форму зафіксуй гумками або харчовою плівкою.
-## Мої нотатки

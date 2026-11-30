@@ -26,8 +26,8 @@ ingredients:
 photo: img/hrechanyi-khlib-na-zakvastsi.jpg
 related: [pshenychna-zakvaska-100-volohosti, boroshno, dodatkovi-inhredienty, hidratatsiia]
 nutrition_per_serving: { kcal: 2353, protein: 71.4, fat: 24.2, carbs: 462.0 }
-nutrition_per_100g: { kcal: 216, protein: 6.6, fat: 2.2, carbs: 42.5 }
-cooked_g_est: 1088
+nutrition_per_100g: { kcal: 218, protein: 6.6, fat: 2.2, carbs: 42.9 }
+cooked_g_est: 1078
 nutrition_status: повний
 status: спробувати
 rating: null
@@ -45,4 +45,3 @@ added: 2026-10-16
 9. Виклади заготовку на пергамент, зроби надріз, переклади у форму, додай 20–50 г води або лід, швидко накрий.
 10. Випікай під кришкою 15–20 хвилин, потім без кришки при 230 °C ще 20–25 хвилин до золотистого кольору.
 11. Остуди на решітці щонайменше 40 хвилин, краще до 2 годин.
-## Мої нотатки

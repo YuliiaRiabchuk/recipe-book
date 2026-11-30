@@ -21,10 +21,11 @@ ingredients:
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
   - { name: сіль, qty: 1, unit: дрібка, note: "" }
 photo: img/zapecheni-syrni-chashechky-z-malynoiu.jpg
-nutrition_per_serving: { kcal: 369, protein: 28.0, fat: 8.1, carbs: 47.0 }
-nutrition_per_100g: { kcal: 120, protein: 9.1, fat: 2.6, carbs: 15.4 }
+nutrition_per_serving: { kcal: 399, protein: 29.5, fat: 13.0, carbs: 42.1 }
+nutrition_per_100g: { kcal: 130, protein: 9.6, fat: 4.3, carbs: 13.8 }
 cooked_g_est: 306
 nutrition_status: повний
+author_nutrition: { kcal: 416, protein: 33, fat: 14, carbs: 40, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 4. Випікай 18–20 хв при 180°C, залиш у формах на 10 хв і обережно виймай.
 ## Поради
 - Розділ книги: Мафіни, брауні та корисна випічка.
-- За даними автора: 416 ккал на порцію, Б/Ж/В 33/14/40 г.
-## Мої нотатки

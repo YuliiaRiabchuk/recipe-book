@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 436, protein: 18.1, fat: 18.0, carbs: 54.6 }
 nutrition_per_100g: { kcal: 142, protein: 5.9, fat: 5.8, carbs: 17.8 }
 cooked_g_est: 307
 nutrition_status: повний
+author_nutrition: { kcal: 439, protein: 19, fat: 20, carbs: 50, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 3. Крекери змасти квасолевою пастою, виклади сальсу й розкришену фету.
 ## Поради
 - Розділ книги: Крекери, хлібці та хрусткі основи.
-- За даними автора: 439 ккал на порцію, Б/Ж/В 19/20/50 г.
-## Мої нотатки

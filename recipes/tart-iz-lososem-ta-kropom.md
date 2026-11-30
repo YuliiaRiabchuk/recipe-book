@@ -21,9 +21,10 @@ ingredients:
   - { name: лимонний сік, qty: null, unit: "", note: "кілька крапель" }
 photo: img/tart-iz-lososem-ta-kropom.jpg
 nutrition_per_serving: { kcal: 443, protein: 34.8, fat: 17.3, carbs: 35.1 }
-nutrition_per_100g: { kcal: 227, protein: 17.9, fat: 8.9, carbs: 18.0 }
-cooked_g_est: 195
+nutrition_per_100g: { kcal: 220, protein: 17.3, fat: 8.6, carbs: 17.5 }
+cooked_g_est: 201
 nutrition_status: повний
+author_nutrition: { kcal: 450, protein: 30.2, fat: 19.8, carbs: 34, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 4. Поклади зверху скибочки лосося й випікай 20 хв при 180 °C.
 ## Поради
 - Розділ книги: Тарти.
-- За даними автора: 450 ккал на порцію, Б/Ж/В 30.2/19.8/34 г.
-## Мої нотатки

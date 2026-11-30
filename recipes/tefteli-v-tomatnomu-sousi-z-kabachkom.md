@@ -26,9 +26,10 @@ ingredients:
   - { name: петрушка, qty: 8, unit: г, note: "" }
 photo: img/tefteli-v-tomatnomu-sousi-z-kabachkom.jpg
 nutrition_per_serving: { kcal: 568, protein: 49.1, fat: 30.7, carbs: 25.6 }
-nutrition_per_100g: { kcal: 73, protein: 6.3, fat: 3.9, carbs: 3.3 }
-cooked_g_est: 779
+nutrition_per_100g: { kcal: 70, protein: 6.0, fat: 3.8, carbs: 3.1 }
+cooked_g_est: 816
 nutrition_status: повний
+author_nutrition: { kcal: 627, protein: 50, fat: 33, carbs: 30, per: порція }
 nutrition_notes: ["яловичий фарш: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -45,5 +46,3 @@ added: 2026-11-15
 8. Наприкінці посип петрушкою.
 ## Поради
 - P.S. Якщо соус кислий, додай 5 г меду (1 ч.л.) або дрібку солі, але не роби його солодким.
-- За даними автора: 627 ккал на порцію, Б/Ж/В 50/33/30 г.
-## Мої нотатки

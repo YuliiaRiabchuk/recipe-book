@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 350, protein: 29.3, fat: 4.8, carbs: 46.7 }
 nutrition_per_100g: { kcal: 103, protein: 8.7, fat: 1.4, carbs: 13.8 }
 cooked_g_est: 338
 nutrition_status: повний
+author_nutrition: { kcal: 300, protein: 26.8, fat: 6.9, carbs: 34.7, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 7. Прикрась свіжими ягодами.
 ## Поради
 - Розділ книги: Десерти з протеїном.
-- За даними автора: 300 ккал на порцію, Б/Ж/В 26.8/6.9/34.7 г.
-## Мої нотатки

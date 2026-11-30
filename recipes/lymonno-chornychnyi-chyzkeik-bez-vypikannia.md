@@ -21,10 +21,11 @@ ingredients:
   - { name: лимонна цедра, qty: 1, unit: г, note: "" }
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
 photo: img/lymonno-chornychnyi-chyzkeik-bez-vypikannia.jpg
-nutrition_per_serving: { kcal: 400, protein: 24.8, fat: 11.2, carbs: 53.0 }
-nutrition_per_100g: { kcal: 129, protein: 8.0, fat: 3.6, carbs: 17.1 }
+nutrition_per_serving: { kcal: 394, protein: 20.7, fat: 14.1, carbs: 49.2 }
+nutrition_per_100g: { kcal: 127, protein: 6.6, fat: 4.5, carbs: 15.8 }
 cooked_g_est: 311
 nutrition_status: повний
+author_nutrition: { kcal: 359, protein: 18, fat: 14, carbs: 44, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +38,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Десерти.
 - Плюс 1 година на охолодження.
-- За даними автора: 359 ккал на порцію, Б/Ж/В 18/14/44 г.
-## Мої нотатки

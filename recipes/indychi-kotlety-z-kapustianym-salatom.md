@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 615, protein: 53.8, fat: 29.3, carbs: 38.4 }
 nutrition_per_100g: { kcal: 88, protein: 7.7, fat: 4.2, carbs: 5.5 }
 cooked_g_est: 696
 nutrition_status: повний
+author_nutrition: { kcal: 689, protein: 55, fat: 36, carbs: 40, per: порція }
 nutrition_notes: ["фарш індички: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -45,5 +46,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Білкові вечері з птиці.
 - P.S. Якщо котлети прилипають, сковорода була недостатньо прогріта: дай їй 1–2 хв прогрітись перед олією.
-- За даними автора: 689 ккал на порцію, Б/Ж/В 55/36/40 г.
-## Мої нотатки

@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 462, protein: 51.4, fat: 14.7, carbs: 36.9 }
 nutrition_per_100g: { kcal: 82, protein: 9.1, fat: 2.6, carbs: 6.5 }
 cooked_g_est: 566
 nutrition_status: повний
+author_nutrition: { kcal: 466, protein: 51, fat: 14, carbs: 38, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,5 +44,3 @@ added: 2026-11-15
 - Розділ книги: Білкові вечері з птиці.
 - Подача: посип кунжутом.
 - P.S. Якщо овочі виділили воду, сковорода була недостатньо гарячою: у wok потрібен сильний нагрів.
-- За даними автора: 466 ккал на порцію, Б/Ж/В 51/14/38 г.
-## Мої нотатки

@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 712, protein: 44.7, fat: 29.8, carbs: 73.8 }
 nutrition_per_100g: { kcal: 110, protein: 6.9, fat: 4.6, carbs: 11.4 }
 cooked_g_est: 645
 nutrition_status: повний
+author_nutrition: { kcal: 452, protein: 25, fat: 24, carbs: 38, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,5 +40,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Сніданки з яєць.
 - Варіація: шинку можна замінити індичкою або куркою.
-- За даними автора: 452 ккал на порцію, Б/Ж/В 25/24/38 г.
-## Мої нотатки

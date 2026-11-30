@@ -20,10 +20,12 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: перець, qty: null, unit: "", note: "за смаком" }
 photo: img/kinoa-z-kuriachym-file-avokado-ta-zelenniu.jpg
-nutrition_per_serving: { kcal: 554, protein: 39.6, fat: 23.9, carbs: 46.3 }
-nutrition_per_100g: { kcal: 146, protein: 10.5, fat: 6.3, carbs: 12.2 }
-cooked_g_est: 378
+nutrition_per_serving: { kcal: 606, protein: 49.4, fat: 25.0, carbs: 46.3 }
+nutrition_per_100g: { kcal: 148, protein: 12.0, fat: 6.1, carbs: 11.3 }
+cooked_g_est: 410
 nutrition_status: повний
+author_nutrition: { kcal: 613, protein: 51, fat: 25, carbs: 46, per: порція }
+nutrition_notes: ["куряче філе: вага готового продукту, пораховано як 173 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +39,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Здорові сніданкові тарілки.
 - Варіація: замість кіноа — гречка.
-- За даними автора: 613 ккал на порцію, Б/Ж/В 51/25/46 г.
-## Мої нотатки

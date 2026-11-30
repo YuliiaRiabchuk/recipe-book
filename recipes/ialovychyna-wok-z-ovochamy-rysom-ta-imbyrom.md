@@ -33,6 +33,7 @@ nutrition_per_serving: { kcal: 618, protein: 46.9, fat: 22.4, carbs: 60.5 }
 nutrition_per_100g: { kcal: 125, protein: 9.5, fat: 4.5, carbs: 12.3 }
 cooked_g_est: 493
 nutrition_status: повний
+author_nutrition: { kcal: 664, protein: 47, fat: 27, carbs: 63, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -46,5 +47,3 @@ added: 2026-11-15
 6. Поверни яловичину, перемішай. Подавай на рисі, посип кунжутом, зеленою цибулею та петрушкою.
 ## Поради
 - Розділ книги: Яловичина та телятина.
-- За даними автора: 664 ккал на порцію, Б/Ж/В 47/27/63 г.
-## Мої нотатки

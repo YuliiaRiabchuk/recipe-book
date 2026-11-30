@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 467, protein: 13.0, fat: 18.9, carbs: 67.9 }
 nutrition_per_100g: { kcal: 106, protein: 3.0, fat: 4.3, carbs: 15.5 }
 cooked_g_est: 439
 nutrition_status: повний
+author_nutrition: { kcal: 462, protein: 13, fat: 19, carbs: 64, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Перекуси на шпажках.
 - Плюс 20 хвилин на охолодження.
-- За даними автора: 462 ккал на порцію, Б/Ж/В 13/19/64 г.
-## Мої нотатки

@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 620, protein: 48.2, fat: 31.5, carbs: 36.3 }
 nutrition_per_100g: { kcal: 156, protein: 12.1, fat: 7.9, carbs: 9.1 }
 cooked_g_est: 398
 nutrition_status: повний
+author_nutrition: { kcal: 645, protein: 55, fat: 29, carbs: 39, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +39,3 @@ added: 2026-11-15
 - Розділ книги: Сендвічі й бутерброди.
 - P.S.: крем-сир наноси тонким шаром, так хліб не розмокає.
 - Варіація: замість зеленої цибулі можна взяти кріп.
-- За даними автора: 645 ккал на порцію, Б/Ж/В 55/29/39 г.
-## Мої нотатки

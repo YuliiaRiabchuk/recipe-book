@@ -17,10 +17,11 @@ ingredients:
   - { name: кориця, qty: 2, unit: г, note: "" }
   - { name: вівсяно-горіховий крамбл, qty: 15, unit: г, note: "для шару" }
 photo: img/harbuzovyi-chizkeik-krem.jpg
-nutrition_per_serving: { kcal: 271, protein: 36.5, fat: 4.5, carbs: 21.5 }
-nutrition_per_100g: { kcal: 110, protein: 14.8, fat: 1.8, carbs: 8.7 }
+nutrition_per_serving: { kcal: 297, protein: 37.3, fat: 8.5, carbs: 18.2 }
+nutrition_per_100g: { kcal: 120, protein: 15.1, fat: 3.4, carbs: 7.4 }
 cooked_g_est: 247
 nutrition_status: повний
+author_nutrition: { kcal: 326, protein: 40, fat: 11, carbs: 10, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 4. Охолоди 10 хв і подавай холодним.
 ## Поради
 - Розділ книги: Муси і креми в склянках.
-- За даними автора: 326 ккал на порцію, Б/Ж/В 40/11/10 г.
-## Мої нотатки

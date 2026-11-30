@@ -36,8 +36,8 @@ videos:
   - { title: "Урок 21. Основа з домашнього печива сабле на форму 20 см", file: "sources/telegram/chizkeik-intensyv/video_files/IMG_9632 (1).MOV", url: "https://drive.google.com/file/d/1o3vQWgRUR1runFX1k7IL826BoOCyP7Sa/view" }
   - { title: "Урок 22. Кавова основа для чизкейку Тірамісу", file: "sources/telegram/chizkeik-intensyv/video_files/IMG_9634.MOV", url: "https://drive.google.com/file/d/1UPUfu7mdhsD__9YXq-TE6nOSQC0HR3sw/view" }
   - { title: "Урок 23. Крем для декору", file: "sources/telegram/chizkeik-intensyv/video_files/IMG_9635.MOV", url: "https://drive.google.com/file/d/1JeX90j9i0y4YgeqvMD1LburCa2znvwPu/view" }
-nutrition_per_serving: { kcal: 382, protein: 6.8, fat: 24.3, carbs: 35.2 }
-nutrition_per_100g: { kcal: 360, protein: 6.4, fat: 22.9, carbs: 33.1 }
+nutrition_per_serving: { kcal: 419, protein: 6.8, fat: 28.6, carbs: 34.9 }
+nutrition_per_100g: { kcal: 394, protein: 6.4, fat: 26.9, carbs: 32.9 }
 nutrition_status: повний
 status: спробувати
 rating: null
@@ -71,4 +71,3 @@ added: 2026-10-16
 - Вага готового чизкейку близько 1,7 кг.
 - Рідка маса: 9 г просіяного кукурудзяного крохмалю.
 - Основа з готового печива замість сабле: 300–350 г подрібненого пісочного печива і 100–120 г мʼякого або розтопленого масла, формування те саме.
-## Мої нотатки

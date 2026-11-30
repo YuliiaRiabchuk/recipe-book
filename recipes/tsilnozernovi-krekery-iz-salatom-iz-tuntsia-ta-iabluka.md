@@ -22,10 +22,11 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/tsilnozernovi-krekery-iz-salatom-iz-tuntsia-ta-iabluka.jpg
-nutrition_per_serving: { kcal: 306, protein: 25.4, fat: 8.1, carbs: 36.1 }
-nutrition_per_100g: { kcal: 114, protein: 9.5, fat: 3.0, carbs: 13.4 }
+nutrition_per_serving: { kcal: 297, protein: 25.8, fat: 6.9, carbs: 36.0 }
+nutrition_per_100g: { kcal: 110, protein: 9.6, fat: 2.6, carbs: 13.4 }
 cooked_g_est: 269
 nutrition_status: повний
+author_nutrition: { kcal: 283, protein: 29, fat: 8, carbs: 24, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,6 +35,3 @@ added: 2026-11-15
 1. Наріж яблуко та селеру дрібними кубиками, подрібни зелену цибулю.
 2. Розімни тунець виделкою й змішай з яблуком, селерою, йогуртом, гірчицею, лимонним соком, цибулею, сіллю та перцем.
 3. Виклади салат на крекери безпосередньо перед подаванням, щоб вони не розмокли.
-## Поради
-- За даними автора: 283 ккал на порцію, Б/Ж/В 29/8/24 г.
-## Мої нотатки

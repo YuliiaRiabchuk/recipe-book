@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 513, protein: 41.6, fat: 31.1, carbs: 29.2 }
 nutrition_per_100g: { kcal: 110, protein: 8.9, fat: 6.6, carbs: 6.2 }
 cooked_g_est: 468
 nutrition_status: повний
+author_nutrition: { kcal: 517, protein: 35, fat: 30, carbs: 26, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 - Розділ книги: Вегетаріанські вечері.
 - Подача: посип зеленою цибулею та кунжутом.
 - P.S. Якщо шиїтаке сухі, замочи у гарячій воді на 10 хв, потім наріж і готуй як свіжі.
-- За даними автора: 517 ккал на порцію, Б/Ж/В 35/30/26 г.
-## Мої нотатки

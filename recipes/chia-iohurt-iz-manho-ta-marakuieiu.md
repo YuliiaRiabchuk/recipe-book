@@ -20,10 +20,11 @@ ingredients:
   - { name: сік лайма, qty: 5, unit: г, note: "" }
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
 photo: img/chia-iohurt-iz-manho-ta-marakuieiu.jpg
-nutrition_per_serving: { kcal: 400, protein: 20.9, fat: 15.7, carbs: 48.5 }
-nutrition_per_100g: { kcal: 99, protein: 5.2, fat: 3.9, carbs: 12.0 }
+nutrition_per_serving: { kcal: 364, protein: 22.3, fat: 11.1, carbs: 48.4 }
+nutrition_per_100g: { kcal: 90, protein: 5.5, fat: 2.7, carbs: 11.9 }
 cooked_g_est: 405
 nutrition_status: повний
+author_nutrition: { kcal: 351, protein: 19, fat: 11, carbs: 49, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Йогуртові, сирні та фруктові чашки.
 - До 10 хв приготування додай 2 години в холодильнику для загуснення.
-- За даними автора: 351 ккал на порцію, Б/Ж/В 19/11/49 г.
-## Мої нотатки

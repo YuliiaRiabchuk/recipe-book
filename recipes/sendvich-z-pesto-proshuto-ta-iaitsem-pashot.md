@@ -16,15 +16,16 @@ ingredients:
   - { name: прошуто, qty: 60, unit: г, note: "або хамон" }
   - { name: яйце, qty: 1, unit: шт, note: "55–60 г" }
   - { name: рукола, qty: 60, unit: г, note: "" }
-  - { name: лимон, qty: null, unit: "", note: "1 часточка (10 г)" }
+  - { name: лимон, qty: 10, unit: г, note: "1 часточка (10 г)" }
   - { name: оцет, qty: 5, unit: г, note: "9%, для пашот, 1 ч. л." }
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: перець, qty: null, unit: "", note: "за смаком" }
 photo: img/sendvich-z-pesto-proshuto-ta-iaitsem-pashot.jpg
-nutrition_per_serving: { kcal: 481, protein: 27.3, fat: 25.2, carbs: 35.7 }
-nutrition_per_100g: { kcal: 189, protein: 10.7, fat: 9.9, carbs: 14.0 }
-cooked_g_est: 255
+nutrition_per_serving: { kcal: 483, protein: 27.4, fat: 25.3, carbs: 36.4 }
+nutrition_per_100g: { kcal: 182, protein: 10.3, fat: 9.5, carbs: 13.7 }
+cooked_g_est: 265
 nutrition_status: повний
+author_nutrition: { kcal: 421, protein: 28, fat: 20, carbs: 35, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +39,3 @@ added: 2026-11-15
 - Розділ книги: Хлібні сніданки.
 - P.S.: під час їжі проколи жовток, він стане соусом для сендвіча.
 - Варіації: замість прошуто — хамон або брезаола; замість руколи — молодий шпинат.
-- За даними автора: 421 ккал на порцію, Б/Ж/В 28/20/35 г.
-## Мої нотатки

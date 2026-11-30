@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 268, protein: 15.4, fat: 18.0, carbs: 13.2 }
 nutrition_per_100g: { kcal: 83, protein: 4.8, fat: 5.6, carbs: 4.1 }
 cooked_g_est: 323
 nutrition_status: повний
+author_nutrition: { kcal: 285, protein: 16, fat: 20, carbs: 14, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +38,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Страви з яєць.
 - Секрет ніжної яєчні: нижчий вогонь і кришка наприкінці на пів хвилини.
-- За даними автора: 285 ккал на порцію, Б/Ж/В 16/20/14 г.
-## Мої нотатки

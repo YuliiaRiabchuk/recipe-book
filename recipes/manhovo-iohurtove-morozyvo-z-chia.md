@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 303, protein: 14.9, fat: 10.3, carbs: 42.0 }
 nutrition_per_100g: { kcal: 91, protein: 4.5, fat: 3.1, carbs: 12.6 }
 cooked_g_est: 334
 nutrition_status: повний
+author_nutrition: { kcal: 298, protein: 14, fat: 10, carbs: 42, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Холодні десерти та заморожені перекуси.
 - Додатково потрібно 3 години на охолодження.
-- За даними автора: 298 ккал на порцію, Б/Ж/В 14/10/42 г.
-## Мої нотатки

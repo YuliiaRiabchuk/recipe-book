@@ -31,6 +31,7 @@ nutrition_per_serving: { kcal: 380, protein: 24.0, fat: 19.7, carbs: 29.1 }
 nutrition_per_100g: { kcal: 107, protein: 6.8, fat: 5.5, carbs: 8.2 }
 cooked_g_est: 356
 nutrition_status: повний
+author_nutrition: { kcal: 383, protein: 25, fat: 21, carbs: 28, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 4. Для сальси змішай дрібно нарізані томат, цибулю та кінзу, додай сік лайма й сіль. Подавай з теплими вафлями.
 ## Поради
 - Розділ книги: Перекуси з яєць, сиру та йогурту.
-- За даними автора: 383 ккал на порцію, Б/Ж/В 25/21/28 г.
-## Мої нотатки

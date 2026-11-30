@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 209, protein: 4.1, fat: 1.0, carbs: 51.8 }
 nutrition_per_100g: { kcal: 43, protein: 0.8, fat: 0.2, carbs: 10.8 }
 cooked_g_est: 482
 nutrition_status: повний
+author_nutrition: { kcal: 245, protein: 4, fat: 1, carbs: 55, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 4. Виліми смузі в склянку й долий зверху газованою водою; за потреби додай апельсина чи грейпфрута для смаку.
 ## Поради
 - Розділ книги: Смузі.
-- За даними автора: 245 ккал на порцію, Б/Ж/В 4/1/55 г.
-## Мої нотатки

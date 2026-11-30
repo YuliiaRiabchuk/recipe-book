@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 377, protein: 34.1, fat: 20.2, carbs: 16.3 }
 nutrition_per_100g: { kcal: 92, protein: 8.3, fat: 4.9, carbs: 4.0 }
 cooked_g_est: 410
 nutrition_status: повний
+author_nutrition: { kcal: 410, protein: 38, fat: 22, carbs: 16, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +39,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Яєчні та сирні вечері.
 - P.S. Білки додають білок без зайвого жиру, ідеально для вечері.
-- За даними автора: 410 ккал на порцію, Б/Ж/В 38/22/16 г.
-## Мої нотатки

@@ -23,10 +23,11 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/rysovi-khlibtsi-z-kyslomolochnym-syrom-i-tomatnym-pesto.jpg
-nutrition_per_serving: { kcal: 302, protein: 16.7, fat: 9.6, carbs: 39.0 }
-nutrition_per_100g: { kcal: 127, protein: 7.0, fat: 4.0, carbs: 16.4 }
+nutrition_per_serving: { kcal: 328, protein: 17.4, fat: 13.6, carbs: 35.8 }
+nutrition_per_100g: { kcal: 138, protein: 7.3, fat: 5.7, carbs: 15.0 }
 cooked_g_est: 238
 nutrition_status: повний
+author_nutrition: { kcal: 335, protein: 22, fat: 12, carbs: 37, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +38,3 @@ added: 2026-11-15
 3. Змасти рисові хлібці сиром, додай томатне песто й черрі. Подавай одразу, щоб хлібці залишалися хрусткими.
 ## Поради
 - Розділ книги: Тости, роли та мінісендвічі.
-- За даними автора: 335 ккал на порцію, Б/Ж/В 22/12/37 г.
-## Мої нотатки

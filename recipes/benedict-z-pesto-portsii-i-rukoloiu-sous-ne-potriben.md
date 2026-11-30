@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 400, protein: 25.1, fat: 16.4, carbs: 38.8 }
 nutrition_per_100g: { kcal: 114, protein: 7.1, fat: 4.7, carbs: 11.0 }
 cooked_g_est: 352
 nutrition_status: повний
+author_nutrition: { kcal: 431, protein: 20, fat: 19, carbs: 47, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Хлібні сніданки.
 - P.S.: під час їжі проколи жовток, він змішається з песто й стане ароматним соусом.
-- За даними автора: 431 ккал на порцію, Б/Ж/В 20/19/47 г.
-## Мої нотатки

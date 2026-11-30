@@ -21,10 +21,11 @@ ingredients:
   - { name: сушений базилік, qty: 0.25, unit: ч.л., note: "або орегано, за бажанням" }
   - { name: свіжа зелень, qty: 5, unit: г, note: "5–10 г, петрушка, кріп, за бажанням" }
 photo: img/fritata-z-ovochamy-ta-syrom.jpg
-nutrition_per_serving: { kcal: 440, protein: 32.6, fat: 29.7, carbs: 10.8 }
-nutrition_per_100g: { kcal: 128, protein: 9.5, fat: 8.6, carbs: 3.1 }
+nutrition_per_serving: { kcal: 471, protein: 33.2, fat: 33.5, carbs: 9.1 }
+nutrition_per_100g: { kcal: 137, protein: 9.7, fat: 9.7, carbs: 2.7 }
 cooked_g_est: 344
 nutrition_status: повний
+author_nutrition: { kcal: 525, protein: 37, fat: 40, carbs: 10, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,6 +37,3 @@ added: 2026-11-15
 4. Змішай яйця з обсмаженими овочами, додай тертий сир.
 5. Вилий суміш у форму й запікай при 180 °C 15–20 хв до готовності.
 6. Перед подачею за бажанням посип свіжою зеленню.
-## Поради
-- За даними автора: 525 ккал на порцію, Б/Ж/В 37/40/10 г.
-## Мої нотатки

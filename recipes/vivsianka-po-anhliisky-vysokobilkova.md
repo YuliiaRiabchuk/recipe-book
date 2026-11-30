@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 574, protein: 30.9, fat: 20.8, carbs: 69.3 }
 nutrition_per_100g: { kcal: 121, protein: 6.5, fat: 4.4, carbs: 14.6 }
 cooked_g_est: 476
 nutrition_status: повний
+author_nutrition: { kcal: 620, protein: 25, fat: 30, carbs: 71, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,5 +35,3 @@ added: 2026-11-15
 5. Посип мигдалем, подрібненим ножем або руками.
 ## Поради
 - Розділ книги: Сніданки країн світу.
-- За даними автора: 620 ккал на порцію, Б/Ж/В 25/30/71 г.
-## Мої нотатки

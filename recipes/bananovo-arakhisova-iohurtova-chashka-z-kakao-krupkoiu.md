@@ -20,10 +20,11 @@ ingredients:
   - { name: мед, qty: 4, unit: г, note: "" }
   - { name: кориця, qty: 0.3, unit: г, note: "мелена" }
 photo: img/bananovo-arakhisova-iohurtova-chashka-z-kakao-krupkoiu.jpg
-nutrition_per_serving: { kcal: 524, protein: 26.1, fat: 29.4, carbs: 46.9 }
-nutrition_per_100g: { kcal: 156, protein: 7.8, fat: 8.7, carbs: 14.0 }
+nutrition_per_serving: { kcal: 481, protein: 27.8, fat: 23.8, carbs: 46.8 }
+nutrition_per_100g: { kcal: 143, protein: 8.3, fat: 7.1, carbs: 13.9 }
 cooked_g_est: 336
 nutrition_status: повний
+author_nutrition: { kcal: 471, protein: 25, fat: 24, carbs: 44, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,6 +33,3 @@ added: 2026-11-15
 1. Розімни половину банана й змішай з йогуртом, какао-порошком, медом і корицею; решту банана наріж кружальцями.
 2. Виклади йогуртну суміш у чашку, додай арахісову пасту та банан.
 3. Посип какао-крупкою й крупно подрібненим арахісом.
-## Поради
-- За даними автора: 471 ккал на порцію, Б/Ж/В 25/24/44 г.
-## Мої нотатки

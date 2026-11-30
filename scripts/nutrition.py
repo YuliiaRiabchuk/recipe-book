@@ -8,6 +8,7 @@
 Ключ API: FDC_API_KEY у .env (https://api.data.gov/signup).
 """
 import argparse
+import functools
 import hashlib
 import json
 import os
@@ -23,10 +24,10 @@ from recipe_lib import (
 )
 import cooking
 import usda_local
+from measures import MAP_FILE, WEIGHT_ONLY_UNITS, entry_for, load_map, norm, to_grams
 
 API = "https://api.nal.usda.gov/fdc/v1"
 DATA_TYPES = ["Foundation", "SR Legacy"]
-MAP_FILE = DATA_DIR / "ingredients_map.json"
 HINTS_FILE = DATA_DIR / "search_hints.json"
 UNMATCHED_FILE = DATA_DIR / "unmatched.md"
 CACHE_DIR = DATA_DIR / "fdc_cache"
@@ -38,14 +39,11 @@ SKIP_NAMES = {
     "вода", "кориця", "мускатний горіх", "куркума", "паприка", "кмин", "гвоздика", "ванілін",
     "сода", "харчова сода", "розпушувач", "лимонна кислота",
 }
-# мл = г
-WATER_LIKE = {"вода", "молоко", "кефір", "бульйон", "овочевий бульйон", "курячий бульйон",
-              "мʼясний бульйон", "ряжанка", "йогурт питний"}
-ML_PER = {"мл": 1, "л": 1000, "склянка": 250, "ст.л.": 15, "ч.л.": 5}
+TBSP_ML, TSP_ML = 14.787, 4.929  # американські ложки в порціях USDA
 US_VOLUME_ML = [  # (шаблон у foodPortions, мл в одиниці)
-    (r"\btbsp\b|tablespoon", 14.787),
+    (r"\btbsp\b|tablespoon", TBSP_ML),
     (r"\bcup\b", 236.588),
-    (r"\btsp\b|teaspoon", 4.929),
+    (r"\btsp\b|teaspoon", TSP_ML),
     (r"fl oz", 29.574),
     (r"\bml\b", 1.0),
 ]
@@ -55,15 +53,10 @@ NUTRIENT_NUMBERS = {
     "fat": ["204"],
     "carbs": ["205", "205.2"],
 }
-NOTE_PREFIX = "> КБЖВ частковий:"
 
 
 class FdcError(Exception):
     pass
-
-
-def norm(name):
-    return re.sub(r"\s+", " ", name.strip().lower().replace("'", "ʼ").replace("’", "ʼ"))
 
 
 def load_json(path, default):
@@ -133,6 +126,7 @@ def search(query, key):
     )).get("foods", [])[:3]
 
 
+@functools.lru_cache(maxsize=None)  # той самий продукт трапляється в сотнях рецептів
 def food(fdc_id, key):
     if key == LOCAL:
         try:
@@ -188,41 +182,19 @@ def piece_from_portions(food_data):
 
 # ---------- розрахунок ----------
 
-def to_grams(ing, entry, food_data):
-    """Повертає (грами, None) або (None, причина)."""
-    qty, unit, name = ing["qty"], ing["unit"], norm(ing["name"])
-    grams_per = entry.get("grams_per") or {}
-    if unit == "г":
-        return qty, None
-    if unit == "кг":
-        return qty * 1000, None
-    if grams_per.get(unit):
-        return qty * grams_per[unit], None
-    if unit in ML_PER:
-        ml = qty * ML_PER[unit]
-        if name in WATER_LIKE:
-            return ml, None
-        density = entry.get("g_per_ml") or density_from_portions(food_data)
-        if density:
-            return ml * density, None
-        return None, f"невідома густина для «{unit}»"
-    if unit == "шт":
-        g = piece_from_portions(food_data)
-        if g:
-            return qty * g, None
-    return None, f"невідома вага одиниці «{unit}» (додай --per {unit}=<г> у confirm)"
+# без кількості й без калорій для розрахунку: приправити, прикрасити, змастити
+OPTIONAL_RE = re.compile(r"за смаком|на смак|до смаку|за бажанням|по бажанню|за потреб|для подачі|до подачі|для прикрас|для посипа|"
+                         r"для декор|не обовʼязков|необовʼязков|опційн|для змащ|змастити|збризн|для смаж|для форми|для пари|для обкач|"
+                         r"для присип|для панір|для підпил|кілька (крапель|гілоч|листк)")
+# дрібниці, які без кількості розрахунок не псують, хоч самі й калорійні
+TRACE_NAMES = {"часник", "ванільний екстракт", "ванільна паста"}
+MIN_KCAL_WITHOUT_QTY = 80  # ккал/100 г: калорійніший продукт без кількості робить розрахунок неповним
 
 
-def is_skipped(ing, mapping):
+def is_skipped(ing, entry):
+    """Не рахується зовсім: сіль, спеції, вода та позначені ignore у словнику."""
     name = norm(ing["name"])
-    if ing["qty"] is None or "за смаком" in (ing.get("note") or "").lower():
-        return True
-    if name in SKIP_NAMES or (mapping.get(name) or {}).get("ignore"):
-        return True
-    return False
-
-
-WEIGHT_ONLY_UNITS = {"г": 1, "кг": 1000, "мл": 1, "л": 1000, "склянка": 250}
+    return name in SKIP_NAMES or bool((entry or {}).get("ignore")) or "за смаком" in (ing.get("note") or "").lower()
 
 
 def rounded(totals, div):
@@ -235,24 +207,40 @@ def compute(meta, mapping, key, pending):
     """→ (на порцію, статус, чого бракує, на 100 г, оцінена вага готової страви або None, поправки)."""
     rows, missing = [], []
     zero = dict.fromkeys(NUTRIENT_NUMBERS, 0.0)
+    adjusted = []
     for ing in meta["ingredients"]:
         name = norm(ing["name"])
-        if is_skipped(ing, mapping):
+        entry = entry_for(ing, mapping)
+        note = ing.get("note") or ""
+        if is_skipped(ing, entry):
             # вода, сіль тощо: калорій немає, але в супах і кашах вони дають вагу готової страви
             if ing["qty"] is not None and ing["unit"] in WEIGHT_ONLY_UNITS:
-                rows.append({"name": ing["name"], "note": ing.get("note") or "", "desc": "water" if name == "вода" else name,
-                             "grams": ing["qty"] * WEIGHT_ONLY_UNITS[ing["unit"]], "values": zero})
+                grams = ing["qty"] * WEIGHT_ONLY_UNITS[ing["unit"]]
+                is_water = name == "вода" or name.startswith("вода ")
+                rows.append({"name": ing["name"], "note": note, "desc": "water" if is_water else name,
+                             "grams": cooking.kept_water(grams, note) if is_water else grams, "values": zero})
             continue
-        entry = mapping.get(name)
+        if ing["qty"] is None:
+            # «зелень для подачі» можна не рахувати; «житній хліб, 2 скибки» без числа в qty — це дірка в розрахунку
+            if OPTIONAL_RE.search(note.lower()) or name in TRACE_NAMES:
+                continue
+            kcal = per_100g(food(entry["fdc_id"], key))["kcal"] if entry else None
+            if kcal is None or kcal >= MIN_KCAL_WITHOUT_QTY:
+                missing.append(f"{ing['name']} (немає кількості" + (f": «{note}»" if note else "") + ")")
+            continue
         if not entry:
             pending.setdefault(name, set()).add(meta["id"])
             missing.append(f"{ing['name']} (немає у словнику)")
             continue
         food_data = food(entry["fdc_id"], key)
-        grams, reason = to_grams(ing, entry, food_data)
+        grams, reason = to_grams(ing, entry)
         if grams is None:
             missing.append(f"{ing['name']} ({reason})")
             continue
+        served = grams
+        grams, why = cooking.raw_equivalent(food_data.get("description", ""), ing["name"], note, grams)
+        if why:
+            adjusted.append(why)
         values = per_100g(food_data)
         # share: яка частка інгредієнта — цей продукт (закваска 100 % = половина борошна, решта вода)
         share = entry.get("share") or 1
@@ -261,12 +249,13 @@ def compute(meta, mapping, key, pending):
             gaps = ", ".join(k for k, v in values.items() if v is None)
             missing.append(f"{ing['name']} (у USDA немає: {gaps})")
             continue
-        rows.append({"name": ing["name"], "note": ing.get("note") or "", "desc": food_data.get("description", ""),
-                     "grams": grams, "values": values})
+        rows.append({"name": ing["name"], "note": note, "desc": food_data.get("description", ""),
+                     "grams": grams, "values": values, **({"served_g": served} if why else {})})
 
     if not any(r["values"] is not zero for r in rows):
         return {k: None for k in NUTRIENT_NUMBERS}, "немає", missing, {k: None for k in NUTRIENT_NUMBERS}, None, []
     totals, weight_est, notes = cooking.adjust(meta, rows)
+    notes = sorted(set(notes) | set(adjusted))
     weight = meta.get("cooked_g") or weight_est
     per = rounded(totals, meta["servings"])
     per100 = rounded(totals, weight / 100) if weight else {k: None for k in NUTRIENT_NUMBERS}
@@ -284,30 +273,28 @@ def set_line(fm, key, line, after):
         return pat.sub("", fm)
     if pat.search(fm):
         return pat.sub(line + "\n", fm, count=1).rstrip("\n")
-    return re.sub(rf"^({after}:.*)$", lambda m: m.group(1) + "\n" + line, fm, count=1, flags=re.M)
+    out, n = re.subn(rf"^({after}:.*)$", lambda m: m.group(1) + "\n" + line, fm, count=1, flags=re.M) if after else (fm, 0)
+    if not n:
+        raise ValueError(f"у frontmatter немає рядка «{key}:»" + (f" і рядка «{after}:», після якого його вставити" if after else ""))
+    return out
 
 
-def write_back(path, per, status, missing, per100=None, weight_est=None, notes=()):
+def write_back(path, per, status, missing, per100, weight_est, notes):
     text = path.read_text(encoding="utf-8")
     fm, body = split_frontmatter(text)
     nut = "nutrition_per_serving: { " + ", ".join(f"{k}: {yaml_num(per[k])}" for k in NUTRIENT_NUMBERS) + " }"
-    fm = re.sub(r"^nutrition_per_serving:.*$", nut, fm, count=1, flags=re.M)
-    fm = re.sub(r"^nutrition_status:.*$", f"nutrition_status: {status}", fm, count=1, flags=re.M)
+    fm = set_line(fm, "nutrition_per_serving", nut, None)
+    fm = set_line(fm, "nutrition_status", f"nutrition_status: {status}", None)
     has100 = per100 and per100.get("kcal") is not None
     fm = set_line(fm, "nutrition_per_100g", ("nutrition_per_100g: { " + ", ".join(
         f"{k}: {yaml_num(per100[k])}" for k in NUTRIENT_NUMBERS) + " }") if has100 else None, "nutrition_per_serving")
     fm = set_line(fm, "cooked_g_est", f"cooked_g_est: {weight_est}" if has100 and weight_est else None, "nutrition_per_100g")
     fm = set_line(fm, "nutrition_notes", ("nutrition_notes: [" + ", ".join(json.dumps(n, ensure_ascii=False) for n in notes) + "]")
                   if has100 and notes else None, "nutrition_status")
+    # чого бракує в неповному розрахунку: сторінка показує це поруч із КБЖВ
+    fm = set_line(fm, "nutrition_missing", ("nutrition_missing: [" + ", ".join(json.dumps(x, ensure_ascii=False) for x in missing) + "]")
+                  if status == "частковий" and missing else None, "nutrition_status")
 
-    lines = [l for l in body.rstrip("\n").split("\n") if not l.startswith(NOTE_PREFIX)]
-    body = "\n".join(lines).rstrip("\n") + "\n"
-    if status == "частковий":
-        note = f"{NOTE_PREFIX} не пораховано {'; '.join(missing)}."
-        if re.search(r"^## Мої нотатки\s*$", body, re.M):
-            body = body.rstrip("\n") + "\n" + note + "\n"
-        else:
-            body += f"\n## Мої нотатки\n{note}\n"
     path.write_text(f"---\n{fm}\n---\n{body}", encoding="utf-8", newline="\n")
 
 
@@ -348,7 +335,7 @@ def candidates_block(name, recipes, key, hints):
         lines.append("Нічого не знайдено. Зміни запит у data/search_hints.json.")
     for i, f in enumerate(foods, 1):
         kcal = next((n.get("value") for n in f.get("foodNutrients", [])
-                     if str(n.get("nutrientNumber")) in ("208", "957", "958")), None)
+                     if str(n.get("nutrientNumber")) in NUTRIENT_NUMBERS["kcal"]), None)
         kcal_s = f" — {round(kcal)} ккал/100 г" if kcal is not None else ""
         lines.append(f"{i}. `{f['fdcId']}` {f['description']} ({f.get('dataType')}){kcal_s}")
     return "\n".join(lines)
@@ -358,7 +345,7 @@ def candidates_block(name, recipes, key, hints):
 
 def cmd_compute(refs, compute_all):
     key = api_key()
-    mapping = load_json(MAP_FILE, {})
+    mapping = load_map()
     hints = {norm(k): v for k, v in load_json(HINTS_FILE, {}).items()}
     paths = recipe_files() if compute_all else []
     for ref in refs:
@@ -376,7 +363,11 @@ def cmd_compute(refs, compute_all):
         for path in paths:
             meta, _ = read_recipe(path)
             per, status, missing, per100, weight_est, notes = compute(meta, mapping, key, pending)
-            write_back(path, per, status, missing, per100, weight_est, notes)
+            try:
+                write_back(path, per, status, missing, per100, weight_est, notes)
+            except ValueError as e:
+                print(f"{path.name}: КБЖВ не записано — {e}")
+                sys.exit(1)
             summary.append((path.stem, status, per100, missing))
         blocks = read_unmatched()
         for name in list(blocks):
@@ -397,6 +388,16 @@ def cmd_compute(refs, compute_all):
     print(f"Чекають підтвердження в data/unmatched.md: {len(read_unmatched())}")
 
 
+def set_entry(name, entry):
+    """Записує запис у словник і прибирає назву з черги на підтвердження."""
+    mapping = load_map()
+    mapping[name] = entry
+    save_json(MAP_FILE, mapping)
+    blocks = read_unmatched()
+    blocks.pop(name, None)
+    write_unmatched(blocks)
+
+
 def cmd_confirm(name, fdc_id, per_args):
     key = api_key()
     name = norm(name)
@@ -410,8 +411,8 @@ def cmd_confirm(name, fdc_id, per_args):
         sys.exit(1)
     density = density_from_portions(food_data)
     grams_per = {"шт": piece_from_portions(food_data),
-                 "ст.л.": round(density * 14.787, 1) if density else None,
-                 "ч.л.": round(density * 4.929, 1) if density else None}
+                 "ст.л.": round(density * TBSP_ML, 1) if density else None,
+                 "ч.л.": round(density * TSP_ML, 1) if density else None}
     for item in per_args or []:
         unit, _, grams = item.partition("=")
         try:
@@ -419,24 +420,14 @@ def cmd_confirm(name, fdc_id, per_args):
         except ValueError:
             print(f"--per {item}: формат одиниця=грами, наприклад шт=60")
             sys.exit(1)
-    mapping = load_json(MAP_FILE, {})
-    mapping[name] = {"fdc_id": int(fdc_id), "fdc_name": food_data.get("description"),
-                     "grams_per": grams_per, "g_per_ml": density}
-    save_json(MAP_FILE, mapping)
-    blocks = read_unmatched()
-    blocks.pop(name, None)
-    write_unmatched(blocks)
+    set_entry(name, {"fdc_id": int(fdc_id), "fdc_name": food_data.get("description"),
+                     "grams_per": grams_per, "g_per_ml": density})
     print(f"{name} → {food_data.get('description')} ({fdc_id}); grams_per={grams_per}, g_per_ml={density}")
 
 
 def cmd_ignore(name):
     name = norm(name)
-    mapping = load_json(MAP_FILE, {})
-    mapping[name] = {"ignore": True}
-    save_json(MAP_FILE, mapping)
-    blocks = read_unmatched()
-    blocks.pop(name, None)
-    write_unmatched(blocks)
+    set_entry(name, {"ignore": True})
     print(f"{name}: більше не рахується")
 
 

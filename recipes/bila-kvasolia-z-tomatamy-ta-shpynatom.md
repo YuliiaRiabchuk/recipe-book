@@ -26,9 +26,10 @@ ingredients:
   - { name: зелень, qty: 8, unit: г, note: "" }
 photo: img/bila-kvasolia-z-tomatamy-ta-shpynatom.jpg
 nutrition_per_serving: { kcal: 501, protein: 27.7, fat: 11.8, carbs: 77.6 }
-nutrition_per_100g: { kcal: 74, protein: 4.1, fat: 1.8, carbs: 11.5 }
-cooked_g_est: 676
+nutrition_per_100g: { kcal: 70, protein: 3.9, fat: 1.7, carbs: 10.9 }
+cooked_g_est: 713
 nutrition_status: повний
+author_nutrition: { kcal: 463, protein: 24, fat: 13, carbs: 68, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,5 +45,3 @@ added: 2026-11-15
 - Розділ книги: Бобові страви.
 - Подача: лимон і зелень.
 - P.S. Лимон наприкінці робить смак свіжим і прибирає відчуття важкості від бобових.
-- За даними автора: 463 ккал на порцію, Б/Ж/В 24/13/68 г.
-## Мої нотатки

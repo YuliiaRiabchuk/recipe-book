@@ -27,8 +27,8 @@ ingredients:
   - { name: куркума, qty: null, unit: "", part: сирна маса, note: "за бажанням, щіпка для жовтого кольору" }
   - { name: олія соняшникова, qty: null, unit: "", part: збирання, note: "для змащування форми" }
 photo: img/syrna-paska-manho-marakuia.jpg
-nutrition_per_serving: { kcal: 2372, protein: 73.0, fat: 162.6, carbs: 158.9 }
-nutrition_per_100g: { kcal: 226, protein: 7.0, fat: 15.5, carbs: 15.2 }
+nutrition_per_serving: { kcal: 2602, protein: 72.7, fat: 189.6, carbs: 157.2 }
+nutrition_per_100g: { kcal: 248, protein: 6.9, fat: 18.1, carbs: 15.0 }
 cooked_g_est: 1048
 nutrition_status: повний
 status: спробувати
@@ -54,4 +54,3 @@ added: 2026-10-16
 1. Заморозь щонайменше 5–8 годин або на ніч.
 ### Відтавання · 3–4 год
 1. Вийми паску з форми і переклади в холодильник на 3–4 години, щоб мʼяко відтанула.
-## Мої нотатки

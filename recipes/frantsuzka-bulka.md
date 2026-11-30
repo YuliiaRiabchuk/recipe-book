@@ -22,8 +22,8 @@ ingredients:
 photo: img/frantsuzka-bulka.jpg
 related: [pshenychna-zakvaska-100-volohosti, tekhniky-roboty-z-tistom, dodatkovi-inhredienty]
 nutrition_per_serving: { kcal: 1306, protein: 36.5, fat: 14.6, carbs: 251.5 }
-nutrition_per_100g: { kcal: 251, protein: 7.0, fat: 2.8, carbs: 48.4 }
-cooked_g_est: 1040
+nutrition_per_100g: { kcal: 256, protein: 7.1, fat: 2.9, carbs: 49.2 }
+cooked_g_est: 1022
 nutrition_status: повний
 status: спробувати
 rating: null
@@ -44,4 +44,3 @@ added: 2026-10-16
 12. Остуди на решітці щонайменше 2 години.
 ## Поради
 - Можна взяти тільки класичне борошно вищого ґатунку.
-## Мої нотатки

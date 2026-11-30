@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 417, protein: 24.3, fat: 29.9, carbs: 15.4 }
 nutrition_per_100g: { kcal: 119, protein: 7.0, fat: 8.5, carbs: 4.4 }
 cooked_g_est: 350
 nutrition_status: повний
+author_nutrition: { kcal: 418, protein: 22, fat: 32, carbs: 12, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 4. Змішай оливкову олію, лимонний сік, орегано й перець, збризни шпажки перед подаванням.
 ## Поради
 - Розділ книги: Перекуси на шпажках.
-- За даними автора: 418 ккал на порцію, Б/Ж/В 22/32/12 г.
-## Мої нотатки

@@ -22,10 +22,11 @@ ingredients:
   - { name: паприка, qty: 2, unit: г, note: "" }
   - { name: кумин, qty: 1, unit: г, note: "" }
 photo: img/zapikanka-z-batatom-ta-farshem-indychky.jpg
-nutrition_per_serving: { kcal: 656, protein: 45.2, fat: 21.8, carbs: 73.7 }
-nutrition_per_100g: { kcal: 110, protein: 7.6, fat: 3.7, carbs: 12.4 }
+nutrition_per_serving: { kcal: 671, protein: 45.5, fat: 23.7, carbs: 72.8 }
+nutrition_per_100g: { kcal: 113, protein: 7.6, fat: 4.0, carbs: 12.2 }
 cooked_g_est: 596
 nutrition_status: повний
+author_nutrition: { kcal: 603, protein: 43, fat: 20, carbs: 64, per: порція }
 nutrition_notes: ["фарш індички: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -39,5 +40,3 @@ added: 2026-11-15
 5. Запікай 22 хв при 200°C, потім 2 хв при 210°C. Дай постояти 5 хв і подавай.
 ## Поради
 - Розділ книги: Ситні запечені обіди.
-- За даними автора: 603 ккал на порцію, Б/Ж/В 43/20/64 г.
-## Мої нотатки

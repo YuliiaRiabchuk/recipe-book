@@ -16,10 +16,11 @@ ingredients:
   - { name: мед, qty: 8, unit: г, note: "" }
   - { name: волоські горіхи, qty: 10, unit: г, note: "" }
 photo: img/pechene-iabluko-z-syrom-i-medom.jpg
-nutrition_per_serving: { kcal: 242, protein: 10.3, fat: 7.1, carbs: 38.4 }
-nutrition_per_100g: { kcal: 96, protein: 4.1, fat: 2.8, carbs: 15.2 }
+nutrition_per_serving: { kcal: 263, protein: 10.9, fat: 10.3, carbs: 35.8 }
+nutrition_per_100g: { kcal: 104, protein: 4.3, fat: 4.1, carbs: 14.2 }
 cooked_g_est: 252
 nutrition_status: повний
+author_nutrition: { kcal: 254, protein: 13, fat: 11, carbs: 21, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,5 +32,3 @@ added: 2026-11-15
 4. Полий медом, присип горіхами й подавай теплим.
 ## Поради
 - Розділ книги: Фрукти, ягоди, мед.
-- За даними автора: 254 ккал на порцію, Б/Ж/В 13/11/21 г.
-## Мої нотатки

@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 548, protein: 36.2, fat: 21.8, carbs: 49.9 }
 nutrition_per_100g: { kcal: 138, protein: 9.1, fat: 5.5, carbs: 12.5 }
 cooked_g_est: 398
 nutrition_status: повний
+author_nutrition: { kcal: 440, protein: 36, fat: 14, carbs: 40, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -38,6 +39,4 @@ photo: img/pasta-u-vershkovomu-sousi.jpg
 6. Овочі протуши разом з куркою або додай свіжими.
 ## Поради
 - Раціон 1550 ккал, тиждень 1, день 3–4, обід.
-- За даними автора: 440 ккал на порцію, Б/Ж/В 36/14/40 г.
 - Заміни в тій самій вазі: куряче філе → телятина, кролик, індичка або риба; морожені овочі → будь-які інші.
-## Мої нотатки

@@ -1,25 +1,33 @@
-"""Валідує recipes/*.md, генерує data/recipes.json і вбудовує дані в site/index.html.
+"""Валідує recipes/*.md і збирає сторінку: site/src (шаблон, стилі, скрипти) + дані → один файл site/index.html.
+
+Побіжно пише data/recipes.json і data/guides.json. Усе зібране в git не зберігається.
 
 Запуск: python scripts/build.py [--check]   (--check: тільки валідація, без запису)
 """
 import datetime as dt
 import json
+import math
 import re
 import sys
+from pathlib import Path
 
 from recipe_lib import (
-    CATEGORIES, DATA_DIR, GUIDES_DIR, ROOT, NUTRIENT_KEYS, NUTRITION_STATUSES, SITE_FILE, SOURCE_TYPES,
+    CATEGORIES, DATA_DIR, GUIDES_DIR, NOTES_DIR, ROOT, NUTRIENT_KEYS, NUTRITION_STATUSES, SCHEMA, SITE_FILE, SOURCE_TYPES,
     STATUSES, SUBCATEGORIES, UNITS, parse_stages, parse_steps, read_recipe, recipe_files, sections, utf8_stdout,
 )
 
+import cooking
+from measures import entry_for, grams, is_home, load_map, load_products, norm, product_of
+
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 TAG_RE = re.compile(r"^[a-zа-яіїєґʼ'0-9]+(-[a-zа-яіїєґʼ'0-9]+)*$")
-MARKER_RE = re.compile(r"(<!-- DATA:START -->)(.*?)(<!-- DATA:END -->)", re.S)
+# вихідний код сторінки лежить поруч зі скриптами (це код, а не дані книги): шаблон, стилі й скрипти за розділами
+SRC_DIR = Path(__file__).resolve().parent.parent / "site" / "src"
 WARNINGS = []
 REQUIRED = ["id", "title", "source", "category", "tags", "servings", "time", "ingredients",
             "nutrition_per_serving", "nutrition_status", "status", "rating", "added"]
 OPTIONAL = ["subcategory", "photo", "videos", "related", "form_cm",
-            "cooked_g", "nutrition_per_100g", "cooked_g_est", "nutrition_notes"]
+            "cooked_g", "nutrition_per_100g", "cooked_g_est", "nutrition_notes", "nutrition_missing", "author_nutrition"]
 
 
 def is_num(v):
@@ -157,8 +165,12 @@ def validate(meta, body, stem):
         errs.append("розділ '## Кроки' порожній: кроки нумерованим списком 1. 2. 3.")
     else:
         errs += validate_stages(secs["Кроки"], ings if isinstance(ings, list) else [])
-    if "Мої нотатки" not in secs:
-        errs.append("у тілі немає розділу '## Мої нотатки'")
+    if AUTHOR_PROSE_RE.search(secs.get("Поради", "")):
+        errs.append("дані автора записано реченням у «Порадах»: вони мають бути полем author_nutrition "
+                    "(перенести: python scripts/migrate_author_nutrition.py)")
+    if "Мої нотатки" in secs:
+        errs.append(f"розділ '## Мої нотатки' більше не живе в рецепті: нотатки лежать у notes/{stem}.md "
+                    "(перенести: python scripts/migrate_notes.py)")
     return errs
 
 
@@ -232,22 +244,99 @@ def validate_optional(meta):
             errs.append("nutrition_per_100g: має бути { kcal, protein, fat, carbs }")
         elif any(n100[k] is not None and (not is_num(n100[k]) or n100[k] < 0) for k in NUTRIENT_KEYS):
             errs.append("nutrition_per_100g: невідʼємні числа або null")
-    nn = meta.get("nutrition_notes")
-    if nn is not None and (not isinstance(nn, list) or not all(isinstance(x, str) for x in nn)):
-        errs.append("nutrition_notes: список рядків")
+    an = meta.get("author_nutrition")
+    if an is not None:
+        if not isinstance(an, dict) or set(an) != set(NUTRIENT_KEYS) | {"per"}:
+            errs.append("author_nutrition: має бути { kcal, protein, fat, carbs, per }")
+        else:
+            if not is_num(an["kcal"]) or an["kcal"] <= 0:
+                errs.append("author_nutrition.kcal: додатне число")
+            if any(an[k] is not None and (not is_num(an[k]) or an[k] < 0) for k in ("protein", "fat", "carbs")):
+                errs.append("author_nutrition: білки, жири, вуглеводи — невідʼємні числа або null")
+            if an["per"] not in AUTHOR_PER:
+                errs.append(f"author_nutrition.per '{an['per']}': дозволено {', '.join(AUTHOR_PER)}")
+    for key in ("nutrition_notes", "nutrition_missing"):
+        nn = meta.get(key)
+        if nn is not None and (not isinstance(nn, list) or not all(isinstance(x, str) for x in nn)):
+            errs.append(f"{key}: список рядків")
     return errs
 
 
-def to_record(meta, body):
+def js_round(x, digits=0):
+    """Округлення, як Math.round у браузері: половина — вгору."""
+    k = 10 ** digits
+    v = math.floor(x * k + 0.5) / k
+    return int(v) if digits == 0 else v
+
+
+def page_ingredient(ing, mapping, products):
+    """Інгредієнт для сторінки: продукт, вага в грамах (та сама, що в КБЖВ), вага на тарілці після готування, «є вдома»."""
+    out = dict(ing)
+    product = product_of(ing["name"], products)
+    if product != norm(ing["name"]):
+        out["product"] = product  # немає поля — продукт збігається з назвою
+    if is_home(ing["name"]) or is_home(product):
+        out["home"] = True
+    g = grams(ing, mapping)
+    if g:
+        out["grams"] = js_round(g, 1)
+        entry = entry_for(ing, mapping) or {}
+        cooked, how = cooking.plate_weight(entry.get("fdc_name"), ing["name"], ing.get("note") or "", g)
+        if how:
+            out["plate_grams"], out["plate_how"] = js_round(cooked, 1), how
+    return out
+
+
+# старий запис даних автора реченням у «Порадах»: тепер це поле author_nutrition
+AUTHOR_PROSE_RE = re.compile(r"За даними автора: [0-9.,]+ ккал на (порцію|100 г)")
+AUTHOR_PER = ["порція", "100г"]
+
+
+def shown_nutrition(rec, author):
+    """КБЖВ на 100 г, які показує сторінка, і звідки вони (src).
+
+    calc — повний розрахунок за USDA; author — автор дав на 100 г; author-est — автор дав на порцію,
+    перераховано через вагу страви; partial — неповний розрахунок.
+    """
+    h = rec.get("nutrition_per_100g") or {}
+    calc = {k: h.get(k) for k in NUTRIENT_KEYS}
+    if h.get("kcal") is not None and rec["nutrition_status"] == "повний":
+        return {**calc, "src": "calc"}
+    if author and author["kcal"] is not None:
+        if author["per"] == "100г":
+            return {**{k: author[k] for k in NUTRIENT_KEYS}, "src": "author"}
+        # вага страви: з джерела, інакше більша з двох оцінок. Сума інгредієнтів у г/мл не бачить штук (яйця, овочі),
+        # а оцінка розрахунку — непідтверджених продуктів; менша з них давала 800+ ккал на 100 г
+        units = {"г": 1, "кг": 1000, "мл": 1, "л": 1000}
+        raw = sum(i["qty"] * units[i["unit"]] for i in rec["ingredients"] if is_num(i.get("qty")) and i.get("unit") in units)
+        weight = rec.get("cooked_g") or max(raw, rec.get("cooked_g_est") or 0)
+        if weight:
+            k = 100 * (rec.get("servings") or 1) / weight
+            # понад 900 ккал на 100 г не буває (це чистий жир): вага явно неповна, лишаємо розрахунок
+            if author["kcal"] * k <= 900:
+                scaled = {x: None if author[x] is None else js_round(author[x] * k, 1) for x in ("protein", "fat", "carbs")}
+                return {"kcal": js_round(author["kcal"] * k), **scaled, "src": "author-est"}
+    if h.get("kcal") is not None:
+        return {**calc, "src": "partial"}
+    return None
+
+
+def to_record(meta, body, mapping, products):
     secs = sections(body)
     rec = dict(meta)
+    rec["ingredients"] = [page_ingredient(i, mapping, products) for i in meta["ingredients"]]
     rec["added"] = str(meta["added"])
     rec["steps"] = parse_steps(secs.get("Кроки", ""))
     stages = parse_stages(secs.get("Кроки", ""))
     if stages:
         rec["stages"] = stages
     rec["tips"] = secs.get("Поради", "")
-    rec["notes"] = secs.get("Мої нотатки", "")
+    note = NOTES_DIR / f"{meta['id']}.md"
+    rec["notes"] = note.read_text(encoding="utf-8").strip() if note.is_file() else ""
+    author = meta.get("author_nutrition")
+    shown = shown_nutrition(rec, author)
+    if shown:
+        rec["nutrition_shown"] = shown
     return rec
 
 
@@ -285,11 +374,30 @@ def load_guides(problems):
     return sorted(guides, key=lambda g: (g["section"], g["order"]))
 
 
+def assemble_page(data):
+    """Один самодостатній site/index.html із site/src: шаблон + style.css + js/*.js (за іменами, в одній функції) + дані."""
+    template = (SRC_DIR / "index.html").read_text(encoding="utf-8")
+    style = (SRC_DIR / "style.css").read_text(encoding="utf-8").rstrip("\n")
+    scripts = sorted((SRC_DIR / "js").glob("*.js"))
+    body = "\n\n".join(f"// ===== {p.name} =====\n{p.read_text(encoding='utf-8').rstrip()}" for p in scripts)
+    script = "(function () {\n'use strict';\n\n" + body.replace("</script", "<\\/script") + "\n})();"
+    parts = {"<!-- BUILD:STYLE -->": style, "<!-- BUILD:DATA -->": data, "<!-- BUILD:SCRIPT -->": script}
+    for mark, content in parts.items():
+        if template.count(mark) != 1:
+            print(f"У {SRC_DIR / 'index.html'} має бути рівно один маркер {mark}")
+            sys.exit(1)
+    # одним проходом: текст рецептів чи скриптів може випадково містити сам маркер
+    return re.sub("|".join(map(re.escape, parts)), lambda m: parts[m.group()], template)
+
+
 def main():
     utf8_stdout()
     check_only = "--check" in sys.argv
     files = recipe_files()
     records, problems, seen = [], {}, {}
+    mapping = load_map()
+    products, product_errs = load_products()
+    new_names = set()
     for path in files:
         try:
             meta, body = read_recipe(path)
@@ -297,21 +405,31 @@ def main():
         except ValueError as e:
             errs = [str(e)]
         if errs:
-            problems[path.name] = errs
+            problems[f"recipes/{path.name}"] = errs
             continue
         key = meta["title"].strip().lower()
         if key in seen:
-            problems[path.name] = [f"така сама назва, як у {seen[key]}"]
+            problems[f"recipes/{path.name}"] = [f"така сама назва, як у {seen[key]}"]
             continue
         seen[key] = path.name
-        records.append(to_record(meta, body))
+        records.append(to_record(meta, body, mapping, products))
+        new_names.update(norm(i["name"]) for i in meta["ingredients"] if norm(i["name"]) not in products)
 
+    stems = {p.stem for p in files}
+    for note in sorted(NOTES_DIR.glob("*.md")):
+        if note.stem not in stems:
+            WARNINGS.append(f"notes/{note.name}: нотатка до рецепта, якого немає в книзі")
+    if product_errs:
+        problems["data/products.json"] = product_errs
+    if new_names and products:
+        WARNINGS.append("назви інгредієнтів, яких немає в data/products.json (допиши до наявного продукту або новим): "
+                        + ", ".join(sorted(new_names)))
     guides = load_guides(problems)
     recipe_ids, guide_ids = {r["id"] for r in records}, {g["id"] for g in guides}
     for c in recipe_ids & guide_ids:
         problems[f"guides/{c}.md"] = ["id збігається з id рецепта"]
     ids = recipe_ids | guide_ids
-    for item, prefix in [(r, "") for r in records] + [(g, "guides/") for g in guides]:
+    for item, prefix in [(r, "recipes/") for r in records] + [(g, "guides/") for g in guides]:
         missing = [x for x in item.get("related") or [] if x not in ids]
         if missing:
             problems[prefix + item["id"] + ".md"] = [f"related: немає рецептів чи статей {', '.join(missing)}"]
@@ -319,7 +437,7 @@ def main():
     if problems:
         print(f"Помилки валідації ({len(problems)} з {len(files)} файлів):")
         for name, errs in problems.items():
-            print(f"\n  {name if name.startswith('guides/') else 'recipes/' + name}")
+            print(f"\n  {name}")
             for e in errs:
                 print(f"    - {e}")
         print("\nНічого не записано. Виправ і запусти ще раз.")
@@ -336,16 +454,12 @@ def main():
     (DATA_DIR / "recipes.json").write_text(payload + "\n", encoding="utf-8")
     (DATA_DIR / "guides.json").write_text(json.dumps(guides, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    html = SITE_FILE.read_text(encoding="utf-8")
-    if not MARKER_RE.search(html):
-        print(f"У {SITE_FILE} немає маркерів <!-- DATA:START --> / <!-- DATA:END -->")
-        sys.exit(1)
-    inline = json.dumps(records, ensure_ascii=False).replace("</", "<\\/")
-    inline_g = json.dumps(guides, ensure_ascii=False).replace("</", "<\\/")
-    block = (f'\n<script id="recipes-data" type="application/json">{inline}</script>\n'
-             f'<script id="guides-data" type="application/json">{inline_g}</script>\n')
-    html = MARKER_RE.sub(lambda m: m.group(1) + block + m.group(3), html, count=1)
-    SITE_FILE.write_text(html, encoding="utf-8", newline="\n")
+    blocks = {"schema-data": SCHEMA, "products-data": products, "recipes-data": records, "guides-data": guides}
+    data = "\n".join(f'<script id="{name}" type="application/json">'
+                     + json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + "</script>"
+                     for name, value in blocks.items())
+    SITE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    SITE_FILE.write_text(assemble_page(data), encoding="utf-8", newline="\n")
     print("Записано data/recipes.json, data/guides.json і site/index.html")
 
 

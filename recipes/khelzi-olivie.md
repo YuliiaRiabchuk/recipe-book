@@ -29,6 +29,7 @@ related: [likarska-kovbasa]
 nutrition_per_serving: { kcal: 309, protein: 28.1, fat: 10.2, carbs: 26.4 }
 nutrition_per_100g: { kcal: 77, protein: 7.0, fat: 2.5, carbs: 6.6 }
 nutrition_status: повний
+author_nutrition: { kcal: 77, protein: 8, fat: 2, carbs: 6, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -43,5 +44,4 @@ added: 2026-10-16
 7. Подрібни жовтки ножем і посип ними салат зверху.
 ## Поради
 - Замість курячого філе можна взяти домашню [[likarska-kovbasa]].
-- За даними автора: 77 ккал на 100 г, Б/Ж/В 8/2/6 г. Вага страви 800 г.
-## Мої нотатки
+- Вага страви 800 г.

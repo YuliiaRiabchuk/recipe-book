@@ -27,9 +27,10 @@ ingredients:
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/sochevychnyi-sup-z-indychkoiu-ta-lymonom.jpg
 nutrition_per_serving: { kcal: 466, protein: 50.2, fat: 8.2, carbs: 49.3 }
-nutrition_per_100g: { kcal: 82, protein: 8.9, fat: 1.4, carbs: 8.7 }
-cooked_g_est: 566
+nutrition_per_100g: { kcal: 81, protein: 8.8, fat: 1.4, carbs: 8.6 }
+cooked_g_est: 573
 nutrition_status: повний
+author_nutrition: { kcal: 458, protein: 49, fat: 10, carbs: 43, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,5 +44,3 @@ added: 2026-11-15
 6. Посип кропом і подавай гарячим.
 ## Поради
 - Розділ книги: Білкові супи.
-- За даними автора: 458 ккал на порцію, Б/Ж/В 49/10/43 г.
-## Мої нотатки

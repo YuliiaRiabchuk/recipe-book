@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 632, protein: 43.4, fat: 43.6, carbs: 32.1 }
 nutrition_per_100g: { kcal: 100, protein: 6.9, fat: 6.9, carbs: 5.1 }
 cooked_g_est: 632
 nutrition_status: повний
+author_nutrition: { kcal: 643, protein: 41, fat: 42, carbs: 38, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 - Розділ книги: Вегетаріанські вечері.
 - Подача: сік лимона й зелень.
 - P.S. Тофу додаємо в кінці, щоб не розвалився й не з’їв соус.
-- За даними автора: 643 ккал на порцію, Б/Ж/В 41/42/38 г.
-## Мої нотатки

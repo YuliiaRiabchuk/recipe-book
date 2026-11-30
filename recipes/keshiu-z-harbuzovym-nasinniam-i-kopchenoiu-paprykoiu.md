@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 398, protein: 14.2, fat: 32.5, carbs: 18.4 }
 nutrition_per_100g: { kcal: 545, protein: 19.5, fat: 44.6, carbs: 25.2 }
 cooked_g_est: 73
 nutrition_status: повний
+author_nutrition: { kcal: 400, protein: 14, fat: 32, carbs: 20, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,5 +35,3 @@ added: 2026-11-15
 3. Повністю охолодь на деку, щоб суміш стала сухою та хрусткою.
 ## Поради
 - Розділ книги: Хрусткі снеки.
-- За даними автора: 400 ккал на порцію, Б/Ж/В 14/32/20 г.
-## Мої нотатки

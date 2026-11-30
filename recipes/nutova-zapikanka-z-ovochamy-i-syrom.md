@@ -25,10 +25,11 @@ ingredients:
   - { name: перець, qty: null, unit: "", note: "за смаком" }
   - { name: трави, qty: 2, unit: г, note: "" }
 photo: img/nutova-zapikanka-z-ovochamy-i-syrom.jpg
-nutrition_per_serving: { kcal: 685, protein: 31.9, fat: 28.0, carbs: 86.0 }
-nutrition_per_100g: { kcal: 92, protein: 4.3, fat: 3.8, carbs: 11.6 }
+nutrition_per_serving: { kcal: 700, protein: 32.2, fat: 29.9, carbs: 85.1 }
+nutrition_per_100g: { kcal: 94, protein: 4.3, fat: 4.0, carbs: 11.5 }
 cooked_g_est: 743
 nutrition_status: повний
+author_nutrition: { kcal: 754, protein: 35, fat: 32, carbs: 86, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 5. Запікай 16 хв при 190°C, потім 2 хв при 210°C. Дай постояти 3 хв і подавай.
 ## Поради
 - Розділ книги: Ситні запечені обіди.
-- За даними автора: 754 ккал на порцію, Б/Ж/В 35/32/86 г.
-## Мої нотатки

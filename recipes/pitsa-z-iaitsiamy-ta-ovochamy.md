@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 611, protein: 36.8, fat: 28.2, carbs: 57.2 }
 nutrition_per_100g: { kcal: 142, protein: 8.5, fat: 6.5, carbs: 13.3 }
 cooked_g_est: 431
 nutrition_status: повний
+author_nutrition: { kcal: 590, protein: 38, fat: 24, carbs: 56, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Street-style сніданки.
 - P.S.: якщо піта дуже м'яка, підсуш її в духовці 2 хв перед додаванням начинки.
-- За даними автора: 590 ккал на порцію, Б/Ж/В 38/24/56 г.
-## Мої нотатки

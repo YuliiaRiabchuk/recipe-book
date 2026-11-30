@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 710, protein: 33.8, fat: 37.5, carbs: 62.1 }
 nutrition_per_100g: { kcal: 168, protein: 8.0, fat: 8.9, carbs: 14.6 }
 cooked_g_est: 424
 nutrition_status: повний
+author_nutrition: { kcal: 700, protein: 33, fat: 35, carbs: 65, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Street-style сніданки.
 - P.S.: обов'язково прогрій тортилью перед згортанням, холодна тортилья легше тріскається.
-- За даними автора: 700 ккал на порцію, Б/Ж/В 33/35/65 г.
-## Мої нотатки

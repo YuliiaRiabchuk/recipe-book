@@ -19,10 +19,11 @@ ingredients:
   - { name: чорний мелений перець, qty: 0.12, unit: ч.л., note: "за бажанням" }
   - { name: сушений орегано, qty: 0.25, unit: ч.л., note: "або базилік, за бажанням" }
 photo: img/snidankova-kesadylia-z-syrom-i-iaitsem.jpg
-nutrition_per_serving: { kcal: 433, protein: 24.6, fat: 24.5, carbs: 28.3 }
-nutrition_per_100g: { kcal: 262, protein: 14.9, fat: 14.8, carbs: 17.2 }
+nutrition_per_serving: { kcal: 469, protein: 25.3, fat: 29.1, carbs: 26.3 }
+nutrition_per_100g: { kcal: 285, protein: 15.3, fat: 17.6, carbs: 16.0 }
 cooked_g_est: 165
 nutrition_status: повний
+author_nutrition: { kcal: 485, protein: 29, fat: 30, carbs: 26, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,5 +35,3 @@ added: 2026-11-15
 4. За бажанням посип сушеними спеціями й подавай гарячим.
 ## Поради
 - Розділ книги: Street-style сніданки.
-- За даними автора: 485 ккал на порцію, Б/Ж/В 29/30/26 г.
-## Мої нотатки

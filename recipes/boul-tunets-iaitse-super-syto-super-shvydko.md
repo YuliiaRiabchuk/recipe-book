@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 409, protein: 39.3, fat: 21.4, carbs: 18.0 }
 nutrition_per_100g: { kcal: 64, protein: 6.2, fat: 3.4, carbs: 2.8 }
 cooked_g_est: 637
 nutrition_status: повний
+author_nutrition: { kcal: 481, protein: 49, fat: 22, carbs: 20, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 4. Збери боул: овочі, тунець, яйця. Полий заправкою, додай зелень.
 ## Поради
 - Ідеальна вечеря «коли нема сил», але треба якісно.
-- За даними автора: 481 ккал на порцію, Б/Ж/В 49/22/20 г.
-## Мої нотатки

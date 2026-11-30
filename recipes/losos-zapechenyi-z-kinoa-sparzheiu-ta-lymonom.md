@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 595, protein: 37.1, fat: 30.0, carbs: 46.3 }
 nutrition_per_100g: { kcal: 126, protein: 7.9, fat: 6.4, carbs: 9.8 }
 cooked_g_est: 471
 nutrition_status: повний
+author_nutrition: { kcal: 589, protein: 37, fat: 29, carbs: 47, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 5. Поклади лосось на кіноа, посип кропом і петрушкою, перед подачею збризни кількома краплями лимонного соку.
 ## Поради
 - Розділ книги: Риба та морепродукти.
-- За даними автора: 589 ккал на порцію, Б/Ж/В 37/29/47 г.
-## Мої нотатки

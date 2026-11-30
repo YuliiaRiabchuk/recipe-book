@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 473, protein: 38.8, fat: 20.1, carbs: 33.9 }
 nutrition_per_100g: { kcal: 152, protein: 12.4, fat: 6.4, carbs: 10.9 }
 cooked_g_est: 312
 nutrition_status: повний
+author_nutrition: { kcal: 469, protein: 37, fat: 23, carbs: 35, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +38,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Хлібні сніданки.
 - Варіації: замість курки — індичка або смажена телятина; замість песто — авокадо-паста.
-- За даними автора: 469 ккал на порцію, Б/Ж/В 37/23/35 г.
-## Мої нотатки

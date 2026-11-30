@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 439, protein: 23.3, fat: 22.4, carbs: 38.1 }
 nutrition_per_100g: { kcal: 159, protein: 8.5, fat: 8.1, carbs: 13.8 }
 cooked_g_est: 276
 nutrition_status: повний
+author_nutrition: { kcal: 581, protein: 22, fat: 41, carbs: 43, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 5. Додай руколу: листя залиш цілим або порви руками.
 ## Поради
 - Розділ книги: Сніданки країн світу.
-- За даними автора: 581 ккал на порцію, Б/Ж/В 22/41/43 г.
-## Мої нотатки

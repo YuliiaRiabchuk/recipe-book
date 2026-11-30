@@ -23,10 +23,11 @@ ingredients:
   - { name: кумин, qty: 0.4, unit: г, note: "мелений" }
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
 photo: img/nachos-iz-batatu-z-kvasoleiu-ta-iohurtom.jpg
-nutrition_per_serving: { kcal: 495, protein: 22.5, fat: 13.9, carbs: 72.8 }
-nutrition_per_100g: { kcal: 117, protein: 5.3, fat: 3.3, carbs: 17.3 }
+nutrition_per_serving: { kcal: 484, protein: 23.0, fat: 12.5, carbs: 72.8 }
+nutrition_per_100g: { kcal: 115, protein: 5.4, fat: 3.0, carbs: 17.2 }
 cooked_g_est: 422
 nutrition_status: повний
+author_nutrition: { kcal: 498, protein: 22, fat: 13, carbs: 75, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +39,3 @@ added: 2026-11-15
 4. Додай сальсу, йогурт і нарізану зелену цибулю, подавай одразу.
 ## Поради
 - Розділ книги: Хрусткі снеки.
-- За даними автора: 498 ккал на порцію, Б/Ж/В 22/13/75 г.
-## Мої нотатки

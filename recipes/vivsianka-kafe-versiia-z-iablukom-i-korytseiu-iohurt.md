@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 570, protein: 27.0, fat: 20.6, carbs: 73.5 }
 nutrition_per_100g: { kcal: 101, protein: 4.8, fat: 3.6, carbs: 13.0 }
 cooked_g_est: 567
 nutrition_status: повний
+author_nutrition: { kcal: 614, protein: 21, fat: 29, carbs: 70, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 ## Поради
 - Якщо каша швидко густіє, додай 1–2 ст.л. гарячої води й перемішай.
 - Варіація: замість горіхів насіння гарбуза або соняшника.
-- За даними автора: 614 ккал на порцію, Б/Ж/В 21/29/70 г.
-## Мої нотатки

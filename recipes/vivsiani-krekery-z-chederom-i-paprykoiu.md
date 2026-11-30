@@ -22,9 +22,11 @@ ingredients:
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/vivsiani-krekery-z-chederom-i-paprykoiu.jpg
 nutrition_per_serving: { kcal: 412, protein: 17.8, fat: 18.3, carbs: 45.6 }
-nutrition_per_100g: { kcal: 382, protein: 16.4, fat: 16.9, carbs: 42.2 }
-cooked_g_est: 108
+nutrition_per_100g: { kcal: 474, protein: 20.4, fat: 21.0, carbs: 52.4 }
+cooked_g_est: 87
 nutrition_status: повний
+author_nutrition: { kcal: 416, protein: 19, fat: 18, carbs: 44, per: порція }
+nutrition_notes: ["хрумка випічка: вага готового — суха речовина інгредієнтів"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +37,3 @@ added: 2026-11-15
 3. Запікай 15–18 хв за 180°C до золотистого кольору. Перед подаванням повністю охолоди.
 ## Поради
 - Розділ книги: Хрусткі домашні снеки.
-- За даними автора: 416 ккал на порцію, Б/Ж/В 19/18/44 г.
-## Мої нотатки

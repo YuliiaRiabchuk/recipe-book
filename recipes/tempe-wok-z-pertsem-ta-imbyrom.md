@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 553, protein: 38.0, fat: 30.8, carbs: 42.8 }
 nutrition_per_100g: { kcal: 111, protein: 7.6, fat: 6.2, carbs: 8.6 }
 cooked_g_est: 500
 nutrition_status: повний
+author_nutrition: { kcal: 568, protein: 38, fat: 28, carbs: 44, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 - Розділ книги: Вегетаріанські вечері.
 - Подача: посип кунжутом.
 - P.S. Темпе має щільну структуру, рум’яна скоринка тут реально робить смак набагато кращим.
-- За даними автора: 568 ккал на порцію, Б/Ж/В 38/28/44 г.
-## Мої нотатки

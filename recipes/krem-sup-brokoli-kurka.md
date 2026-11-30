@@ -23,10 +23,11 @@ ingredients:
   - { name: лимон, qty: 10, unit: г, note: "" }
   - { name: зелень, qty: 6, unit: г, note: "" }
 photo: img/krem-sup-brokoli-kurka.jpg
-nutrition_per_serving: { kcal: 410, protein: 49.9, fat: 13.4, carbs: 25.4 }
-nutrition_per_100g: { kcal: 59, protein: 7.2, fat: 1.9, carbs: 3.7 }
+nutrition_per_serving: { kcal: 424, protein: 49.3, fat: 15.2, carbs: 25.4 }
+nutrition_per_100g: { kcal: 61, protein: 7.1, fat: 2.2, carbs: 3.7 }
 cooked_g_est: 692
 nutrition_status: повний
+author_nutrition: { kcal: 411, protein: 50, fat: 12, carbs: 27, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 - Розділ книги: Супи та рагу.
 - Подача: зелень.
 - Це густий крем-суп: якщо хочеш рідший, додай ще 50 мл гарячої води вже в тарілці.
-- За даними автора: 411 ккал на порцію, Б/Ж/В 50/12/27 г.
-## Мої нотатки

@@ -26,9 +26,10 @@ ingredients:
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/sochevytsia-z-buriakom-rukoloiu-fetoiu-ta-kyslomolochnym.jpg
 nutrition_per_serving: { kcal: 669, protein: 35.3, fat: 33.4, carbs: 62.1 }
-nutrition_per_100g: { kcal: 121, protein: 6.4, fat: 6.0, carbs: 11.3 }
-cooked_g_est: 552
+nutrition_per_100g: { kcal: 116, protein: 6.1, fat: 5.8, carbs: 10.7 }
+cooked_g_est: 579
 nutrition_status: повний
+author_nutrition: { kcal: 688, protein: 39, fat: 37, carbs: 52, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Бобові та зернові як основа.
 - Якщо буряк сирий, додай до загального часу ще 45–60 хв.
-- За даними автора: 688 ккал на порцію, Б/Ж/В 39/37/52 г.
-## Мої нотатки

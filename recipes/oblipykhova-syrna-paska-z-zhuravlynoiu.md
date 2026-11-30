@@ -21,8 +21,8 @@ ingredients:
   - { name: білий шоколад, qty: 40, unit: г, part: обліпихова маса, note: "" }
   - { name: яйця, qty: 55, unit: г, part: вершкова маса, note: "1 шт, С0" }
 photo: img/oblipykhova-syrna-paska-z-zhuravlynoiu.jpg
-nutrition_per_serving: { kcal: 1893, protein: 71.3, fat: 85.2, carbs: 223.8 }
-nutrition_per_100g: { kcal: 171, protein: 6.4, fat: 7.7, carbs: 20.3 }
+nutrition_per_serving: { kcal: 2102, protein: 71.0, fat: 109.7, carbs: 222.3 }
+nutrition_per_100g: { kcal: 190, protein: 6.4, fat: 9.9, carbs: 20.1 }
 cooked_g_est: 1105
 nutrition_status: повний
 status: спробувати
@@ -47,4 +47,3 @@ added: 2026-10-16
 ## Поради
 - Вихід близько 950 г. Форма 12 см по дну і 12 см у висоту.
 - Нестійку форму зафіксуй гумками або харчовою плівкою.
-## Мої нотатки

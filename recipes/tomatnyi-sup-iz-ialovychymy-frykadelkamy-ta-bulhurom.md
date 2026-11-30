@@ -30,6 +30,7 @@ photo: img/tomatnyi-sup-iz-ialovychymy-frykadelkamy-ta-bulhurom.jpg
 nutrition_per_serving: { kcal: 449, protein: 31.6, fat: 19.2, carbs: 39.6 }
 nutrition_per_100g: { kcal: 78, protein: 5.5, fat: 3.3, carbs: 6.9 }
 nutrition_status: повний
+author_nutrition: { kcal: 471, protein: 33.1, fat: 18.8, carbs: 45.5, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,5 +44,3 @@ added: 2026-11-15
 ## Поради
 - Суп густий: якщо треба, додай 15–30 мл гарячої води.
 - Вихід — близько 575 г на порцію.
-- За даними автора: 471 ккал на порцію, Б/Ж/В 33.1/18.8/45.5 г.
-## Мої нотатки

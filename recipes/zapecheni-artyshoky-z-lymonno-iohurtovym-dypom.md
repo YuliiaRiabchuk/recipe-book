@@ -25,10 +25,11 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/zapecheni-artyshoky-z-lymonno-iohurtovym-dypom.jpg
-nutrition_per_serving: { kcal: 398, protein: 23.0, fat: 15.5, carbs: 45.4 }
-nutrition_per_100g: { kcal: 118, protein: 6.9, fat: 4.6, carbs: 13.5 }
+nutrition_per_serving: { kcal: 381, protein: 23.7, fat: 13.4, carbs: 45.4 }
+nutrition_per_100g: { kcal: 113, protein: 7.0, fat: 4.0, carbs: 13.5 }
 cooked_g_est: 336
 nutrition_status: повний
+author_nutrition: { kcal: 404, protein: 22, fat: 20, carbs: 35, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,5 +40,3 @@ added: 2026-11-15
 3. Для дипу змішай йогурт, лимонний сік і цедру, подрібнену петрушку та сіль. Подавай із теплими артишоками.
 ## Поради
 - Розділ книги: Овочеві перекуси, дипи та намазки.
-- За даними автора: 404 ккал на порцію, Б/Ж/В 22/20/35 г.
-## Мої нотатки

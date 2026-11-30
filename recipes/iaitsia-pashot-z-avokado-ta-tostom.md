@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 410, protein: 21.5, fat: 21.9, carbs: 33.4 }
 nutrition_per_100g: { kcal: 165, protein: 8.7, fat: 8.8, carbs: 13.4 }
 cooked_g_est: 248
 nutrition_status: повний
+author_nutrition: { kcal: 441, protein: 20, fat: 24, carbs: 37, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Яєчні та сирні вечері.
 - P.S. Вода має бути не бурлячою, а м’якою, тоді пашот виходить акуратний.
-- За даними автора: 441 ккал на порцію, Б/Ж/В 20/24/37 г.
-## Мої нотатки

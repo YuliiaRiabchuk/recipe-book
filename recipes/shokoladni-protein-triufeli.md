@@ -16,10 +16,11 @@ ingredients:
   - { name: кисломолочний сир, qty: 100, unit: г, note: "5 %" }
   - { name: еритритол, qty: 25, unit: г, note: "" }
 photo: img/shokoladni-protein-triufeli.jpg
-nutrition_per_serving: { kcal: 22, protein: 3.8, fat: 0.3, carbs: 1.7 }
-nutrition_per_100g: { kcal: 140, protein: 24.6, fat: 2.0, carbs: 11.2 }
+nutrition_per_serving: { kcal: 24, protein: 3.9, fat: 0.6, carbs: 1.5 }
+nutrition_per_100g: { kcal: 154, protein: 25.0, fat: 4.1, carbs: 9.4 }
 cooked_g_est: 185
 nutrition_status: повний
+author_nutrition: { kcal: 55, protein: 5.2, fat: 2.3, carbs: 2.7, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 5. Обкачай у какао й охолоди 30 хв.
 ## Поради
 - Розділ книги: Десерти з протеїном.
-- За даними автора: 55 ккал на порцію, Б/Ж/В 5.2/2.3/2.7 г.
-## Мої нотатки

@@ -32,6 +32,7 @@ nutrition_per_serving: { kcal: 598, protein: 47.2, fat: 29.2, carbs: 41.0 }
 nutrition_per_100g: { kcal: 104, protein: 8.2, fat: 5.1, carbs: 7.2 }
 cooked_g_est: 573
 nutrition_status: повний
+author_nutrition: { kcal: 542, protein: 55, fat: 20, carbs: 39, per: порція }
 nutrition_notes: ["фарш з філе індички: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -46,5 +47,3 @@ added: 2026-11-15
 6. На тарілку виклади кіноа, зверху кебаб. Додай шпинат, редис і чері, посип зеленню та полий соусом.
 ## Поради
 - Розділ книги: Середземноморські та «кафешні».
-- За даними автора: 542 ккал на порцію, Б/Ж/В 55/20/39 г.
-## Мої нотатки

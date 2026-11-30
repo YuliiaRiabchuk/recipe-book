@@ -25,8 +25,8 @@ ingredients:
 photo: img/pana-kota-z-yahidnoiu-nachynkoiu.jpg
 videos:
   - { title: "Бонус. Пана-кота з ягідною начинкою", file: "sources/telegram/chizkeik-intensyv/video_files/IMG_0141.MOV", url: "https://drive.google.com/file/d/1nnRjkHGJeHdB2Ve_JASN0DWpVmHkajod/view" }
-nutrition_per_serving: { kcal: 333, protein: 6.2, fat: 16.3, carbs: 41.4 }
-nutrition_per_100g: { kcal: 167, protein: 3.1, fat: 8.1, carbs: 20.7 }
+nutrition_per_serving: { kcal: 626, protein: 5.8, fat: 50.7, carbs: 39.3 }
+nutrition_per_100g: { kcal: 313, protein: 2.9, fat: 25.3, carbs: 19.7 }
 nutrition_status: повний
 status: спробувати
 rating: null
@@ -49,4 +49,3 @@ added: 2026-10-16
 - Виходить 4 порції по 200 г.
 - Готовий десерт зберігається 72 години.
 - Лимонний сік є в списку інгредієнтів начинки, але кроки техкарти його не згадують. Логічно додати разом з ягодами.
-## Мої нотатки

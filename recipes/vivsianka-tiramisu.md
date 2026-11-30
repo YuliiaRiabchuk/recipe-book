@@ -20,10 +20,11 @@ ingredients:
   - { name: еспресо, qty: 40, unit: мл, note: "або розчинна кава" }
   - { name: арахісова паста, qty: 15, unit: г, note: "" }
   - { name: малина, qty: 50, unit: г, note: "або інші ягоди, для смаку й прикраси" }
-nutrition_per_serving: { kcal: 530, protein: 19.3, fat: 16.3, carbs: 84.9 }
-nutrition_per_100g: { kcal: 115, protein: 4.2, fat: 3.5, carbs: 18.4 }
+nutrition_per_serving: { kcal: 506, protein: 20.2, fat: 13.2, carbs: 84.8 }
+nutrition_per_100g: { kcal: 109, protein: 4.4, fat: 2.9, carbs: 18.4 }
 cooked_g_est: 462
 nutrition_status: повний
+author_nutrition: { kcal: 495, protein: 15, fat: 17, carbs: 61, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -40,6 +41,4 @@ photo: img/vivsianka-tiramisu.jpg
 8. Прикрась ягодами за бажанням.
 ## Поради
 - Раціон 1550 ккал, тиждень 3, день 5–6, сніданок.
-- За даними автора: 495 ккал на порцію, Б/Ж/В 15/17/61 г.
 - Заміни (у тій же кількості): рослинне молоко ↔ коров'яче; йогурт → грецький або інший густий, краще безлактозний; мед → сироп агави або кленовий; какао → кероб; банан, малина → інші фрукти чи ягоди.
-## Мої нотатки

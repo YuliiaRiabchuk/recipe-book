@@ -19,10 +19,11 @@ ingredients:
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
   - { name: сіль, qty: 1, unit: дрібка, note: "" }
 photo: img/shokoladno-syrni-fadzh-kvadraty.jpg
-nutrition_per_serving: { kcal: 482, protein: 25.1, fat: 25.5, carbs: 45.0 }
-nutrition_per_100g: { kcal: 208, protein: 10.8, fat: 11.0, carbs: 19.4 }
+nutrition_per_serving: { kcal: 523, protein: 26.4, fat: 31.9, carbs: 39.8 }
+nutrition_per_100g: { kcal: 225, protein: 11.4, fat: 13.8, carbs: 17.1 }
 cooked_g_est: 232
 nutrition_status: повний
+author_nutrition: { kcal: 534, protein: 32, fat: 33, carbs: 33, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Десерти.
 - Плюс 1 година на охолодження.
-- За даними автора: 534 ккал на порцію, Б/Ж/В 32/33/33 г.
-## Мої нотатки

@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 555, protein: 47.0, fat: 15.8, carbs: 56.7 }
 nutrition_per_100g: { kcal: 116, protein: 9.8, fat: 3.3, carbs: 11.9 }
 cooked_g_est: 478
 nutrition_status: повний
+author_nutrition: { kcal: 521, protein: 46, fat: 14, carbs: 53, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +38,3 @@ added: 2026-11-15
 4. Подавай: паста з куркою, поруч салат, зверху насіння.
 ## Поради
 - Розділ книги: Паста й локшина з білком.
-- За даними автора: 521 ккал на порцію, Б/Ж/В 46/14/53 г.
-## Мої нотатки

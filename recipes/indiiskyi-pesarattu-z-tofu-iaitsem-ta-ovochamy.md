@@ -27,10 +27,11 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чилі, qty: null, unit: "", note: "за смаком" }
 photo: img/indiiskyi-pesarattu-z-tofu-iaitsem-ta-ovochamy.jpg
-nutrition_per_serving: { kcal: 388, protein: 31.4, fat: 14.3, carbs: 38.1 }
-nutrition_per_100g: { kcal: 91, protein: 7.4, fat: 3.4, carbs: 9.0 }
+nutrition_per_serving: { kcal: 378, protein: 31.8, fat: 13.1, carbs: 38.1 }
+nutrition_per_100g: { kcal: 89, protein: 7.5, fat: 3.1, carbs: 9.0 }
 cooked_g_est: 424
 nutrition_status: повний
+author_nutrition: { kcal: 385, protein: 32, fat: 13, carbs: 39, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,5 +45,3 @@ added: 2026-11-15
 6. Змішай йогурт із м'ятою, рештою кінзи та лимонним соком. Виклади начинку на млинець, склади й подай із соусом.
 ## Поради
 - Плюс 6 годин замочування маша.
-- За даними автора: 385 ккал на порцію, Б/Ж/В 32/13/39 г.
-## Мої нотатки

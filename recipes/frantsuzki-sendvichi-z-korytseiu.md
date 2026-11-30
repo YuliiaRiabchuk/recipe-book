@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 366, protein: 14.7, fat: 16.6, carbs: 39.5 }
 nutrition_per_100g: { kcal: 199, protein: 8.0, fat: 9.0, carbs: 21.5 }
 cooked_g_est: 184
 nutrition_status: повний
+author_nutrition: { kcal: 382, protein: 18, fat: 20, carbs: 46, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,5 +35,3 @@ added: 2026-11-15
 4. Подавай теплими, за бажанням додай мед або цукор.
 ## Поради
 - Розділ книги: Класичні солодкі сніданки.
-- За даними автора: 382 ккал на порцію, Б/Ж/В 18/20/46 г.
-## Мої нотатки

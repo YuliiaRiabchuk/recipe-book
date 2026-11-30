@@ -23,10 +23,11 @@ ingredients:
   - { name: пластівці чилі, qty: 0.2, unit: г, note: "" }
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
 photo: img/nori-roly-z-krevetkamy-manho-ta-laimovym-iohurtom.jpg
-nutrition_per_serving: { kcal: 253, protein: 30.2, fat: 6.4, carbs: 21.5 }
-nutrition_per_100g: { kcal: 70, protein: 8.4, fat: 1.8, carbs: 6.0 }
+nutrition_per_serving: { kcal: 242, protein: 30.6, fat: 5.0, carbs: 21.5 }
+nutrition_per_100g: { kcal: 67, protein: 8.5, fat: 1.4, carbs: 6.0 }
 cooked_g_est: 361
 nutrition_status: повний
+author_nutrition: { kcal: 246, protein: 29, fat: 5, carbs: 24, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,6 +37,3 @@ added: 2026-11-15
 2. Манго, огірок і моркву наріж тонкою соломкою. Йогурт змішай із соком лайма, подрібненою кінзою та дрібкою солі.
 3. Листи норі змасти йогуртовим соусом, залишивши вільним дальній край. Виклади креветки, манго та овочі, щільно скрути.
 4. Змочи край водою, закріпи роли й наріж порційними шматочками.
-## Поради
-- За даними автора: 246 ккал на порцію, Б/Ж/В 29/5/24 г.
-## Мої нотатки

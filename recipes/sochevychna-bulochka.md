@@ -22,9 +22,10 @@ ingredients:
   - { name: кунжут, qty: 3, unit: г, note: "для прикраси" }
 photo: img/sochevychna-bulochka.jpg
 nutrition_per_serving: { kcal: 361, protein: 13.4, fat: 9.3, carbs: 55.9 }
-nutrition_per_100g: { kcal: 335, protein: 12.4, fat: 8.6, carbs: 51.7 }
-cooked_g_est: 108
+nutrition_per_100g: { kcal: 301, protein: 11.2, fat: 7.7, carbs: 46.6 }
+cooked_g_est: 120
 nutrition_status: повний
+author_nutrition: { kcal: 233, protein: 9.9, fat: 8.3, carbs: 28.1, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 - Розділ книги: Булочки для бургерів.
 - Без глютену: замість 55 г пшеничного борошна бери 28 г рисового й 27 г кукурудзяного.
 - Порція 130 г: 303 ккал. Замочування 7 год, робота 1 год 13 хв, випікання 19 хв.
-- За даними автора: 233 ккал на 100 г, Б/Ж/В 9.9/8.3/28.1 г.
-## Мої нотатки

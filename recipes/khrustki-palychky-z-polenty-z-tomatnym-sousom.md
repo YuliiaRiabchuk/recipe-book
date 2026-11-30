@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 363, protein: 11.2, fat: 12.6, carbs: 55.1 }
 nutrition_per_100g: { kcal: 100, protein: 3.1, fat: 3.5, carbs: 15.2 }
 cooked_g_est: 363
 nutrition_status: повний
+author_nutrition: { kcal: 360, protein: 12, fat: 13, carbs: 53, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,5 +41,3 @@ added: 2026-11-15
 4. Для соусу прогрій томати, томатну пасту, олію, часник і сіль 6–8 хв, додай базилік і подавай з гарячими паличками.
 ## Поради
 - Розділ книги: Хрусткі снеки.
-- За даними автора: 360 ккал на порцію, Б/Ж/В 12/13/53 г.
-## Мої нотатки

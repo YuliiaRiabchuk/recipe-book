@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 381, protein: 42.4, fat: 16.3, carbs: 18.1 }
 nutrition_per_100g: { kcal: 66, protein: 7.3, fat: 2.8, carbs: 3.1 }
 cooked_g_est: 577
 nutrition_status: повний
+author_nutrition: { kcal: 354, protein: 44, fat: 16, carbs: 33, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +39,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Легкі вечері з овочами.
 - Тепла курка «розкриває» рукколу: смак стає яскравішим без зайвих калорій.
-- За даними автора: 354 ккал на порцію, Б/Ж/В 44/16/33 г.
-## Мої нотатки

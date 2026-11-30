@@ -17,10 +17,11 @@ ingredients:
   - { name: огірок, qty: 80, unit: г, note: "" }
   - { name: листя салату, qty: 15, unit: г, note: "15–50 г, або рукола; овочів і зелені можна більше" }
   - { name: гірчиця, qty: 8, unit: г, note: "2 ч.л." }
-nutrition_per_serving: { kcal: 352, protein: 25.7, fat: 13.0, carbs: 33.3 }
-nutrition_per_100g: { kcal: 137, protein: 10.0, fat: 5.1, carbs: 12.9 }
+nutrition_per_serving: { kcal: 364, protein: 25.9, fat: 14.6, carbs: 32.6 }
+nutrition_per_100g: { kcal: 141, protein: 10.1, fat: 5.6, carbs: 12.6 }
 cooked_g_est: 258
 nutrition_status: повний
+author_nutrition: { kcal: 357, protein: 28, fat: 14, carbs: 29, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -34,7 +35,5 @@ photo: img/sendvich-z-shynkoiu-ta-syrom.jpg
 5. Накрий другою скибочкою і розріж навпіл.
 ## Поради
 - Раціон 1550 ккал, тиждень 3, день 1–2, сніданок.
-- За даними автора: 357 ккал на порцію, Б/Ж/В 28/14/29 г.
 - Заміни (у тій же кількості): хліб → рисові хлібці, лаваш або інший хліб; огірок → інші овочі; листя салату → шпинат, рукола або інша зелень.
 - Якщо огірка й салату забагато для сендвіча, виклади їх поруч і їж уприкуску.
-## Мої нотатки

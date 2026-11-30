@@ -17,10 +17,12 @@ ingredients:
   - { name: листя салату, qty: 20, unit: г, note: "" }
   - { name: помідор свіжий, qty: 40, unit: г, note: "" }
 photo: img/proteinovyi-sendvich-z-indychkoiu.jpg
-nutrition_per_serving: { kcal: 347, protein: 32.3, fat: 4.5, carbs: 43.7 }
-nutrition_per_100g: { kcal: 152, protein: 14.1, fat: 2.0, carbs: 19.1 }
-cooked_g_est: 229
+nutrition_per_serving: { kcal: 370, protein: 37.0, fat: 4.8, carbs: 43.7 }
+nutrition_per_100g: { kcal: 152, protein: 15.2, fat: 2.0, carbs: 17.9 }
+cooked_g_est: 244
 nutrition_status: повний
+author_nutrition: { kcal: 141, protein: 16.7, fat: 5.8, carbs: 5.4, per: 100г }
+nutrition_notes: ["індичка: вага готового продукту, пораховано як 80 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +34,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Корисний хліб.
 - Порція 250 г: 352 ккал. Підготовка 5 хв, приготування 5 хв.
-- За даними автора: 141 ккал на 100 г, Б/Ж/В 16.7/5.8/5.4 г.
-## Мої нотатки

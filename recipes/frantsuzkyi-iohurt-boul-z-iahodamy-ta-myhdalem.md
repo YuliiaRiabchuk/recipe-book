@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 429, protein: 26.9, fat: 22.0, carbs: 35.5 }
 nutrition_per_100g: { kcal: 100, protein: 6.2, fat: 5.1, carbs: 8.2 }
 cooked_g_est: 431
 nutrition_status: повний
+author_nutrition: { kcal: 476, protein: 20, fat: 29, carbs: 39, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 4. Додай насіння льону й корицю.
 ## Поради
 - Розділ книги: Сніданки країн світу.
-- За даними автора: 476 ккал на порцію, Б/Ж/В 20/29/39 г.
-## Мої нотатки

@@ -26,10 +26,11 @@ ingredients:
   - { name: огірок, qty: 120, unit: г, note: "" }
   - { name: помідор, qty: 130, unit: г, note: "" }
 photo: img/nutovi-kotletky-falafel-lait-z-sousom-takhini-iohurt.jpg
-nutrition_per_serving: { kcal: 648, protein: 34.9, fat: 26.1, carbs: 73.3 }
-nutrition_per_100g: { kcal: 101, protein: 5.4, fat: 4.0, carbs: 11.4 }
+nutrition_per_serving: { kcal: 624, protein: 35.8, fat: 23.0, carbs: 73.3 }
+nutrition_per_100g: { kcal: 97, protein: 5.6, fat: 3.6, carbs: 11.4 }
 cooked_g_est: 644
 nutrition_status: повний
+author_nutrition: { kcal: 587, protein: 33, fat: 21, carbs: 62, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Котлетки та фрикадельки.
 - Кімчі (30 г) додасть пікантності та ферментованої глибини; невелика порція практично не змінює калорійність, але робить смак «дорогим».
-- За даними автора: 587 ккал на порцію, Б/Ж/В 33/21/62 г.
-## Мої нотатки

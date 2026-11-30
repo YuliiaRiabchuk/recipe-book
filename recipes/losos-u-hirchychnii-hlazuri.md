@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 431, protein: 32.4, fat: 24.5, carbs: 24.8 }
 nutrition_per_100g: { kcal: 115, protein: 8.7, fat: 6.6, carbs: 6.6 }
 cooked_g_est: 374
 nutrition_status: повний
+author_nutrition: { kcal: 437, protein: 32, fat: 24, carbs: 26, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,5 +41,3 @@ added: 2026-11-15
 - Розділ книги: Рибні страви.
 - Подача: броколі посип кропом, лосось збризни лимоном.
 - P.S. Якщо хочеш менш солодкий смак, зменш мед до 3 г, а глазур залиш.
-- За даними автора: 437 ккал на порцію, Б/Ж/В 32/24/26 г.
-## Мої нотатки

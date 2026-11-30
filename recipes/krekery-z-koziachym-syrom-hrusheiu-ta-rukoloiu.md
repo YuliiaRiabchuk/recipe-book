@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 404, protein: 16.4, fat: 20.8, carbs: 41.5 }
 nutrition_per_100g: { kcal: 177, protein: 7.2, fat: 9.1, carbs: 18.2 }
 cooked_g_est: 228
 nutrition_status: повний
+author_nutrition: { kcal: 381, protein: 17, fat: 23, carbs: 31, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 5. Полий медом, посип горіхами й чорним перцем.
 ## Поради
 - Розділ книги: Хрумкі перекуси на крекерах.
-- За даними автора: 381 ккал на порцію, Б/Ж/В 17/23/31 г.
-## Мої нотатки

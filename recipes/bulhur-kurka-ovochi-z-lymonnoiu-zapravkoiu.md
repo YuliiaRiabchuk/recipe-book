@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 646, protein: 52.1, fat: 16.7, carbs: 78.3 }
 nutrition_per_100g: { kcal: 86, protein: 6.9, fat: 2.2, carbs: 10.4 }
 cooked_g_est: 752
 nutrition_status: повний
+author_nutrition: { kcal: 649, protein: 54, fat: 13, carbs: 78, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,5 +44,3 @@ added: 2026-11-15
 - Розділ книги: Повноцінна тарілка: крупа + білок.
 - Подача: булгур з куркою й овочами.
 - Овочі не туши: саме швидке обсмаження дає «ресторанний» хруст і смак.
-- За даними автора: 649 ккал на порцію, Б/Ж/В 54/13/78 г.
-## Мої нотатки

@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 542, protein: 46.6, fat: 30.5, carbs: 25.4 }
 nutrition_per_100g: { kcal: 100, protein: 8.6, fat: 5.6, carbs: 4.7 }
 cooked_g_est: 542
 nutrition_status: повний
+author_nutrition: { kcal: 538, protein: 49, fat: 27, carbs: 28, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Білкові вечері з птиці.
 - P.S. Якщо соус занадто рідкий, зніми кришку на останні 2 хв і випаріть на середньому вогні.
-- За даними автора: 538 ккал на порцію, Б/Ж/В 49/27/28 г.
-## Мої нотатки

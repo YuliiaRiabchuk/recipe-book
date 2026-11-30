@@ -16,10 +16,11 @@ ingredients:
   - { name: еритритол, qty: 40, unit: г, note: "" }
   - { name: ванільний екстракт, qty: 2, unit: мл, note: "" }
 photo: img/morozyvo-vyshnia-iohurt.jpg
-nutrition_per_serving: { kcal: 65, protein: 4.1, fat: 2.2, carbs: 7.7 }
-nutrition_per_100g: { kcal: 66, protein: 4.2, fat: 2.2, carbs: 7.9 }
+nutrition_per_serving: { kcal: 55, protein: 4.5, fat: 0.9, carbs: 7.7 }
+nutrition_per_100g: { kcal: 56, protein: 4.6, fat: 0.9, carbs: 7.8 }
 cooked_g_est: 492
 nutrition_status: повний
+author_nutrition: { kcal: 100, protein: 3, fat: 1.5, carbs: 8.6, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 5. Перед подачею залиш на 3–5 хв при кімнатній температурі. Подавай у креманках.
 ## Поради
 - Розділ книги: Морозиво та сорбети без цукру.
-- За даними автора: 100 ккал на 100 г, Б/Ж/В 3/1.5/8.6 г.
-## Мої нотатки

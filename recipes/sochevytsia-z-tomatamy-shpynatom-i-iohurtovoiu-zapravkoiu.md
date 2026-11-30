@@ -24,9 +24,10 @@ ingredients:
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/sochevytsia-z-tomatamy-shpynatom-i-iohurtovoiu-zapravkoiu.jpg
 nutrition_per_serving: { kcal: 577, protein: 39.9, fat: 12.9, carbs: 81.2 }
-nutrition_per_100g: { kcal: 89, protein: 6.2, fat: 2.0, carbs: 12.5 }
-cooked_g_est: 647
+nutrition_per_100g: { kcal: 83, protein: 5.8, fat: 1.9, carbs: 11.7 }
+cooked_g_est: 692
 nutrition_status: повний
+author_nutrition: { kcal: 620, protein: 41, fat: 20, carbs: 74, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 1. У книзі кроки для цієї страви надруковано з іншого рецепта (запечені овочі з нутом і соусом тахіні), тож способу приготування від автора немає. Інгредієнти й КБЖВ — зі сторінки.
 ## Поради
 - Розділ книги: Бобові та зернові як основа.
-- За даними автора: 620 ккал на порцію, Б/Ж/В 41/20/74 г.
-## Мої нотатки

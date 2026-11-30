@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 407, protein: 22.0, fat: 21.9, carbs: 33.2 }
 nutrition_per_100g: { kcal: 147, protein: 8.0, fat: 7.9, carbs: 12.0 }
 cooked_g_est: 276
 nutrition_status: повний
+author_nutrition: { kcal: 298, protein: 20, fat: 11, carbs: 33, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 5. Додай базилік, бальзамічний крем і чорний перець.
 ## Поради
 - Розділ книги: Хрумкі перекуси на крекерах.
-- За даними автора: 298 ккал на порцію, Б/Ж/В 20/11/33 г.
-## Мої нотатки

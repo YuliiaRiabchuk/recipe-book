@@ -27,10 +27,11 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/kotletky-z-chornoi-kvasoli-i-kukurudzy-z-avokadovym-sousom.jpg
-nutrition_per_serving: { kcal: 470, protein: 21.7, fat: 19.2, carbs: 57.6 }
-nutrition_per_100g: { kcal: 133, protein: 6.1, fat: 5.4, carbs: 16.3 }
+nutrition_per_serving: { kcal: 463, protein: 22.0, fat: 18.2, carbs: 57.6 }
+nutrition_per_100g: { kcal: 131, protein: 6.2, fat: 5.2, carbs: 16.3 }
 cooked_g_est: 354
 nutrition_status: повний
+author_nutrition: { kcal: 464, protein: 22, fat: 19, carbs: 56, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 4. Для соусу розімни авокадо з йогуртом, соком лайма, подрібненою кінзою та сіллю.
 ## Поради
 - Розділ книги: Ситні рослинні перекуси.
-- За даними автора: 464 ккал на порцію, Б/Ж/В 22/19/56 г.
-## Мої нотатки

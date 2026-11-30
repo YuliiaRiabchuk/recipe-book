@@ -22,8 +22,8 @@ ingredients:
 photo: img/frantsuzkyi-bahet-na-zakvastsi.jpg
 related: [pshenychna-zakvaska-100-volohosti, formuvannia-i-nadrizy, dodatkovi-inhredienty, metody-vypikannia]
 nutrition_per_serving: { kcal: 476, protein: 14.8, fat: 1.8, carbs: 97.4 }
-nutrition_per_100g: { kcal: 222, protein: 6.9, fat: 0.8, carbs: 45.4 }
-cooked_g_est: 858
+nutrition_per_100g: { kcal: 227, protein: 7.1, fat: 0.9, carbs: 46.4 }
+cooked_g_est: 840
 nutrition_status: повний
 status: спробувати
 rating: null
@@ -44,4 +44,3 @@ added: 2026-10-16
 ## Поради
 - Рецепт розраховано на 3–5 багетів.
 - Солод покращує ферментацію і якість випічки.
-## Мої нотатки

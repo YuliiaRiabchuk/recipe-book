@@ -18,6 +18,7 @@ nutrition_per_serving: { kcal: 198, protein: 4.8, fat: 10.5, carbs: 25.2 }
 nutrition_per_100g: { kcal: 116, protein: 2.8, fat: 6.2, carbs: 14.8 }
 cooked_g_est: 170
 nutrition_status: повний
+author_nutrition: { kcal: 198, protein: 5, fat: 10, carbs: 23, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -30,7 +31,5 @@ photo: img/iabluko-z-arakhisovoiu-pastoiu.jpg
 4. Посип корицею.
 ## Поради
 - Раціон 1550 ккал, тиждень 3, день 5–6, перекус.
-- За даними автора: 198 ккал на порцію, Б/Ж/В 5/10/23 г.
 - Заміни (у тій же кількості): яблуко → інші фрукти (груша, ківі, манго та ін.).
 - Замість арахісової пасти можна зʼїсти яблуко з 20 г екстрачорного шоколаду.
-## Мої нотатки

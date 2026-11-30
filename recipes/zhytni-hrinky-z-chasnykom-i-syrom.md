@@ -11,15 +11,16 @@ tags: [перекус, швидко, в-духовці, вегетаріансь
 servings: 1
 time: { prep: null, cook: 10 }
 ingredients:
-  - { name: житній хліб, qty: null, unit: "", note: "2 скибки" }
+  - { name: житній хліб, qty: 2, unit: шт, note: "2 скибки" }
   - { name: часник, qty: 1, unit: зубчик, note: "" }
   - { name: твердий сир, qty: 30, unit: г, note: "" }
   - { name: оливкова олія, qty: 5, unit: мл, note: "" }
 photo: img/zhytni-hrinky-z-chasnykom-i-syrom.jpg
-nutrition_per_serving: { kcal: 134, protein: 7.3, fat: 10.5, carbs: 2.7 }
-nutrition_per_100g: { kcal: 361, protein: 19.8, fat: 28.5, carbs: 7.2 }
-cooked_g_est: 37
+nutrition_per_serving: { kcal: 318, protein: 13.1, fat: 15.0, carbs: 32.6 }
+nutrition_per_100g: { kcal: 315, protein: 13.0, fat: 14.8, carbs: 32.2 }
+cooked_g_est: 101
 nutrition_status: повний
+author_nutrition: { kcal: 262, protein: 11, fat: 13, carbs: 24, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,5 +32,3 @@ added: 2026-11-15
 4. Присип натертим сиром і дай трохи розплавитися.
 ## Поради
 - Розділ книги: Тісто здорове / традиційне.
-- За даними автора: 262 ккал на порцію, Б/Ж/В 11/13/24 г.
-## Мої нотатки

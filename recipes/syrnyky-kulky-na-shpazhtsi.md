@@ -17,10 +17,11 @@ ingredients:
   - { name: ягоди, qty: 60, unit: г, note: "для соусу" }
   - { name: ванілін, qty: 1, unit: дрібка, note: "" }
 photo: img/syrnyky-kulky-na-shpazhtsi.jpg
-nutrition_per_serving: { kcal: 398, protein: 32.9, fat: 8.3, carbs: 47.9 }
-nutrition_per_100g: { kcal: 126, protein: 10.5, fat: 2.6, carbs: 15.2 }
+nutrition_per_serving: { kcal: 450, protein: 34.5, fat: 16.4, carbs: 41.4 }
+nutrition_per_100g: { kcal: 143, protein: 11.0, fat: 5.2, carbs: 13.1 }
 cooked_g_est: 315
 nutrition_status: повний
+author_nutrition: { kcal: 470, protein: 40, fat: 17, carbs: 37, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 4. Розімни ягоди в соус, наштрикни кульки на шпажки й подавай із соусом.
 ## Поради
 - Розділ книги: Сирне та молочне.
-- За даними автора: 470 ккал на порцію, Б/Ж/В 40/17/37 г.
-## Мої нотатки

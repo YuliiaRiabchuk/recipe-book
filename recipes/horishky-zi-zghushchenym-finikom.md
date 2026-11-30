@@ -29,6 +29,7 @@ photo: img/horishky-zi-zghushchenym-finikom.jpg
 nutrition_per_serving: { kcal: 2302, protein: 62.3, fat: 122.3, carbs: 266.1 }
 nutrition_per_100g: { kcal: 360, protein: 9.7, fat: 19.1, carbs: 41.6 }
 nutrition_status: повний
+author_nutrition: { kcal: 362, protein: 8, fat: 20, carbs: 41, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -47,5 +48,4 @@ added: 2026-10-16
 1. Наповни половинки начинкою й зʼєднай попарно.
 2. Виклади на тарілку й посип какао або кокосовою стружкою.
 ## Поради
-- За даними автора: 362 ккал на 100 г, Б/Ж/В 8/20/41 г. Вага готової страви 640 г.
-## Мої нотатки
+- Вага готової страви 640 г.

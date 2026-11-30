@@ -19,6 +19,7 @@ nutrition_per_serving: { kcal: 112, protein: 3.3, fat: 5.6, carbs: 14.1 }
 nutrition_per_100g: { kcal: 86, protein: 2.5, fat: 4.3, carbs: 10.8 }
 cooked_g_est: 130
 nutrition_status: повний
+author_nutrition: { kcal: 131, protein: 3, fat: 4, carbs: 16, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -30,7 +31,5 @@ photo: img/morkviani-palychky-z-khumusom.jpg
 3. Вмочуй моркву в хумус.
 ## Поради
 - Раціон 1550 ккал, тиждень 3, день 1–2, перекус.
-- За даними автора: 131 ккал на порцію, Б/Ж/В 3/4/16 г.
 - Заміни (у тій же кількості): морква → інші овочі (огірок без шкірки, болгарський перець).
 - Хумус — паста з нуту. Авторка радить спершу взяти магазинний, а не робити вдома.
-## Мої нотатки

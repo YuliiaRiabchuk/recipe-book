@@ -27,9 +27,10 @@ ingredients:
   - { name: зелень, qty: 8, unit: г, note: "" }
 photo: img/chyli-lait-z-kvasoleiu-ta-pertsem.jpg
 nutrition_per_serving: { kcal: 669, protein: 54.0, fat: 24.3, carbs: 61.9 }
-nutrition_per_100g: { kcal: 86, protein: 7.0, fat: 3.1, carbs: 8.0 }
-cooked_g_est: 776
+nutrition_per_100g: { kcal: 82, protein: 6.6, fat: 3.0, carbs: 7.6 }
+cooked_g_est: 813
 nutrition_status: повний
+author_nutrition: { kcal: 685, protein: 52, fat: 29, carbs: 58, per: порція }
 nutrition_notes: ["яловичий фарш: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -47,5 +48,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Бобові страви.
 - P.S. Для ніжнішого смаку зменш чилі до 0,5 г або прибери повністю.
-- За даними автора: 685 ккал на порцію, Б/Ж/В 52/29/58 г.
-## Мої нотатки

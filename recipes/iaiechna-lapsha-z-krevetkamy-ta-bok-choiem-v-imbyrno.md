@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 433, protein: 40.3, fat: 10.1, carbs: 47.6 }
 nutrition_per_100g: { kcal: 86, protein: 8.0, fat: 2.0, carbs: 9.4 }
 cooked_g_est: 506
 nutrition_status: повний
+author_nutrition: { kcal: 481, protein: 47, fat: 10, carbs: 53, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,5 +40,3 @@ added: 2026-11-15
 5. Додай лапшу, влий соєвий соус і сік лайма, перемішай. Поверни креветки на 30–60 сек, посип кунжутом і подавай.
 ## Поради
 - Розділ книги: Азійська лапша.
-- За даними автора: 481 ккал на порцію, Б/Ж/В 47/10/53 г.
-## Мої нотатки

@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 615, protein: 35.9, fat: 32.7, carbs: 42.1 }
 nutrition_per_100g: { kcal: 214, protein: 12.5, fat: 11.3, carbs: 14.6 }
 cooked_g_est: 288
 nutrition_status: повний
+author_nutrition: { kcal: 604, protein: 36, fat: 31, carbs: 42, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -37,6 +38,4 @@ photo: img/khelzi-karbonara.jpg
 6. На гарячі спагеті поклади сирий жовток, посоли й поперчи.
 ## Поради
 - Раціон 1550 ккал, тиждень 4, день 5–6, обід.
-- За даними автора: 604 ккал на порцію, Б/Ж/В 36/31/42 г.
 - Заміни (у тій же кількості): куряче філе → телятина, філе кролика чи індички.
-## Мої нотатки

@@ -5,20 +5,20 @@
 ## кабачкова ікра
 Рецепти: kabachkova-ikra-na-khlibtsi
 Запит у FDC: `squash caviar (no USDA analog)`
-1. `2685570` Squash, winter, butternut, raw (Foundation) — 48 ккал/100 г
-2. `2685571` Squash, winter, acorn, raw (Foundation) — 49 ккал/100 г
-3. `2727579` Squash, spaghetti, peeled, seeded, raw (Foundation)
+1. `174188` Fish, caviar, black and red, granular (SR Legacy) — 264 ккал/100 г
+2. `169705` Oats (Includes foods for USDA's Food Distribution Program) (SR Legacy) — 389 ккал/100 г
+3. `173414` Cheese, cheddar (Includes foods for USDA's Food Distribution Program) (SR Legacy) — 403 ккал/100 г
 
 ## мухаммара
 Рецепти: krekery-z-mukhammaroiu-ta-khrustkym-nutom
 Запит у FDC: `muhammara (no USDA analog)`
-1. `175190` Beans, great northern, mature seeds, raw (Includes foods for USDA's Food Distribution Program) (SR Legacy) — 339 ккал/100 г
-2. `170894` Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program) (SR Legacy) — 59 ккал/100 г
-3. `169345` Corn, sweet, yellow, canned, no salt added, solids and liquids (Includes foods for USDA's Food Distribution Program) (SR Legacy) — 61 ккал/100 г
+1. `169705` Oats (Includes foods for USDA's Food Distribution Program) (SR Legacy) — 389 ккал/100 г
+2. `173414` Cheese, cheddar (Includes foods for USDA's Food Distribution Program) (SR Legacy) — 403 ккал/100 г
+3. `171688` Apples, raw, with skin (Includes foods for USDA's Food Distribution Program) (SR Legacy) — 52 ккал/100 г
 
 ## основа з цвітної капусти
 Рецепти: pitsa-chotyry-syry, pitsa-z-saliami-ta-ovochamy
 Запит у FDC: `cauliflower pizza crust (no USDA analog)`
-1. `169390` Cauliflower, green, cooked, no salt added (SR Legacy) — 32 ккал/100 г
-2. `2685573` Cauliflower, raw (Foundation) — 28 ккал/100 г
-3. `169986` Cauliflower, raw (SR Legacy) — 25 ккал/100 г
+1. `172041` PIZZA HUT 12" Cheese Pizza, Pan Crust (SR Legacy) — 280 ккал/100 г
+2. `173280` PIZZA HUT 12" Pepperoni Pizza, Pan Crust (SR Legacy) — 298 ккал/100 г
+3. `173291` PIZZA HUT 14" Cheese Pizza, Pan Crust (SR Legacy) — 276 ккал/100 г

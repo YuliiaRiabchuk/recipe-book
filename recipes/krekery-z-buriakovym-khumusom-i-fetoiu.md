@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 459, protein: 17.8, fat: 30.6, carbs: 33.7 }
 nutrition_per_100g: { kcal: 211, protein: 8.2, fat: 14.1, carbs: 15.5 }
 cooked_g_est: 217
 nutrition_status: повний
+author_nutrition: { kcal: 402, protein: 17, fat: 22, carbs: 32, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 5. Посип гарбузовим насінням, петрушкою та чорним перцем.
 ## Поради
 - Розділ книги: Хрумкі перекуси на крекерах.
-- За даними автора: 402 ккал на порцію, Б/Ж/В 17/22/32 г.
-## Мої нотатки

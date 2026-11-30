@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 410, protein: 28.6, fat: 26.1, carbs: 19.3 }
 nutrition_per_100g: { kcal: 93, protein: 6.5, fat: 5.9, carbs: 4.4 }
 cooked_g_est: 441
 nutrition_status: повний
+author_nutrition: { kcal: 401, protein: 27, fat: 24, carbs: 19, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,5 +40,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Легкі вечері з овочами.
 - Лосось не пересушуй: краще зняти на хвилину раніше, він дійде на теплі.
-- За даними автора: 401 ккал на порцію, Б/Ж/В 27/24/19 г.
-## Мої нотатки

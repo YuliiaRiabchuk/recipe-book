@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 476, protein: 21.3, fat: 32.0, carbs: 30.6 }
 nutrition_per_100g: { kcal: 164, protein: 7.4, fat: 11.0, carbs: 10.6 }
 cooked_g_est: 290
 nutrition_status: повний
+author_nutrition: { kcal: 476, protein: 21, fat: 32, carbs: 31, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,5 +35,3 @@ added: 2026-11-15
 3. Подавай на руколі, полий медом, посип подрібненими волоськими горіхами, чебрецем і чорним перцем.
 ## Поради
 - Розділ книги: Перекуси на шпажках.
-- За даними автора: 476 ккал на порцію, Б/Ж/В 21/32/31 г.
-## Мої нотатки

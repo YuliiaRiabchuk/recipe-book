@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 228, protein: 15.4, fat: 13.5, carbs: 11.5 }
 nutrition_per_100g: { kcal: 88, protein: 5.9, fat: 5.2, carbs: 4.4 }
 cooked_g_est: 259
 nutrition_status: повний
+author_nutrition: { kcal: 257, protein: 18, fat: 17, carbs: 12, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,6 +37,3 @@ added: 2026-11-15
 5. Влий суміш тонким шаром і готуй 2 хв на слабкому вогні.
 6. Акуратно згорни омлет рулетом, прогрій ще 30–40 секунд.
 7. Наріж рулет товстими скибками.
-## Поради
-- За даними автора: 257 ккал на порцію, Б/Ж/В 18/17/12 г.
-## Мої нотатки

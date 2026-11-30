@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 416, protein: 47.0, fat: 14.8, carbs: 25.0 }
 nutrition_per_100g: { kcal: 59, protein: 6.7, fat: 2.1, carbs: 3.6 }
 cooked_g_est: 701
 nutrition_status: повний
+author_nutrition: { kcal: 408, protein: 47, fat: 11, carbs: 27, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,5 +41,3 @@ added: 2026-11-15
 5. Пробий блендером, вимкни вогонь. Додай сіль, перець, паприку, часник і лимон, потім йогурт та зелень.
 ## Поради
 - Густий суп, ідеальний на вечерю: не «плаває» в тарілці.
-- За даними автора: 408 ккал на порцію, Б/Ж/В 47/11/27 г.
-## Мої нотатки

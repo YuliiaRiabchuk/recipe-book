@@ -19,10 +19,11 @@ ingredients:
   - { name: темний шоколад, qty: 8, unit: г, note: "70%" }
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
 photo: img/zhytni-krispy-z-shokoladnym-syrnym-kremom-i-vyshneiu.jpg
-nutrition_per_serving: { kcal: 280, protein: 13.9, fat: 4.7, carbs: 50.1 }
-nutrition_per_100g: { kcal: 124, protein: 6.2, fat: 2.1, carbs: 22.3 }
+nutrition_per_serving: { kcal: 303, protein: 14.6, fat: 8.4, carbs: 47.2 }
+nutrition_per_100g: { kcal: 135, protein: 6.5, fat: 3.7, carbs: 21.0 }
 cooked_g_est: 225
 nutrition_status: повний
+author_nutrition: { kcal: 313, protein: 17, fat: 9, carbs: 45, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,5 +34,3 @@ added: 2026-11-15
 3. Кріспи змасти шоколадним кремом, додай вишню та посип шоколадом.
 ## Поради
 - Розділ книги: Крекери, хлібці та хрусткі основи.
-- За даними автора: 313 ккал на порцію, Б/Ж/В 17/9/45 г.
-## Мої нотатки

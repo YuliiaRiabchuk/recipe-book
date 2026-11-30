@@ -28,9 +28,10 @@ ingredients:
   - { name: часник сушений, qty: 1, unit: г, note: "" }
 photo: img/boul-z-biloiu-kinoa-ta-file-biloi-ryby-brokoli-i-tsvitnoiu.jpg
 nutrition_per_serving: { kcal: 497, protein: 43.9, fat: 16.7, carbs: 44.3 }
-nutrition_per_100g: { kcal: 77, protein: 6.8, fat: 2.6, carbs: 6.9 }
-cooked_g_est: 647
+nutrition_per_100g: { kcal: 92, protein: 8.1, fat: 3.1, carbs: 8.2 }
+cooked_g_est: 539
 nutrition_status: повний
+author_nutrition: { kcal: 509, protein: 43, fat: 19, carbs: 44, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -45,5 +46,3 @@ added: 2026-11-15
 - Розділ книги: Поживні сніданки.
 - Соус додавай перед подачею, щоб рукола залишалась хрусткою.
 - Варіація: рибу можна замінити креветками, обсмаж їх 2–3 хв.
-- За даними автора: 509 ккал на порцію, Б/Ж/В 43/19/44 г.
-## Мої нотатки

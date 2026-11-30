@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 502, protein: 23.9, fat: 12.1, carbs: 79.5 }
 nutrition_per_100g: { kcal: 44, protein: 2.1, fat: 1.1, carbs: 7.0 }
 cooked_g_est: 1131
 nutrition_status: повний
+author_nutrition: { kcal: 493, protein: 26, fat: 10, carbs: 80, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,5 +44,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Бобові страви.
 - P.S. Якщо є час, замочи горох на 2–3 години, тоді вариться швидше й м’якше для ШКТ.
-- За даними автора: 493 ккал на порцію, Б/Ж/В 26/10/80 г.
-## Мої нотатки

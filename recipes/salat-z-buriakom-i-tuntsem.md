@@ -26,6 +26,7 @@ photo: img/salat-z-buriakom-i-tuntsem.jpg
 nutrition_per_serving: { kcal: 982, protein: 39.5, fat: 53.5, carbs: 103.9 }
 nutrition_per_100g: { kcal: 144, protein: 5.8, fat: 7.9, carbs: 15.3 }
 nutrition_status: повний
+author_nutrition: { kcal: 137, protein: 5, fat: 9, carbs: 10, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -42,5 +43,4 @@ added: 2026-10-16
 ## Поради
 - Майонез — див. розділ Соуси.
 - У змісті книги салат називається «Салат з буряком і тунцем», на сторінці рецепта — «Рубіновий шарм».
-- За даними автора: 137 ккал на 100 г, Б/Ж/В 5/9/10 г. Вага страви 680 г.
-## Мої нотатки
+- Вага страви 680 г.

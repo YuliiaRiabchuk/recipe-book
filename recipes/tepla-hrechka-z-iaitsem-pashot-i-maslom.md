@@ -18,10 +18,12 @@ ingredients:
   - { name: чорний мелений перець, qty: 0.12, unit: ч.л., note: "за бажанням" }
   - { name: лимонний сік, qty: 0.5, unit: ч.л., note: "за бажанням, для яйця пашот" }
 photo: img/tepla-hrechka-z-iaitsem-pashot-i-maslom.jpg
-nutrition_per_serving: { kcal: 663, protein: 24.0, fat: 16.9, carbs: 113.0 }
-nutrition_per_100g: { kcal: 129, protein: 4.7, fat: 3.3, carbs: 22.1 }
-cooked_g_est: 512
+nutrition_per_serving: { kcal: 317, protein: 12.2, fat: 14.2, carbs: 38.0 }
+nutrition_per_100g: { kcal: 149, protein: 5.8, fat: 6.7, carbs: 17.9 }
+cooked_g_est: 212
 nutrition_status: повний
+author_nutrition: { kcal: 439, protein: 18, fat: 25, carbs: 37, per: порція }
+nutrition_notes: ["гречка: вага готового продукту, пораховано як 50 г сухого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,5 +36,3 @@ added: 2026-11-15
 5. Подавай одразу, поки яйце ще тепле, а гречка з маслом ароматна.
 ## Поради
 - Розділ книги: Здорові сніданкові тарілки.
-- За даними автора: 439 ккал на порцію, Б/Ж/В 18/25/37 г.
-## Мої нотатки

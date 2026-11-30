@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 264, protein: 26.8, fat: 4.3, carbs: 32.6 }
 nutrition_per_100g: { kcal: 136, protein: 13.7, fat: 2.2, carbs: 16.7 }
 cooked_g_est: 195
 nutrition_status: повний
+author_nutrition: { kcal: 278, protein: 26, fat: 6, carbs: 33, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,5 +32,3 @@ added: 2026-11-15
 4. Подавай одразу. Банан заморожуй заздалегідь, приблизно за 3 год.
 ## Поради
 - Розділ книги: Заморожене/морозиво.
-- За даними автора: 278 ккал на порцію, Б/Ж/В 26/6/33 г.
-## Мої нотатки

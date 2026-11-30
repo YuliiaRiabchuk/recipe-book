@@ -23,9 +23,10 @@ ingredients:
   - { name: вода, qty: 50, unit: мл, part: начинка, note: "для желатину" }
 photo: img/chizkeik-bez-zapikannia.jpg
 form_cm: 18
-nutrition_per_serving: { kcal: 151, protein: 6.9, fat: 6.8, carbs: 17.6 }
-nutrition_per_100g: { kcal: 201, protein: 9.1, fat: 9.1, carbs: 23.4 }
+nutrition_per_serving: { kcal: 157, protein: 7.1, fat: 7.9, carbs: 16.7 }
+nutrition_per_100g: { kcal: 209, protein: 9.4, fat: 10.5, carbs: 22.3 }
 nutrition_status: повний
+author_nutrition: { kcal: 245, protein: 10, fat: 13, carbs: 28, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -45,5 +46,4 @@ added: 2026-10-16
 ## Поради
 - Можна прикрасити замороженими ягодами, на калорійність це майже не вплине.
 - Форма 18–20 см. Кількість шматків автор не вказує, 12 — стандарт книги для форми 18 см.
-- За даними автора: 245 ккал на 100 г, Б/Ж/В 10/13/28 г. Вага готової страви 900 г.
-## Мої нотатки
+- Вага готової страви 900 г.

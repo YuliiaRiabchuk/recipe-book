@@ -16,10 +16,11 @@ ingredients:
   - { name: еритритол, qty: 20, unit: г, note: "" }
   - { name: мигдаль, qty: 12, unit: шт, note: "мигдальні горіхи" }
 photo: img/kulky-rafaello.jpg
-nutrition_per_serving: { kcal: 102, protein: 1.5, fat: 9.9, carbs: 3.1 }
-nutrition_per_100g: { kcal: 482, protein: 6.9, fat: 46.9, carbs: 14.6 }
+nutrition_per_serving: { kcal: 81, protein: 1.9, fat: 7.4, carbs: 2.9 }
+nutrition_per_100g: { kcal: 383, protein: 8.8, fat: 35.0, carbs: 13.7 }
 cooked_g_est: 254
 nutrition_status: повний
+author_nutrition: { kcal: 84, protein: 2.4, fat: 7.5, carbs: 2.8, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 5. Викладі на тарілку й охолоди в холодильнику 1 год.
 ## Поради
 - Розділ книги: Цукерки.
-- За даними автора: 84 ккал на порцію, Б/Ж/В 2.4/7.5/2.8 г.
-## Мої нотатки

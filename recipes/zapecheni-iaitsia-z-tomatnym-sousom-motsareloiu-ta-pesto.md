@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 531, protein: 31.7, fat: 31.6, carbs: 31.6 }
 nutrition_per_100g: { kcal: 138, protein: 8.3, fat: 8.2, carbs: 8.2 }
 cooked_g_est: 384
 nutrition_status: повний
+author_nutrition: { kcal: 550, protein: 32, fat: 35, carbs: 27, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Сніданки з яєць.
 - Замість пасати можна взяти дрібно нарізані помідори; підійдуть і мариновані, якщо не надто солоні.
-- За даними автора: 550 ккал на порцію, Б/Ж/В 32/35/27 г.
-## Мої нотатки

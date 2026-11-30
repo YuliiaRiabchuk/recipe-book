@@ -18,10 +18,11 @@ ingredients:
   - { name: еритритол, qty: 60, unit: г, note: "" }
   - { name: ванільний екстракт, qty: 2, unit: мл, note: "" }
 photo: img/chyzkeik-vyshnia-vanil.jpg
-nutrition_per_serving: { kcal: 214, protein: 6.3, fat: 18.8, carbs: 5.8 }
-nutrition_per_100g: { kcal: 228, protein: 6.8, fat: 20.0, carbs: 6.1 }
+nutrition_per_serving: { kcal: 88, protein: 8.8, fat: 3.7, carbs: 4.7 }
+nutrition_per_100g: { kcal: 94, protein: 9.4, fat: 3.9, carbs: 5.0 }
 cooked_g_est: 749
 nutrition_status: повний
+author_nutrition: { kcal: 94, protein: 9.4, fat: 3.9, carbs: 5.6, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 7. Зніми кільце, переклади на тарілку й наріж ножем, змоченим у гарячій воді.
 ## Поради
 - Розділ книги: Чізкейки із запіканням.
-- За даними автора: 94 ккал на порцію, Б/Ж/В 9.4/3.9/5.6 г.
-## Мої нотатки

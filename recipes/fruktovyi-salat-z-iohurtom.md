@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 256, protein: 7.0, fat: 5.3, carbs: 49.6 }
 nutrition_per_100g: { kcal: 64, protein: 1.7, fat: 1.3, carbs: 12.4 }
 cooked_g_est: 399
 nutrition_status: повний
+author_nutrition: { kcal: 249, protein: 7, fat: 4, carbs: 56, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,5 +34,3 @@ added: 2026-11-15
 4. Подавай одразу або охолоди 5–10 хв у холодильнику.
 ## Поради
 - Розділ книги: Десертні, але збалансовані.
-- За даними автора: 249 ккал на порцію, Б/Ж/В 7/4/56 г.
-## Мої нотатки

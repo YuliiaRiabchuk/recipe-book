@@ -20,10 +20,11 @@ ingredients:
   - { name: діжонська гірчиця, qty: 0.5, unit: ч.л., note: "за бажанням" }
   - { name: копчена паприка, qty: 0.25, unit: ч.л., note: "за бажанням" }
 photo: img/sendvichi-z-shynkoiu-ta-syrom.jpg
-nutrition_per_serving: { kcal: 457, protein: 26.2, fat: 21.5, carbs: 39.0 }
-nutrition_per_100g: { kcal: 254, protein: 14.6, fat: 11.9, carbs: 21.7 }
+nutrition_per_serving: { kcal: 481, protein: 26.7, fat: 24.5, carbs: 37.7 }
+nutrition_per_100g: { kcal: 267, protein: 14.8, fat: 13.6, carbs: 20.9 }
 cooked_g_est: 180
 nutrition_status: повний
+author_nutrition: { kcal: 512, protein: 30, fat: 29, carbs: 32, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +38,3 @@ added: 2026-11-15
 6. Подавай одразу, гарячими.
 ## Поради
 - Розділ книги: Хлібні сніданки.
-- За даними автора: 512 ккал на порцію, Б/Ж/В 30/29/32 г.
-## Мої нотатки

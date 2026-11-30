@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 377, protein: 19.6, fat: 13.2, carbs: 46.2 }
 nutrition_per_100g: { kcal: 167, protein: 8.7, fat: 5.8, carbs: 20.4 }
 cooked_g_est: 226
 nutrition_status: повний
+author_nutrition: { kcal: 344, protein: 18, fat: 12, carbs: 42, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 3. Виклади начинку на житні кріспи безпосередньо перед подаванням.
 ## Поради
 - Розділ книги: Перекуси з яєць, сиру та йогурту.
-- За даними автора: 344 ккал на порцію, Б/Ж/В 18/12/42 г.
-## Мої нотатки

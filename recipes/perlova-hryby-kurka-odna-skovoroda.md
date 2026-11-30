@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 605, protein: 50.3, fat: 15.8, carbs: 68.6 }
 nutrition_per_100g: { kcal: 101, protein: 8.4, fat: 2.6, carbs: 11.5 }
 cooked_g_est: 599
 nutrition_status: повний
+author_nutrition: { kcal: 599, protein: 51, fat: 14, carbs: 72, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,5 +41,3 @@ added: 2026-11-15
 6. Додай часник на 15 сек і петрушку, вимкни вогонь.
 ## Поради
 - Перловка — бюджетний «ресторанний» гарнір, якщо її не переварити.
-- За даними автора: 599 ккал на порцію, Б/Ж/В 51/14/72 г.
-## Мої нотатки

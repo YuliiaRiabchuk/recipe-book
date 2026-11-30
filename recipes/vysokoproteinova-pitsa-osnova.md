@@ -18,10 +18,11 @@ ingredients:
   - { name: псиліум, qty: 5, unit: г, note: "" }
   - { name: сіль, qty: 2, unit: г, note: "" }
 photo: img/vysokoproteinova-pitsa-osnova.jpg
-nutrition_per_serving: { kcal: 58, protein: 4.5, fat: 1.3, carbs: 7.0 }
-nutrition_per_100g: { kcal: 268, protein: 20.7, fat: 6.1, carbs: 32.2 }
+nutrition_per_serving: { kcal: 59, protein: 4.4, fat: 1.5, carbs: 7.0 }
+nutrition_per_100g: { kcal: 273, protein: 20.5, fat: 6.8, carbs: 32.2 }
 cooked_g_est: 173
 nutrition_status: повний
+author_nutrition: { kcal: 62, protein: 4, fat: 1.9, carbs: 7, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,5 +34,3 @@ added: 2026-11-15
 4. Випікай 12–14 хв при 190 °C, поки основа стане золотистою й пружною на дотик.
 ## Поради
 - Розділ книги: Піца основи.
-- За даними автора: 62 ккал на порцію, Б/Ж/В 4/1.9/7 г.
-## Мої нотатки

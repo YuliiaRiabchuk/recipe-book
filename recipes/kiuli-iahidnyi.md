@@ -19,6 +19,7 @@ nutrition_per_serving: { kcal: 20, protein: 0.5, fat: 0.2, carbs: 4.7 }
 nutrition_per_100g: { kcal: 45, protein: 1.0, fat: 0.6, carbs: 10.3 }
 cooked_g_est: 180
 nutrition_status: повний
+author_nutrition: { kcal: 56, protein: 0.8, fat: 0.2, carbs: 6.3, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,5 +32,3 @@ added: 2026-11-15
 5. За бажанням прикрась свіжими ягодами зверху.
 ## Поради
 - Розділ книги: Топінги та креми.
-- За даними автора: 56 ккал на 100 г, Б/Ж/В 0.8/0.2/6.3 г.
-## Мої нотатки

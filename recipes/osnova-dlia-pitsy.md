@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 55, protein: 1.4, fat: 0.7, carbs: 10.5 }
 nutrition_per_100g: { kcal: 254, protein: 6.5, fat: 3.3, carbs: 48.4 }
 cooked_g_est: 174
 nutrition_status: повний
+author_nutrition: { kcal: 207, protein: 15.4, fat: 11.2, carbs: 8.9, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,5 +35,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Піца.
 - Вихід 395 г, на 8 порцій по 49 г (102 ккал на порцію).
-- За даними автора: 207 ккал на 100 г, Б/Ж/В 15.4/11.2/8.9 г.
-## Мої нотатки

@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 425, protein: 25.1, fat: 22.5, carbs: 35.4 }
 nutrition_per_100g: { kcal: 101, protein: 6.0, fat: 5.3, carbs: 8.4 }
 cooked_g_est: 421
 nutrition_status: повний
+author_nutrition: { kcal: 484, protein: 17, fat: 33, carbs: 32, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,6 +32,3 @@ added: 2026-11-15
 3. Подрібни волоські горіхи руками або ножем і посип зверху.
 4. Додай насіння чіа.
 5. Посип цедрою лимона для «італійського» аромату.
-## Поради
-- За даними автора: 484 ккал на порцію, Б/Ж/В 17/33/32 г.
-## Мої нотатки

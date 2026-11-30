@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 233, protein: 7.5, fat: 2.3, carbs: 46.7 }
 nutrition_per_100g: { kcal: 231, protein: 7.4, fat: 2.3, carbs: 46.2 }
 cooked_g_est: 101
 nutrition_status: повний
+author_nutrition: { kcal: 224, protein: 7.4, fat: 2.4, carbs: 42.5, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +39,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Бейґли.
 - Порція 100 г: 224 ккал. Приготування 1 год 9 хв, випікання 18 хв.
-- За даними автора: 224 ккал на 100 г, Б/Ж/В 7.4/2.4/42.5 г.
-## Мої нотатки

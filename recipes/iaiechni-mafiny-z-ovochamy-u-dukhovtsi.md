@@ -19,10 +19,11 @@ ingredients:
   - { name: чорний перець, qty: 0.12, unit: ч.л., note: "мелений, за бажанням" }
   - { name: базилік, qty: 0.25, unit: ч.л., note: "сушений, або орегано, за бажанням" }
 photo: img/iaiechni-mafiny-z-ovochamy-u-dukhovtsi.jpg
-nutrition_per_serving: { kcal: 283, protein: 23.5, fat: 17.7, carbs: 7.6 }
-nutrition_per_100g: { kcal: 131, protein: 10.9, fat: 8.2, carbs: 3.5 }
+nutrition_per_serving: { kcal: 308, protein: 24.0, fat: 20.8, carbs: 6.3 }
+nutrition_per_100g: { kcal: 143, protein: 11.1, fat: 9.6, carbs: 2.9 }
 cooked_g_est: 216
 nutrition_status: повний
+author_nutrition: { kcal: 322, protein: 25, fat: 24, carbs: 6, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 6. Дай трохи охолонути й подавай теплими.
 ## Поради
 - Розділ книги: Яєчні сніданки.
-- За даними автора: 322 ккал на порцію, Б/Ж/В 25/24/6 г.
-## Мої нотатки

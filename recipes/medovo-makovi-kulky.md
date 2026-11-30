@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 486, protein: 13.7, fat: 28.1, carbs: 50.6 }
 nutrition_per_100g: { kcal: 462, protein: 13.1, fat: 26.8, carbs: 48.2 }
 cooked_g_est: 105
 nutrition_status: повний
+author_nutrition: { kcal: 486, protein: 14, fat: 28, carbs: 49, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,5 +32,3 @@ added: 2026-11-15
 4. Наштрикни на шпажки й охолоджуй 15 хв для щільності.
 ## Поради
 - Розділ книги: Тісто здорове / традиційне.
-- За даними автора: 486 ккал на порцію, Б/Ж/В 14/28/49 г.
-## Мої нотатки

@@ -25,10 +25,11 @@ ingredients:
   - { name: гірчиця, qty: 5, unit: г, note: "1 ч.л." }
   - { name: кріп, qty: 5, unit: г, note: "≈1 ст.л." }
 photo: img/kotletky-z-indychky-z-brokoli-ta-sousom-iohurt-hirchytsia.jpg
-nutrition_per_serving: { kcal: 559, protein: 54.4, fat: 27.2, carbs: 27.4 }
-nutrition_per_100g: { kcal: 117, protein: 11.4, fat: 5.7, carbs: 5.7 }
+nutrition_per_serving: { kcal: 540, protein: 55.2, fat: 24.8, carbs: 27.4 }
+nutrition_per_100g: { kcal: 113, protein: 11.5, fat: 5.2, carbs: 5.7 }
 cooked_g_est: 479
 nutrition_status: повний
+author_nutrition: { kcal: 509, protein: 55, fat: 20, carbs: 24, per: порція }
 nutrition_notes: ["фарш індички: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -43,5 +44,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Котлетки та фрикадельки.
 - За бажанням додай чуку (40 г) або квашений огірок (1 шт, ≈50 г): «кислий хруст» і легка ферментована нота майже не змінять калорійність.
-- За даними автора: 509 ккал на порцію, Б/Ж/В 55/20/24 г.
-## Мої нотатки

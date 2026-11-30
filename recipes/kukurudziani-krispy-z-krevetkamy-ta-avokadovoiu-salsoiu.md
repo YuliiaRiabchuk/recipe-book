@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 345, protein: 28.4, fat: 13.2, carbs: 31.4 }
 nutrition_per_100g: { kcal: 110, protein: 9.1, fat: 4.2, carbs: 10.0 }
 cooked_g_est: 313
 nutrition_status: повний
+author_nutrition: { kcal: 384, protein: 26, fat: 22, carbs: 25, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 3. Виклади на кріспи авокадову сальсу й теплі або охолоджені креветки.
 ## Поради
 - Розділ книги: Крекери, хлібці та хрусткі основи.
-- За даними автора: 384 ккал на порцію, Б/Ж/В 26/22/25 г.
-## Мої нотатки

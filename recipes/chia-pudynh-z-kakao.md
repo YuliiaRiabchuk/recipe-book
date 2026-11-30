@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 223, protein: 10.3, fat: 10.4, carbs: 25.0 }
 nutrition_per_100g: { kcal: 97, protein: 4.5, fat: 4.5, carbs: 10.9 }
 cooked_g_est: 229
 nutrition_status: повний
+author_nutrition: { kcal: 230, protein: 11, fat: 14, carbs: 32, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -30,5 +31,3 @@ added: 2026-11-15
 3. Перед подачею додай мед або сироп за бажанням.
 ## Поради
 - Розділ книги: Десертні, але збалансовані.
-- За даними автора: 230 ккал на порцію, Б/Ж/В 11/14/32 г.
-## Мої нотатки

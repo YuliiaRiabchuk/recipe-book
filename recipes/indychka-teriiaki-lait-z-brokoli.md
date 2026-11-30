@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 411, protein: 49.5, fat: 14.1, carbs: 25.5 }
 nutrition_per_100g: { kcal: 97, protein: 11.6, fat: 3.3, carbs: 6.0 }
 cooked_g_est: 426
 nutrition_status: повний
+author_nutrition: { kcal: 408, protein: 48, fat: 15, carbs: 27, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 6. Вимкни вогонь, додай лимон і посип кунжутом.
 ## Поради
 - Мед тут мінімальний: дає баланс, але не робить страву солодкою.
-- За даними автора: 408 ккал на порцію, Б/Ж/В 48/15/27 г.
-## Мої нотатки

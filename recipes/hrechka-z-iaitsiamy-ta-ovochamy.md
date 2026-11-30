@@ -20,10 +20,12 @@ ingredients:
   - { name: сіль, qty: 2, unit: г, note: "" }
   - { name: чорний перець, qty: 1, unit: г, note: "" }
 photo: img/hrechka-z-iaitsiamy-ta-ovochamy.jpg
-nutrition_per_serving: { kcal: 778, protein: 34.1, fat: 17.4, carbs: 132.9 }
-nutrition_per_100g: { kcal: 89, protein: 3.9, fat: 2.0, carbs: 15.1 }
-cooked_g_est: 878
+nutrition_per_serving: { kcal: 409, protein: 21.6, fat: 14.5, carbs: 52.9 }
+nutrition_per_100g: { kcal: 73, protein: 3.9, fat: 2.6, carbs: 9.5 }
+cooked_g_est: 558
 nutrition_status: повний
+author_nutrition: { kcal: 431, protein: 19, fat: 20, carbs: 45, per: порція }
+nutrition_notes: ["гречка: вага готового продукту, пораховано як 53 г сухого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,6 +37,3 @@ added: 2026-11-15
 4. Виклади гречку в миску або на тарілку, додай овочі.
 5. Яйця наріж часточками й виклади зверху.
 6. Додай оливкову олію, сіль, перець і дрібно нарізану зелень.
-## Поради
-- За даними автора: 431 ккал на порцію, Б/Ж/В 19/20/45 г.
-## Мої нотатки

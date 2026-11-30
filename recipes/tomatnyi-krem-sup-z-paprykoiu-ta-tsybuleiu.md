@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 192, protein: 5.8, fat: 6.5, carbs: 33.4 }
 nutrition_per_100g: { kcal: 22, protein: 0.6, fat: 0.7, carbs: 3.7 }
 cooked_g_est: 891
 nutrition_status: повний
+author_nutrition: { kcal: 256, protein: 7, fat: 7, carbs: 43, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,5 +40,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Крем-супи + білок.
 - Паприку, часник і орегано можна збільшити за смаком: аромат стане яскравішим без суттєвого впливу на калорійність.
-- За даними автора: 256 ккал на порцію, Б/Ж/В 7/7/43 г.
-## Мої нотатки

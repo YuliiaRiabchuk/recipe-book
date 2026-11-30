@@ -19,10 +19,11 @@ ingredients:
   - { name: гарбузове насіння, qty: 8, unit: г, note: "" }
   - { name: мелена кориця, qty: 0.4, unit: г, note: "" }
 photo: img/selera-z-arakhisovoiu-pastoiu-iablukom-i-korytseiu.jpg
-nutrition_per_serving: { kcal: 307, protein: 12.1, fat: 20.0, carbs: 26.0 }
-nutrition_per_100g: { kcal: 104, protein: 4.1, fat: 6.8, carbs: 8.8 }
+nutrition_per_serving: { kcal: 301, protein: 12.3, fat: 19.2, carbs: 26.0 }
+nutrition_per_100g: { kcal: 102, protein: 4.2, fat: 6.5, carbs: 8.8 }
 cooked_g_est: 295
 nutrition_status: повний
+author_nutrition: { kcal: 308, protein: 13, fat: 19, carbs: 27, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,5 +34,3 @@ added: 2026-11-15
 3. Зверху виклади яблуко, посип гарбузовим насінням і корицею.
 ## Поради
 - Розділ книги: Овочеві перекуси, дипи та намазки.
-- За даними автора: 308 ккал на порцію, Б/Ж/В 13/19/27 г.
-## Мої нотатки

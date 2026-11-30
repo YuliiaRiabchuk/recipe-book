@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 325, protein: 14.7, fat: 14.7, carbs: 36.9 }
 nutrition_per_100g: { kcal: 139, protein: 6.3, fat: 6.3, carbs: 15.8 }
 cooked_g_est: 234
 nutrition_status: повний
+author_nutrition: { kcal: 293, protein: 11, fat: 13, carbs: 37, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 5. Посип лимонною цедрою та фісташками.
 ## Поради
 - Розділ книги: Хрумкі перекуси на крекерах.
-- За даними автора: 293 ккал на порцію, Б/Ж/В 11/13/37 г.
-## Мої нотатки

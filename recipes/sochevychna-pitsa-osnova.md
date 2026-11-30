@@ -18,9 +18,10 @@ ingredients:
   - { name: псиліум, qty: 5, unit: г, note: "" }
 photo: img/sochevychna-pitsa-osnova.jpg
 nutrition_per_serving: { kcal: 47, protein: 2.9, fat: 0.7, carbs: 7.5 }
-nutrition_per_100g: { kcal: 120, protein: 7.5, fat: 1.8, carbs: 19.3 }
-cooked_g_est: 312
+nutrition_per_100g: { kcal: 157, protein: 9.8, fat: 2.3, carbs: 25.3 }
+cooked_g_est: 238
 nutrition_status: повний
+author_nutrition: { kcal: 50, protein: 3.1, fat: 1.3, carbs: 6.3, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,5 +34,3 @@ added: 2026-11-15
 5. Випікай 15 хв при 190 °C до рум'яності й стійкої форми.
 ## Поради
 - Розділ книги: Піца основи.
-- За даними автора: 50 ккал на порцію, Б/Ж/В 3.1/1.3/6.3 г.
-## Мої нотатки

@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 441, protein: 33.8, fat: 10.4, carbs: 55.3 }
 nutrition_per_100g: { kcal: 92, protein: 7.0, fat: 2.2, carbs: 11.5 }
 cooked_g_est: 482
 nutrition_status: повний
+author_nutrition: { kcal: 464, protein: 38, fat: 16, carbs: 52, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 4. Рукколу додай наприкінці, поперчи й подавай.
 ## Поради
 - Розділ книги: Паста й локшина з білком.
-- За даними автора: 464 ккал на порцію, Б/Ж/В 38/16/52 г.
-## Мої нотатки

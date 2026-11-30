@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 622, protein: 27.1, fat: 23.0, carbs: 81.8 }
 nutrition_per_100g: { kcal: 107, protein: 4.7, fat: 4.0, carbs: 14.1 }
 cooked_g_est: 580
 nutrition_status: повний
+author_nutrition: { kcal: 675, protein: 21, fat: 32, carbs: 80, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,5 +40,3 @@ added: 2026-11-15
 ## Поради
 - Карамелізоване яблуко можна приготувати заздалегідь і перед подачею злегка підігріти.
 - Варіація: замість яблука взяти грушу.
-- За даними автора: 675 ккал на порцію, Б/Ж/В 21/32/80 г.
-## Мої нотатки

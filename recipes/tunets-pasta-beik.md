@@ -25,10 +25,11 @@ ingredients:
   - { name: перець, qty: null, unit: "", note: "за смаком" }
   - { name: трави, qty: 2, unit: г, note: "" }
 photo: img/tunets-pasta-beik.jpg
-nutrition_per_serving: { kcal: 640, protein: 43.2, fat: 28.3, carbs: 56.4 }
-nutrition_per_100g: { kcal: 113, protein: 7.6, fat: 5.0, carbs: 10.0 }
+nutrition_per_serving: { kcal: 656, protein: 43.5, fat: 30.2, carbs: 55.5 }
+nutrition_per_100g: { kcal: 116, protein: 7.7, fat: 5.4, carbs: 9.8 }
 cooked_g_est: 565
 nutrition_status: повний
+author_nutrition: { kcal: 692, protein: 50, fat: 32, carbs: 51, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 5. Запікай 14 хв при 190°C, потім 2 хв при 210°C. Дай постояти 3 хв і подавай.
 ## Поради
 - Розділ книги: Ситні запечені обіди.
-- За даними автора: 692 ккал на порцію, Б/Ж/В 50/32/51 г.
-## Мої нотатки

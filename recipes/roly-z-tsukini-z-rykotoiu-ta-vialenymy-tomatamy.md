@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 287, protein: 17.6, fat: 17.2, carbs: 19.1 }
 nutrition_per_100g: { kcal: 88, protein: 5.4, fat: 5.3, carbs: 5.9 }
 cooked_g_est: 324
 nutrition_status: повний
+author_nutrition: { kcal: 263, protein: 18, fat: 13, carbs: 21, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 3. На край кожного слайса виклади начинку й згорни ролом. Подавай теплими або охолодженими.
 ## Поради
 - Розділ книги: Тости, роли та мінісендвічі.
-- За даними автора: 263 ккал на порцію, Б/Ж/В 18/13/21 г.
-## Мої нотатки

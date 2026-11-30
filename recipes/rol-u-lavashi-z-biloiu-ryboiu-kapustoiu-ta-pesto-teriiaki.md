@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 494, protein: 41.6, fat: 12.8, carbs: 54.3 }
 nutrition_per_100g: { kcal: 80, protein: 6.7, fat: 2.1, carbs: 8.8 }
 cooked_g_est: 616
 nutrition_status: повний
+author_nutrition: { kcal: 479, protein: 44, fat: 16, carbs: 42, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 - Розділ книги: Street-style сніданки.
 - P.S.: клади начинку ближче до краю й не перевантажуй, рол не розкривається.
 - Варіація: замість песто можна взяти хумус.
-- За даними автора: 479 ккал на порцію, Б/Ж/В 44/16/42 г.
-## Мої нотатки

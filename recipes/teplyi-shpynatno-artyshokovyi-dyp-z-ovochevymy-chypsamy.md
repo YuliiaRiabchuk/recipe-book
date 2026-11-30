@@ -26,10 +26,11 @@ ingredients:
   - { name: оливкова олія, qty: 4, unit: г, note: "" }
   - { name: копчена паприка, qty: 0.5, unit: г, note: "" }
 photo: img/teplyi-shpynatno-artyshokovyi-dyp-z-ovochevymy-chypsamy.jpg
-nutrition_per_serving: { kcal: 464, protein: 32.3, fat: 17.7, carbs: 48.8 }
-nutrition_per_100g: { kcal: 88, protein: 6.1, fat: 3.3, carbs: 9.2 }
+nutrition_per_serving: { kcal: 448, protein: 30.0, fat: 18.1, carbs: 46.2 }
+nutrition_per_100g: { kcal: 85, protein: 5.7, fat: 3.4, carbs: 8.7 }
 cooked_g_est: 529
 nutrition_status: повний
+author_nutrition: { kcal: 430, protein: 27, fat: 19, carbs: 41, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 4. Переклади суміш у невелику жаростійку форму, посип рештою моцарели й запікай 12–15 хв за 200°C. Подавай теплим з овочевими чипсами.
 ## Поради
 - Розділ книги: Овочеві перекуси, дипи та намазки.
-- За даними автора: 430 ккал на порцію, Б/Ж/В 27/19/41 г.
-## Мої нотатки

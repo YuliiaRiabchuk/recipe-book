@@ -29,10 +29,11 @@ ingredients:
   - { name: куркума, qty: null, unit: "", note: "за смаком" }
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
 photo: img/izrailskyi-sabich-iz-zapechenym-baklazhanom.jpg
-nutrition_per_serving: { kcal: 349, protein: 16.9, fat: 13.4, carbs: 43.5 }
-nutrition_per_100g: { kcal: 78, protein: 3.8, fat: 3.0, carbs: 9.7 }
+nutrition_per_serving: { kcal: 343, protein: 17.1, fat: 12.7, carbs: 43.5 }
+nutrition_per_100g: { kcal: 77, protein: 3.8, fat: 2.8, carbs: 9.7 }
 cooked_g_est: 448
 nutrition_status: повний
+author_nutrition: { kcal: 346, protein: 18, fat: 12, carbs: 43, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,6 +45,3 @@ added: 2026-11-15
 4. Для соусу змішай тахіні, йогурт, решту лимонного соку та 1–2 ч.л. води.
 5. Манго розімни з дрібкою куркуми та солі, щоб отримати швидку адаптацію соусу amba.
 6. Прогрій піту на сухій сковороді на середньому вогні по 30–60 секунд з кожного боку. Змасти хумусом і наповни баклажаном, яйцем та салатом. Додай тахіні-соус і мангову приправу.
-## Поради
-- За даними автора: 346 ккал на порцію, Б/Ж/В 18/12/43 г.
-## Мої нотатки

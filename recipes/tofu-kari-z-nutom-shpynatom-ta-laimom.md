@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 974, protein: 60.7, fat: 63.6, carbs: 57.9 }
 nutrition_per_100g: { kcal: 155, protein: 9.7, fat: 10.1, carbs: 9.2 }
 cooked_g_est: 628
 nutrition_status: повний
+author_nutrition: { kcal: 820, protein: 47, fat: 47, carbs: 56, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 6. Всип шпинат і прогрій 1 хв. Зніми з вогню, додай кунжутну олію та сік лайма. Подавай гарячим.
 ## Поради
 - Розділ книги: Вегетаріанські білкові.
-- За даними автора: 820 ккал на порцію, Б/Ж/В 47/47/56 г.
-## Мої нотатки

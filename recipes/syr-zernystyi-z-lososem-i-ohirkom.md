@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 495, protein: 46.2, fat: 28.2, carbs: 13.6 }
 nutrition_per_100g: { kcal: 102, protein: 9.5, fat: 5.8, carbs: 2.8 }
 cooked_g_est: 485
 nutrition_status: повний
+author_nutrition: { kcal: 530, protein: 58, fat: 29, carbs: 13, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 - Розділ книги: Поживні сніданки.
 - Олію додавай наприкінці, щоб сир не став занадто рідким.
 - Варіація: замість кропу — зелена цибуля.
-- За даними автора: 530 ккал на порцію, Б/Ж/В 58/29/13 г.
-## Мої нотатки

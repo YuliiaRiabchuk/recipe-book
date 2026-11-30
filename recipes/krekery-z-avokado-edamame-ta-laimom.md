@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 300, protein: 13.3, fat: 16.2, carbs: 31.1 }
 nutrition_per_100g: { kcal: 133, protein: 5.9, fat: 7.2, carbs: 13.8 }
 cooked_g_est: 226
 nutrition_status: повний
+author_nutrition: { kcal: 311, protein: 14, fat: 17, carbs: 33, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 5. Виклади крем з едамаме на крекери та додай огірок.
 ## Поради
 - Розділ книги: Хрумкі перекуси на крекерах.
-- За даними автора: 311 ккал на порцію, Б/Ж/В 14/17/33 г.
-## Мої нотатки

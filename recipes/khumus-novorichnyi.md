@@ -26,6 +26,7 @@ photo: img/khumus-novorichnyi.jpg
 nutrition_per_serving: { kcal: 867, protein: 28.2, fat: 53.0, carbs: 79.4 }
 nutrition_per_100g: { kcal: 164, protein: 5.3, fat: 10.0, carbs: 15.0 }
 nutrition_status: повний
+author_nutrition: { kcal: 170, protein: 4, fat: 10, carbs: 15, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -39,5 +40,4 @@ added: 2026-10-16
 6. Переклади на тарілку, прикрась краплями олії, кунжутом або зеленню.
 ## Поради
 - Подавай з улюбленими овочами.
-- За даними автора: 170 ккал на 100 г, Б/Ж/В 4/10/15 г. Вага готової страви 530 г.
-## Мої нотатки
+- Вага готової страви 530 г.

@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 561, protein: 33.6, fat: 16.2, carbs: 73.2 }
 nutrition_per_100g: { kcal: 136, protein: 8.1, fat: 3.9, carbs: 17.7 }
 cooked_g_est: 413
 nutrition_status: повний
+author_nutrition: { kcal: 560, protein: 34, fat: 17, carbs: 72, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +38,3 @@ added: 2026-11-15
 6. Подавай одразу.
 ## Поради
 - Бери густий, добре відтиснений сир, щоб тости залишалися хрусткими й не розмокали.
-- За даними автора: 560 ккал на порцію, Б/Ж/В 34/17/72 г.
-## Мої нотатки

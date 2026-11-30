@@ -26,10 +26,12 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/minioladky-iz-sochevytsi-ta-morkvy-z-takhini.jpg
-nutrition_per_serving: { kcal: 753, protein: 42.2, fat: 19.3, carbs: 108.4 }
-nutrition_per_100g: { kcal: 254, protein: 14.2, fat: 6.5, carbs: 36.6 }
+nutrition_per_serving: { kcal: 478, protein: 23.0, fat: 18.4, carbs: 58.9 }
+nutrition_per_100g: { kcal: 162, protein: 7.8, fat: 6.2, carbs: 19.9 }
 cooked_g_est: 296
 nutrition_status: повний
+author_nutrition: { kcal: 451, protein: 22, fat: 19, carbs: 51, per: порція }
+nutrition_notes: ["червона сочевиця: вага готового продукту, пораховано як 52 г сухого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +43,3 @@ added: 2026-11-15
 4. Для соусу змішай тахіні, воду, лимонний сік, подрібнений часник і сіль. Подавай з теплими оладками.
 ## Поради
 - Розділ книги: Ситні рослинні перекуси.
-- За даними автора: 451 ккал на порцію, Б/Ж/В 22/19/51 г.
-## Мої нотатки

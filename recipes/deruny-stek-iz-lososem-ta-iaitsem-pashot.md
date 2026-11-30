@@ -27,10 +27,11 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/deruny-stek-iz-lososem-ta-iaitsem-pashot.jpg
-nutrition_per_serving: { kcal: 385, protein: 25.2, fat: 15.0, carbs: 38.6 }
-nutrition_per_100g: { kcal: 87, protein: 5.7, fat: 3.4, carbs: 8.8 }
-cooked_g_est: 441
+nutrition_per_serving: { kcal: 377, protein: 25.6, fat: 13.9, carbs: 38.6 }
+nutrition_per_100g: { kcal: 84, protein: 5.7, fat: 3.1, carbs: 8.6 }
+cooked_g_est: 446
 nutrition_status: повний
+author_nutrition: { kcal: 365, protein: 26, fat: 13, carbs: 38, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,5 +45,3 @@ added: 2026-11-15
 6. Склади деруни баштою, додаючи між шарами соус, руколу та лосось. Зверху виклади яйце пашот, поруч — огірок.
 ## Поради
 - Розділ книги: Сніданки країн світу.
-- За даними автора: 365 ккал на порцію, Б/Ж/В 26/13/38 г.
-## Мої нотатки

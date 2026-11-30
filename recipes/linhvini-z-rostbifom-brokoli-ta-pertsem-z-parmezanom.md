@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 528, protein: 38.3, fat: 14.0, carbs: 64.4 }
 nutrition_per_100g: { kcal: 106, protein: 7.7, fat: 2.8, carbs: 13.0 }
 cooked_g_est: 497
 nutrition_status: повний
+author_nutrition: { kcal: 587, protein: 49, fat: 18, carbs: 60, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +39,3 @@ added: 2026-11-15
 5. Додай ростбіф на 20–30 с, лише щоб прогріти. Подавай з пармезаном.
 ## Поради
 - Розділ книги: Паста й локшина з білком.
-- За даними автора: 587 ккал на порцію, Б/Ж/В 49/18/60 г.
-## Мої нотатки

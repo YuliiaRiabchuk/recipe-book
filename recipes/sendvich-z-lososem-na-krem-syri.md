@@ -20,10 +20,11 @@ ingredients:
   - { name: лимонний сік, qty: 1, unit: ч.л., note: "5 г" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/sendvich-z-lososem-na-krem-syri.jpg
-nutrition_per_serving: { kcal: 448, protein: 27.3, fat: 20.1, carbs: 39.5 }
-nutrition_per_100g: { kcal: 170, protein: 10.3, fat: 7.6, carbs: 15.0 }
-cooked_g_est: 264
+nutrition_per_serving: { kcal: 463, protein: 27.8, fat: 22.5, carbs: 37.5 }
+nutrition_per_100g: { kcal: 168, protein: 10.1, fat: 8.2, carbs: 13.6 }
+cooked_g_est: 275
 nutrition_status: повний
+author_nutrition: { kcal: 399, protein: 30, fat: 20, carbs: 30, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 4. Виклади огіркові стрічки, зверху розмісти лосось, нарізаний стрічками. Посип свіжим кропом, перцем і збризни лимонним соком.
 ## Поради
 - Розділ книги: Хлібні сніданки.
-- За даними автора: 399 ккал на порцію, Б/Ж/В 30/20/30 г.
-## Мої нотатки

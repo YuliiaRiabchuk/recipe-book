@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 276, protein: 26.0, fat: 1.6, carbs: 47.7 }
 nutrition_per_100g: { kcal: 244, protein: 23.0, fat: 1.5, carbs: 42.2 }
 cooked_g_est: 113
 nutrition_status: повний
+author_nutrition: { kcal: 287, protein: 24, fat: 2, carbs: 47, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 4. Наштрикни на шпажки й охолоди 20 хв.
 ## Поради
 - Розділ книги: Трюфелі та кульки на шпажках.
-- За даними автора: 287 ккал на порцію, Б/Ж/В 24/2/47 г.
-## Мої нотатки

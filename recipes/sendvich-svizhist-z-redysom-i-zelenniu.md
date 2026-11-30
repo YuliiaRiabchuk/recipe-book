@@ -20,10 +20,11 @@ ingredients:
   - { name: перець, qty: null, unit: "", note: "за смаком" }
   - { name: кріп, qty: null, unit: "", note: "за смаком" }
 photo: img/sendvich-svizhist-z-redysom-i-zelenniu.jpg
-nutrition_per_serving: { kcal: 271, protein: 23.5, fat: 2.6, carbs: 38.3 }
-nutrition_per_100g: { kcal: 99, protein: 8.6, fat: 1.0, carbs: 14.0 }
+nutrition_per_serving: { kcal: 310, protein: 24.7, fat: 8.6, carbs: 33.4 }
+nutrition_per_100g: { kcal: 113, protein: 9.0, fat: 3.2, carbs: 12.2 }
 cooked_g_est: 273
 nutrition_status: повний
+author_nutrition: { kcal: 343, protein: 30, fat: 14, carbs: 31, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Хлібні сніданки.
 - Варіації: замість зеленої цибулі — кріп або петрушка; можна додати кілька крапель лимонного соку для свіжості.
-- За даними автора: 343 ккал на порцію, Б/Ж/В 30/14/31 г.
-## Мої нотатки

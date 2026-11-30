@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 72, protein: 5.4, fat: 1.2, carbs: 9.9 }
 nutrition_per_100g: { kcal: 309, protein: 23.2, fat: 5.3, carbs: 42.8 }
 cooked_g_est: 232
 nutrition_status: повний
+author_nutrition: { kcal: 89, protein: 7.3, fat: 2.6, carbs: 8.4, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +39,3 @@ added: 2026-11-15
 6. Виклади на пергамент і випікай 9–10 хв при 175 °C.
 ## Поради
 - Розділ книги: Десерти з протеїном.
-- За даними автора: 89 ккал на порцію, Б/Ж/В 7.3/2.6/8.4 г.
-## Мої нотатки

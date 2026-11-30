@@ -23,10 +23,11 @@ ingredients:
   - { name: перець, qty: null, unit: "", note: "за смаком" }
   - { name: мускатний горіх, qty: 0.2, unit: г, note: "" }
 photo: img/kartoplianyi-hraten-z-kurkoiu-ta-brokoli.jpg
-nutrition_per_serving: { kcal: 734, protein: 52.1, fat: 33.3, carbs: 59.7 }
-nutrition_per_100g: { kcal: 124, protein: 8.8, fat: 5.6, carbs: 10.1 }
+nutrition_per_serving: { kcal: 749, protein: 52.3, fat: 35.3, carbs: 58.8 }
+nutrition_per_100g: { kcal: 126, protein: 8.8, fat: 5.9, carbs: 9.9 }
 cooked_g_est: 593
 nutrition_status: повний
+author_nutrition: { kcal: 754, protein: 52, fat: 36, carbs: 57, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,5 +41,3 @@ added: 2026-11-15
 6. Дай страві постояти 5 хв і подавай.
 ## Поради
 - Розділ книги: Ситні запечені обіди.
-- За даними автора: 754 ккал на порцію, Б/Ж/В 52/36/57 г.
-## Мої нотатки

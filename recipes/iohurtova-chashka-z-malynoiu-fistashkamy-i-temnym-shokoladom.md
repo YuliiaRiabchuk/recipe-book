@@ -19,10 +19,11 @@ ingredients:
   - { name: насіння чіа, qty: 5, unit: г, note: "" }
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
 photo: img/iohurtova-chashka-z-malynoiu-fistashkamy-i-temnym-shokoladom.jpg
-nutrition_per_serving: { kcal: 408, protein: 21.9, fat: 21.8, carbs: 34.6 }
-nutrition_per_100g: { kcal: 130, protein: 6.9, fat: 6.9, carbs: 11.0 }
+nutrition_per_serving: { kcal: 365, protein: 23.6, fat: 16.3, carbs: 34.6 }
+nutrition_per_100g: { kcal: 116, protein: 7.5, fat: 5.2, carbs: 11.0 }
 cooked_g_est: 315
 nutrition_status: повний
+author_nutrition: { kcal: 354, protein: 20, fat: 17, carbs: 33, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 2. Виклади в чашку йогурт і малиновий соус. Додай решту ягід, подрібнені фісташки, натертий шоколад і насіння чіа.
 ## Поради
 - Розділ книги: Йогуртові, сирні та фруктові чашки.
-- За даними автора: 354 ккал на порцію, Б/Ж/В 20/17/33 г.
-## Мої нотатки

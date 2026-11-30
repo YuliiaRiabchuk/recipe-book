@@ -20,10 +20,11 @@ ingredients:
   - { name: мед, qty: 5, unit: г, note: "" }
   - { name: лимонна цедра, qty: 0.5, unit: г, note: "" }
 photo: img/malynovi-proteinovi-kulky-z-bilym-shokoladom.jpg
-nutrition_per_serving: { kcal: 469, protein: 26.3, fat: 18.7, carbs: 51.5 }
-nutrition_per_100g: { kcal: 330, protein: 18.5, fat: 13.2, carbs: 36.3 }
+nutrition_per_serving: { kcal: 462, protein: 26.5, fat: 17.8, carbs: 51.5 }
+nutrition_per_100g: { kcal: 325, protein: 18.7, fat: 12.5, carbs: 36.3 }
 cooked_g_est: 142
 nutrition_status: повний
+author_nutrition: { kcal: 518, protein: 36, fat: 19, carbs: 52, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Кульки, трюфелі та домашні батончики.
 - Додатково потрібно 30 хв на охолодження.
-- За даними автора: 518 ккал на порцію, Б/Ж/В 36/19/52 г.
-## Мої нотатки

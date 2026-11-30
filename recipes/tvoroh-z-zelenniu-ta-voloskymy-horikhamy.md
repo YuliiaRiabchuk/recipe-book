@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 387, protein: 31.5, fat: 22.0, carbs: 18.6 }
 nutrition_per_100g: { kcal: 79, protein: 6.5, fat: 4.5, carbs: 3.8 }
 cooked_g_est: 488
 nutrition_status: повний
+author_nutrition: { kcal: 444, protein: 46, fat: 24, carbs: 17, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 6. Огірок наріж тонкими кружальцями й подай поруч.
 ## Поради
 - Розділ книги: Сніданки країн світу.
-- За даними автора: 444 ккал на порцію, Б/Ж/В 46/24/17 г.
-## Мої нотатки

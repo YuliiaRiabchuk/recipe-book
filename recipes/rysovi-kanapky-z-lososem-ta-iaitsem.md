@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 498, protein: 20.7, fat: 30.8, carbs: 35.3 }
 nutrition_per_100g: { kcal: 242, protein: 10.0, fat: 14.9, carbs: 17.1 }
 cooked_g_est: 206
 nutrition_status: повний
+author_nutrition: { kcal: 444, protein: 20, fat: 25, carbs: 31, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -36,6 +37,4 @@ photo: img/rysovi-kanapky-z-lososem-ta-iaitsem.jpg
 5. Зверху виклади яйце.
 ## Поради
 - Раціон 1550 ккал, тиждень 4, день 5–6, сніданок.
-- За даними автора: 444 ккал на порцію, Б/Ж/В 20/25/31 г.
 - Заміни (у тій же кількості): лосось → інша риба або морепродукти.
-## Мої нотатки

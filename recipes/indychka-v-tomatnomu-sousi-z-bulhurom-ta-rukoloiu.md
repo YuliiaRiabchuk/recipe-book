@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 537, protein: 53.1, fat: 14.1, carbs: 53.3 }
 nutrition_per_100g: { kcal: 105, protein: 10.4, fat: 2.8, carbs: 10.5 }
 cooked_g_est: 510
 nutrition_status: повний
+author_nutrition: { kcal: 535, protein: 52, fat: 14, carbs: 55, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 6. Вмішай петрушку й частину базиліку. Подай з булгуром, руколою та рештою базиліку.
 ## Поради
 - Розділ книги: Курка та індичка.
-- За даними автора: 535 ккал на порцію, Б/Ж/В 52/14/55 г.
-## Мої нотатки

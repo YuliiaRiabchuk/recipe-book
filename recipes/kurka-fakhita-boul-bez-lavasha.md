@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 500, protein: 52.3, fat: 21.3, carbs: 26.3 }
 nutrition_per_100g: { kcal: 94, protein: 9.9, fat: 4.0, carbs: 5.0 }
 cooked_g_est: 530
 nutrition_status: повний
+author_nutrition: { kcal: 499, protein: 54, fat: 17, carbs: 29, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 ## Поради
 - Подача: курка з овочами, зверху соус і зелень.
 - Високий вогонь дає хрусткі овочі й «кафешний» смак.
-- За даними автора: 499 ккал на порцію, Б/Ж/В 54/17/29 г.
-## Мої нотатки

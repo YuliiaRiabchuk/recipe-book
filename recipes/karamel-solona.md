@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 14, protein: 0.8, fat: 0.5, carbs: 1.3 }
 nutrition_per_100g: { kcal: 34, protein: 2.1, fat: 1.2, carbs: 3.1 }
 cooked_g_est: 161
 nutrition_status: повний
+author_nutrition: { kcal: 110, protein: 1.6, fat: 1.3, carbs: 2.4, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,5 +35,3 @@ added: 2026-11-15
 6. Перелий у баночку, охолоди й подавай як соус до десертів.
 ## Поради
 - Розділ книги: Топінги та креми.
-- За даними автора: 110 ккал на 100 г, Б/Ж/В 1.6/1.3/2.4 г.
-## Мої нотатки

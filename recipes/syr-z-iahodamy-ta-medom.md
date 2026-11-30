@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 248, protein: 23.0, fat: 9.0, carbs: 19.7 }
 nutrition_per_100g: { kcal: 93, protein: 8.6, fat: 3.4, carbs: 7.4 }
 cooked_g_est: 267
 nutrition_status: повний
+author_nutrition: { kcal: 365, protein: 33, fat: 18, carbs: 19, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -29,6 +30,3 @@ added: 2026-11-15
 2. Додай ягоди.
 3. Полий медом, за бажанням посип ваніллю або корицею.
 4. Подавай одразу.
-## Поради
-- За даними автора: 365 ккал на порцію, Б/Ж/В 33/18/19 г.
-## Мої нотатки

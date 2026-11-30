@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 463, protein: 38.2, fat: 26.0, carbs: 21.3 }
 nutrition_per_100g: { kcal: 74, protein: 6.1, fat: 4.2, carbs: 3.4 }
 cooked_g_est: 622
 nutrition_status: повний
+author_nutrition: { kcal: 465, protein: 37, fat: 26, carbs: 21, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,5 +40,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Рибні страви.
 - P.S. Для ефекту ресторанного меню дай салату постояти 3–4 хв, щоб заправка вбралась.
-- За даними автора: 465 ккал на порцію, Б/Ж/В 37/26/21 г.
-## Мої нотатки

@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 94, protein: 3.9, fat: 7.5, carbs: 2.5 }
 nutrition_per_100g: { kcal: 372, protein: 15.6, fat: 29.9, carbs: 9.8 }
 cooked_g_est: 252
 nutrition_status: повний
+author_nutrition: { kcal: 89, protein: 3.1, fat: 7.9, carbs: 2.7, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,5 +32,3 @@ added: 2026-11-15
 4. Загорни в пергамент і охолоди в холодильнику 1 год.
 ## Поради
 - Розділ книги: Цукерки.
-- За даними автора: 89 ккал на порцію, Б/Ж/В 3.1/7.9/2.7 г.
-## Мої нотатки

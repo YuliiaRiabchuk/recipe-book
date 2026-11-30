@@ -19,10 +19,11 @@ ingredients:
   - { name: бальзамічний крем, qty: 5, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/nasinnievi-krekery-z-fetoiu-buriakom-i-horikhamy.jpg
-nutrition_per_serving: { kcal: 397, protein: 15.5, fat: 25.7, carbs: 28.0 }
-nutrition_per_100g: { kcal: 189, protein: 7.4, fat: 12.3, carbs: 13.3 }
+nutrition_per_serving: { kcal: 393, protein: 15.7, fat: 25.1, carbs: 28.0 }
+nutrition_per_100g: { kcal: 187, protein: 7.5, fat: 12.0, carbs: 13.3 }
 cooked_g_est: 210
 nutrition_status: повний
+author_nutrition: { kcal: 407, protein: 17, fat: 26, carbs: 29, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 5. Посип горіхами, додай бальзамічний крем і чорний перець.
 ## Поради
 - Розділ книги: Хрумкі перекуси на крекерах.
-- За даними автора: 407 ккал на порцію, Б/Ж/В 17/26/29 г.
-## Мої нотатки

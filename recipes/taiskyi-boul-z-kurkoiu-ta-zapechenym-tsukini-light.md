@@ -22,10 +22,12 @@ ingredients:
   - { name: оливкова олія, qty: 3, unit: г, note: "" }
   - { name: кунжут, qty: 5, unit: г, note: "" }
 photo: img/taiskyi-boul-z-kurkoiu-ta-zapechenym-tsukini-light.jpg
-nutrition_per_serving: { kcal: 720, protein: 43.0, fat: 10.6, carbs: 111.6 }
-nutrition_per_100g: { kcal: 92, protein: 5.5, fat: 1.4, carbs: 14.2 }
-cooked_g_est: 785
+nutrition_per_serving: { kcal: 439, protein: 37.5, fat: 10.1, carbs: 49.9 }
+nutrition_per_100g: { kcal: 77, protein: 6.6, fat: 1.8, carbs: 8.8 }
+cooked_g_est: 569
 nutrition_status: повний
+author_nutrition: { kcal: 439, protein: 39, fat: 9, carbs: 50, per: порція }
+nutrition_notes: ["рис: вага готового продукту, пораховано як 43 г сухого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,6 +41,3 @@ added: 2026-11-15
 6. Огірок наріж тонкими півкружальцями.
 7. Виклади в миску рис, додай цукіні та огірок.
 8. Виклади курку зверху, поліви соєвим соусом та лаймовим або лимонним соком, посип кунжутом.
-## Поради
-- За даними автора: 439 ккал на порцію, Б/Ж/В 39/9/50 г.
-## Мої нотатки

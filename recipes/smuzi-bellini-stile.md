@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 325, protein: 4.9, fat: 22.2, carbs: 33.6 }
 nutrition_per_100g: { kcal: 87, protein: 1.3, fat: 5.9, carbs: 9.0 }
 cooked_g_est: 375
 nutrition_status: повний
+author_nutrition: { kcal: 255, protein: 4, fat: 3, carbs: 53, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Смузі.
 - Замість кокосового молока можна взяти йогурт (смачніше, але важче пити через трубочку) або воду з 10 г меду.
-- За даними автора: 255 ккал на порцію, Б/Ж/В 4/3/53 г.
-## Мої нотатки

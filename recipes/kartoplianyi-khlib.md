@@ -20,8 +20,8 @@ ingredients:
 photo: img/kartoplianyi-khlib.jpg
 related: [pshenychna-zakvaska-100-volohosti, metody-vypikannia, tekhniky-roboty-z-tistom, fermentatsiia]
 nutrition_per_serving: { kcal: 1148, protein: 34.0, fat: 14.3, carbs: 217.3 }
-nutrition_per_100g: { kcal: 225, protein: 6.7, fat: 2.8, carbs: 42.6 }
-cooked_g_est: 510
+nutrition_per_100g: { kcal: 233, protein: 6.9, fat: 2.9, carbs: 44.2 }
+cooked_g_est: 492
 nutrition_status: повний
 status: спробувати
 rating: null
@@ -41,4 +41,3 @@ added: 2026-10-16
 11. Остуди на решітці щонайменше 2 години.
 ## Поради
 - Час випікання підлаштуй під свою духовку.
-## Мої нотатки

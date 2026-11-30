@@ -26,9 +26,10 @@ ingredients:
   - { name: лимон, qty: 20, unit: г, note: "" }
 photo: img/chechevytsia-z-morkvoiu-ta-tomatamy.jpg
 nutrition_per_serving: { kcal: 490, protein: 24.4, fat: 9.8, carbs: 82.3 }
-nutrition_per_100g: { kcal: 57, protein: 2.8, fat: 1.1, carbs: 9.6 }
-cooked_g_est: 858
+nutrition_per_100g: { kcal: 53, protein: 2.6, fat: 1.1, carbs: 8.8 }
+cooked_g_est: 932
 nutrition_status: повний
+author_nutrition: { kcal: 511, protein: 26, fat: 10, carbs: 82, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,5 +44,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Бобові страви.
 - P.S. Червона чечевиця швидко розварюється, це нормально, виходить рагу-крем.
-- За даними автора: 511 ккал на порцію, Б/Ж/В 26/10/82 г.
-## Мої нотатки

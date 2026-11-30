@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 395, protein: 34.9, fat: 20.9, carbs: 23.5 }
 nutrition_per_100g: { kcal: 63, protein: 5.5, fat: 3.3, carbs: 3.7 }
 cooked_g_est: 630
 nutrition_status: повний
+author_nutrition: { kcal: 408, protein: 41, fat: 20, carbs: 22, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,5 +41,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Легкі вечері з овочами.
 - Креветки готуй коротко: тоді вони соковиті, а салат реально «ресторанний».
-- За даними автора: 408 ккал на порцію, Б/Ж/В 41/20/22 г.
-## Мої нотатки

@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 504, protein: 22.8, fat: 25.8, carbs: 49.2 }
 nutrition_per_100g: { kcal: 123, protein: 5.6, fat: 6.3, carbs: 12.0 }
 cooked_g_est: 410
 nutrition_status: повний
+author_nutrition: { kcal: 464, protein: 18, fat: 22, carbs: 53, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +39,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Сендвічі й бутерброди.
 - Варіація: замість руколи можна взяти листя салату.
-- За даними автора: 464 ккал на порцію, Б/Ж/В 18/22/53 г.
-## Мої нотатки

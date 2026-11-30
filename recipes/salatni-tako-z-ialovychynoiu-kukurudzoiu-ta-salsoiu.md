@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 399, protein: 30.2, fat: 23.1, carbs: 20.7 }
 nutrition_per_100g: { kcal: 101, protein: 7.6, fat: 5.9, carbs: 5.2 }
 cooked_g_est: 395
 nutrition_status: повний
+author_nutrition: { kcal: 413, protein: 29, fat: 27, carbs: 17, per: порція }
 nutrition_notes: ["яловичий фарш: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -41,5 +42,3 @@ added: 2026-11-15
 3. Виклади в листя салату теплу яловичину та овочеву сальсу. Подавай одразу.
 ## Поради
 - Розділ книги: Листки салату, норі та спрінг-роли.
-- За даними автора: 413 ккал на порцію, Б/Ж/В 29/27/17 г.
-## Мої нотатки

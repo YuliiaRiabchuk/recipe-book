@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 440, protein: 49.6, fat: 19.3, carbs: 19.4 }
 nutrition_per_100g: { kcal: 81, protein: 9.1, fat: 3.5, carbs: 3.6 }
 cooked_g_est: 546
 nutrition_status: повний
+author_nutrition: { kcal: 463, protein: 49, fat: 21, carbs: 21, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,5 +44,3 @@ added: 2026-11-15
 - Розділ книги: Страви з червоного мʼяса.
 - Подача: збризни лимоном, посип петрушкою.
 - P.S. Йогурт не кип'ятимо, тоді соус буде гладкий і без крупинок.
-- За даними автора: 463 ккал на порцію, Б/Ж/В 49/21/21 г.
-## Мої нотатки

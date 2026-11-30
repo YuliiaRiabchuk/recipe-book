@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 534, protein: 43.4, fat: 27.0, carbs: 29.9 }
 nutrition_per_100g: { kcal: 109, protein: 8.8, fat: 5.5, carbs: 6.1 }
 cooked_g_est: 492
 nutrition_status: повний
+author_nutrition: { kcal: 541, protein: 46, fat: 29, carbs: 31, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -45,5 +46,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Сніданки з яєць.
 - Варіація: індичку можна замінити курячим філе.
-- За даними автора: 541 ккал на порцію, Б/Ж/В 46/29/31 г.
-## Мої нотатки

@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 405, protein: 18.1, fat: 16.8, carbs: 50.7 }
 nutrition_per_100g: { kcal: 125, protein: 5.6, fat: 5.2, carbs: 15.7 }
 cooked_g_est: 323
 nutrition_status: повний
+author_nutrition: { kcal: 381, protein: 16, fat: 15, carbs: 51, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,5 +34,3 @@ added: 2026-11-15
 3. Додай інжир, полий рештою меду та посип фісташками, корицею й невеликою кількістю чорного перцю.
 ## Поради
 - Розділ книги: Йогуртові, сирні та фруктові чашки.
-- За даними автора: 381 ккал на порцію, Б/Ж/В 16/15/51 г.
-## Мої нотатки

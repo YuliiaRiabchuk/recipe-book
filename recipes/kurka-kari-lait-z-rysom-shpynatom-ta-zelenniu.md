@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 544, protein: 47.4, fat: 19.1, carbs: 44.5 }
 nutrition_per_100g: { kcal: 124, protein: 10.8, fat: 4.4, carbs: 10.2 }
 cooked_g_est: 437
 nutrition_status: повний
+author_nutrition: { kcal: 518, protein: 50, fat: 14, carbs: 47, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +38,3 @@ added: 2026-11-15
 6. Виклади рис, зверху курку в карі-соусі. Петрушку додай за бажанням.
 ## Поради
 - Розділ книги: Курка та індичка.
-- За даними автора: 518 ккал на порцію, Б/Ж/В 50/14/47 г.
-## Мої нотатки

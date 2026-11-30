@@ -20,10 +20,11 @@ ingredients:
   - { name: петрушка, qty: 5, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/zhytni-krekery-iz-sardynamy-tomatamy-ta-petrushkoiu.jpg
-nutrition_per_serving: { kcal: 310, protein: 25.7, fat: 11.3, carbs: 26.2 }
-nutrition_per_100g: { kcal: 134, protein: 11.1, fat: 4.9, carbs: 11.3 }
+nutrition_per_serving: { kcal: 305, protein: 25.9, fat: 10.7, carbs: 26.2 }
+nutrition_per_100g: { kcal: 132, protein: 11.2, fat: 4.6, carbs: 11.3 }
 cooked_g_est: 231
 nutrition_status: повний
+author_nutrition: { kcal: 261, protein: 24, fat: 12, carbs: 15, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 5. Виклади на крекери томати та сардинову начинку.
 ## Поради
 - Розділ книги: Хрумкі перекуси на крекерах.
-- За даними автора: 261 ккал на порцію, Б/Ж/В 24/12/15 г.
-## Мої нотатки

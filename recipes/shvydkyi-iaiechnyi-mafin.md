@@ -20,10 +20,11 @@ ingredients:
   - { name: перець чорний, qty: null, unit: "", note: "на смак" }
   - { name: оливкова олія, qty: 1.5, unit: ч.л., note: "для змащування форми" }
   - { name: зелень, qty: null, unit: "", note: "кріп, петрушка — за бажанням" }
-nutrition_per_serving: { kcal: 400, protein: 28.4, fat: 27.8, carbs: 8.9 }
-nutrition_per_100g: { kcal: 141, protein: 10.0, fat: 9.8, carbs: 3.1 }
+nutrition_per_serving: { kcal: 418, protein: 28.8, fat: 30.1, carbs: 7.9 }
+nutrition_per_100g: { kcal: 147, protein: 10.1, fat: 10.6, carbs: 2.8 }
 cooked_g_est: 284
 nutrition_status: повний
+author_nutrition: { kcal: 444, protein: 30, fat: 33, carbs: 9, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -39,6 +40,4 @@ photo: img/shvydkyi-iaiechnyi-mafin.jpg
 7. Вийми з форми, трохи остуди й подавай.
 ## Поради
 - Раціон 1550 ккал, тиждень 3, день 3–4, сніданок.
-- За даними автора: 444 ккал на порцію, Б/Ж/В 30/33/9 г.
 - Заміни (у тій же кількості): рослинне молоко ↔ коров'яче; перець → інші овочі; шпинат → інша листова зелень.
-## Мої нотатки

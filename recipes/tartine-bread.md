@@ -22,8 +22,8 @@ ingredients:
 photo: img/tartine-bread.jpg
 related: [pshenychna-zakvaska-100-volohosti, fermentatsiia, metody-vypikannia, hidratatsiia]
 nutrition_per_serving: { kcal: 2232, protein: 71.5, fat: 9.4, carbs: 457.3 }
-nutrition_per_100g: { kcal: 230, protein: 7.4, fat: 1.0, carbs: 47.2 }
-cooked_g_est: 969
+nutrition_per_100g: { kcal: 235, protein: 7.5, fat: 1.0, carbs: 48.1 }
+cooked_g_est: 951
 nutrition_status: повний
 status: спробувати
 rating: null
@@ -44,4 +44,3 @@ added: 2026-10-16
 ## Поради
 - Холодна ферментація довше 12 годин дає сильну кислинку і ризик переброду.
 - Готовий хліб має 96–98 °C усередині (перевірка кухонним термометром).
-## Мої нотатки

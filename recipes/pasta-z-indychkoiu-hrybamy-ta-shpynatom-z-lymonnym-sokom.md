@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 523, protein: 50.0, fat: 9.0, carbs: 60.9 }
 nutrition_per_100g: { kcal: 116, protein: 11.1, fat: 2.0, carbs: 13.5 }
 cooked_g_est: 452
 nutrition_status: повний
+author_nutrition: { kcal: 500, protein: 49, fat: 7, carbs: 61, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +38,3 @@ added: 2026-11-15
 5. Подавай.
 ## Поради
 - Розділ книги: Паста й локшина з білком.
-- За даними автора: 500 ккал на порцію, Б/Ж/В 49/7/61 г.
-## Мої нотатки

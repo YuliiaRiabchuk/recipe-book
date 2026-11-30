@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 102, protein: 7.8, fat: 2.6, carbs: 12.2 }
 nutrition_per_100g: { kcal: 160, protein: 12.1, fat: 4.0, carbs: 19.0 }
 cooked_g_est: 513
 nutrition_status: повний
+author_nutrition: { kcal: 132, protein: 9.8, fat: 4.2, carbs: 13.6, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,5 +40,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Пироги солодкі.
 - Порція 85 г: 113 ккал; вихід 680 г. Підготовка 25 хв, випікання 25 хв.
-- За даними автора: 132 ккал на 100 г, Б/Ж/В 9.8/4.2/13.6 г.
-## Мої нотатки

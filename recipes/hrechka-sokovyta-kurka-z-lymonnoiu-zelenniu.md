@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 610, protein: 49.2, fat: 17.6, carbs: 69.2 }
 nutrition_per_100g: { kcal: 91, protein: 7.4, fat: 2.6, carbs: 10.4 }
 cooked_g_est: 668
 nutrition_status: повний
+author_nutrition: { kcal: 587, protein: 52, fat: 15, carbs: 67, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Повноцінна тарілка: крупа + білок.
 - Для ще смачнішої гречки додай після варіння 5 г масла (1 ч.л.), але це додаткові калорії.
-- За даними автора: 587 ккал на порцію, Б/Ж/В 52/15/67 г.
-## Мої нотатки

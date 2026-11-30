@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 534, protein: 38.8, fat: 25.6, carbs: 37.1 }
 nutrition_per_100g: { kcal: 149, protein: 10.9, fat: 7.2, carbs: 10.4 }
 cooked_g_est: 358
 nutrition_status: повний
+author_nutrition: { kcal: 516, protein: 31, fat: 28, carbs: 39, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Хлібні сніданки.
 - Варіація: замість сардин можна взяти тунець у власному соку (злити).
-- За даними автора: 516 ккал на порцію, Б/Ж/В 31/28/39 г.
-## Мої нотатки

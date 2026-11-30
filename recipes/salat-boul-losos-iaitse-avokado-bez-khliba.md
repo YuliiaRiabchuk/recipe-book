@@ -24,9 +24,10 @@ ingredients:
   - { name: перець, qty: null, unit: "", note: "за смаком" }
 photo: img/salat-boul-losos-iaitse-avokado-bez-khliba.jpg
 nutrition_per_serving: { kcal: 740, protein: 35.9, fat: 41.4, carbs: 60.7 }
-nutrition_per_100g: { kcal: 103, protein: 5.0, fat: 5.8, carbs: 8.5 }
-cooked_g_est: 718
+nutrition_per_100g: { kcal: 101, protein: 4.9, fat: 5.6, carbs: 8.3 }
+cooked_g_est: 732
 nutrition_status: повний
+author_nutrition: { kcal: 736, protein: 38, fat: 41, carbs: 59, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,5 +41,3 @@ added: 2026-11-15
 6. Полий заправкою безпосередньо перед подачею.
 ## Поради
 - Розділ книги: Поживні сніданки.
-- За даними автора: 736 ккал на порцію, Б/Ж/В 38/41/59 г.
-## Мої нотатки

@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 508, protein: 44.1, fat: 29.6, carbs: 18.6 }
 nutrition_per_100g: { kcal: 121, protein: 10.5, fat: 7.1, carbs: 4.5 }
 cooked_g_est: 419
 nutrition_status: повний
+author_nutrition: { kcal: 523, protein: 45, fat: 23, carbs: 18, per: порція }
 nutrition_notes: ["фарш індички: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -42,5 +43,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Котлетки та фрикадельки.
 - Квашений огірок (1 шт, ≈50 г) добре «розріже» вершковість і додасть свіжості без відчутного приросту калорій.
-- За даними автора: 523 ккал на порцію, Б/Ж/В 45/23/18 г.
-## Мої нотатки

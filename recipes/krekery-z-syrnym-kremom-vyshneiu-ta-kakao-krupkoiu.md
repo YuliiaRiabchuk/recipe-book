@@ -19,10 +19,11 @@ ingredients:
   - { name: мед, qty: 5, unit: г, note: "" }
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
 photo: img/krekery-z-syrnym-kremom-vyshneiu-ta-kakao-krupkoiu.jpg
-nutrition_per_serving: { kcal: 312, protein: 16.4, fat: 9.5, carbs: 43.0 }
-nutrition_per_100g: { kcal: 123, protein: 6.5, fat: 3.8, carbs: 17.0 }
+nutrition_per_serving: { kcal: 330, protein: 17.3, fat: 12.4, carbs: 40.0 }
+nutrition_per_100g: { kcal: 130, protein: 6.8, fat: 4.9, carbs: 15.8 }
 cooked_g_est: 253
 nutrition_status: повний
+author_nutrition: { kcal: 348, protein: 19, fat: 13, carbs: 41, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 5. Посип какао-крупкою та подавай одразу.
 ## Поради
 - Розділ книги: Хрумкі перекуси на крекерах.
-- За даними автора: 348 ккал на порцію, Б/Ж/В 19/13/41 г.
-## Мої нотатки

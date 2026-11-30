@@ -23,10 +23,11 @@ ingredients:
   - { name: зелена цибуля, qty: 5, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/nori-roly-z-krabovym-miasom-avokado-ta-morkvoiu.jpg
-nutrition_per_serving: { kcal: 285, protein: 24.6, fat: 14.8, carbs: 16.3 }
-nutrition_per_100g: { kcal: 84, protein: 7.3, fat: 4.4, carbs: 4.8 }
+nutrition_per_serving: { kcal: 289, protein: 14.7, fat: 13.5, carbs: 31.3 }
+nutrition_per_100g: { kcal: 85, protein: 4.3, fat: 4.0, carbs: 9.2 }
 cooked_g_est: 339
 nutrition_status: повний
+author_nutrition: { kcal: 348, protein: 14, fat: 17, carbs: 39, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,6 +37,3 @@ added: 2026-11-15
 2. Авокадо, огірок і моркву наріж тонкою соломкою. Авокадо збризни рештою соку лайма.
 3. Виклади на листи норі крабову начинку й овочі. Щільно скрути роли та змочи вільні краї водою.
 4. Наріж кожен рол на 4–5 шматочків і посип кунжутом.
-## Поради
-- За даними автора: 348 ккал на порцію, Б/Ж/В 14/17/39 г.
-## Мої нотатки

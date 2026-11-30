@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 64, protein: 2.6, fat: 4.4, carbs: 3.7 }
 nutrition_per_100g: { kcal: 72, protein: 2.9, fat: 5.0, carbs: 4.1 }
 cooked_g_est: 445
 nutrition_status: повний
+author_nutrition: { kcal: 120, protein: 2.9, fat: 4.8, carbs: 4.2, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 5. Перед подачею залиш на 3–5 хв при кімнатній температурі, подавай у креманках.
 ## Поради
 - Розділ книги: Морозиво та сорбети без цукру.
-- За даними автора: 120 ккал на 100 г, Б/Ж/В 2.9/4.8/4.2 г.
-## Мої нотатки

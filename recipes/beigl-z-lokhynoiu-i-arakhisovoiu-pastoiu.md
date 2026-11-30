@@ -19,6 +19,7 @@ nutrition_per_serving: { kcal: 397, protein: 14.0, fat: 12.0, carbs: 61.2 }
 nutrition_per_100g: { kcal: 274, protein: 9.6, fat: 8.3, carbs: 42.2 }
 cooked_g_est: 145
 nutrition_status: повний
+author_nutrition: { kcal: 252, protein: 13.1, fat: 7.9, carbs: 32.7, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,5 +32,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Бейґли.
 - Порція 150 г: 378 ккал. Приготування 4 хв, підсушування 3 хв.
-- За даними автора: 252 ккал на 100 г, Б/Ж/В 13.1/7.9/32.7 г.
-## Мої нотатки

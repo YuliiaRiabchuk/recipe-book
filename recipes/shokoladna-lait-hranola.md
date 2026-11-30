@@ -19,9 +19,11 @@ ingredients:
   - { name: вода, qty: 30, unit: мл, note: "" }
 photo: img/shokoladna-lait-hranola.jpg
 nutrition_per_serving: { kcal: 245, protein: 7.0, fat: 13.8, carbs: 26.7 }
-nutrition_per_100g: { kcal: 388, protein: 11.1, fat: 21.8, carbs: 42.3 }
-cooked_g_est: 379
+nutrition_per_100g: { kcal: 429, protein: 12.3, fat: 24.2, carbs: 46.9 }
+cooked_g_est: 342
 nutrition_status: повний
+author_nutrition: { kcal: 440, protein: 12, fat: 23, carbs: 46.3, per: 100г }
+nutrition_notes: ["хрумка випічка: вага готового — суха речовина інгредієнтів"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,5 +36,3 @@ added: 2026-11-15
 5. За 10 хв до кінця додай подрібнений фундук, остуди, розламай і пересип у банку.
 ## Поради
 - Розділ книги: Гранола.
-- За даними автора: 440 ккал на 100 г, Б/Ж/В 12/23/46.3 г.
-## Мої нотатки

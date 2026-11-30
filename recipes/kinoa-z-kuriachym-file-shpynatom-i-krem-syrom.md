@@ -19,10 +19,12 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: перець, qty: null, unit: "", note: "за смаком" }
 photo: img/kinoa-z-kuriachym-file-shpynatom-i-krem-syrom.jpg
-nutrition_per_serving: { kcal: 640, protein: 42.6, fat: 32.9, carbs: 43.3 }
-nutrition_per_100g: { kcal: 170, protein: 11.3, fat: 8.7, carbs: 11.5 }
-cooked_g_est: 376
+nutrition_per_serving: { kcal: 692, protein: 52.3, fat: 34.0, carbs: 43.3 }
+nutrition_per_100g: { kcal: 169, protein: 12.8, fat: 8.3, carbs: 10.6 }
+cooked_g_est: 409
 nutrition_status: повний
+author_nutrition: { kcal: 645, protein: 52, fat: 29, carbs: 43, per: порція }
+nutrition_notes: ["куряче філе: вага готового продукту, пораховано як 173 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +39,3 @@ added: 2026-11-15
 - Розділ книги: Здорові сніданкові тарілки.
 - Шпинат клади наприкінці: йому достатньо 30–40 секунд від тепла, щоб не переваритися.
 - Варіація: замість шпинату — рукола, додай її при подачі.
-- За даними автора: 645 ккал на порцію, Б/Ж/В 52/29/43 г.
-## Мої нотатки

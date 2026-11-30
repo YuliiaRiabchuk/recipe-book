@@ -15,10 +15,11 @@ ingredients:
   - { name: густий йогурт, qty: 200, unit: г, note: "3 %" }
   - { name: еритритол, qty: 40, unit: г, note: "" }
 photo: img/frozen-iohurt-polunychnyi.jpg
-nutrition_per_serving: { kcal: 55, protein: 3.9, fat: 2.1, carbs: 5.4 }
-nutrition_per_100g: { kcal: 56, protein: 4.0, fat: 2.2, carbs: 5.5 }
+nutrition_per_serving: { kcal: 45, protein: 4.3, fat: 0.9, carbs: 5.4 }
+nutrition_per_100g: { kcal: 46, protein: 4.4, fat: 0.9, carbs: 5.5 }
 cooked_g_est: 490
 nutrition_status: повний
+author_nutrition: { kcal: 90, protein: 2.8, fat: 1.5, carbs: 6.1, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,5 +32,3 @@ added: 2026-11-15
 5. Перед подачею залиш на 3–5 хв при кімнатній температурі, подавай у креманках.
 ## Поради
 - Розділ книги: Морозиво та сорбети без цукру.
-- За даними автора: 90 ккал на 100 г, Б/Ж/В 2.8/1.5/6.1 г.
-## Мої нотатки

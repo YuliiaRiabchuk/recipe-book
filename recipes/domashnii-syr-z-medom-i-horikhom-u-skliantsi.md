@@ -16,10 +16,11 @@ ingredients:
   - { name: волоські горіхи, qty: 15, unit: г, note: "" }
   - { name: грецький йогурт, qty: 40, unit: г, note: "2%, для кремовості" }
 photo: img/domashnii-syr-z-medom-i-horikhom-u-skliantsi.jpg
-nutrition_per_serving: { kcal: 275, protein: 21.4, fat: 12.2, carbs: 21.9 }
-nutrition_per_100g: { kcal: 128, protein: 10.0, fat: 5.7, carbs: 10.2 }
+nutrition_per_serving: { kcal: 305, protein: 23.0, fat: 17.0, carbs: 16.9 }
+nutrition_per_100g: { kcal: 142, protein: 10.7, fat: 7.9, carbs: 7.9 }
 cooked_g_est: 215
 nutrition_status: повний
+author_nutrition: { kcal: 317, protein: 26, fat: 18, carbs: 16, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,5 +32,3 @@ added: 2026-11-15
 4. Прикрась половинкою горіха й подавай одразу.
 ## Поради
 - Розділ книги: Сирне та молочне.
-- За даними автора: 317 ккал на порцію, Б/Ж/В 26/18/16 г.
-## Мої нотатки

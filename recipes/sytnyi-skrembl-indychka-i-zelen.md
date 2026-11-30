@@ -19,10 +19,12 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: перець, qty: null, unit: "", note: "за смаком" }
 photo: img/sytnyi-skrembl-indychka-i-zelen.jpg
-nutrition_per_serving: { kcal: 357, protein: 42.7, fat: 18.8, carbs: 2.5 }
-nutrition_per_100g: { kcal: 167, protein: 20.1, fat: 8.8, carbs: 1.2 }
-cooked_g_est: 213
+nutrition_per_serving: { kcal: 402, protein: 52.2, fat: 19.4, carbs: 2.6 }
+nutrition_per_100g: { kcal: 166, protein: 21.5, fat: 8.0, carbs: 1.1 }
+cooked_g_est: 243
 nutrition_status: повний
+author_nutrition: { kcal: 422, protein: 32, fat: 18, carbs: 33, per: порція }
+nutrition_notes: ["філе індички: вага готового продукту, пораховано як 160 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +38,3 @@ added: 2026-11-15
 - Розділ книги: Сніданки з яєць.
 - Знімай скрембл з вогню, коли він ще трохи м'який: він дійде від тепла сковороди.
 - Варіація: гарбузове насіння можна замінити соняшниковим.
-- За даними автора: 422 ккал на порцію, Б/Ж/В 32/18/33 г.
-## Мої нотатки

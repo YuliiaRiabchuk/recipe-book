@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 297, protein: 12.0, fat: 23.3, carbs: 21.8 }
 nutrition_per_100g: { kcal: 136, protein: 5.5, fat: 10.7, carbs: 10.0 }
 cooked_g_est: 218
 nutrition_status: повний
+author_nutrition: { kcal: 345, protein: 10.8, fat: 23.6, carbs: 21.5, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,5 +35,3 @@ added: 2026-11-15
 5. Охолоджуй 30 хв.
 ## Поради
 - Розділ книги: Десерти без запікання.
-- За даними автора: 345 ккал на порцію, Б/Ж/В 10.8/23.6/21.5 г.
-## Мої нотатки

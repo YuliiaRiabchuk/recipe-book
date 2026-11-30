@@ -19,10 +19,11 @@ ingredients:
   - { name: кориця, qty: 5, unit: г, note: "мелена" }
   - { name: мускатний горіх, qty: 2, unit: г, note: "" }
 photo: img/harbuzovo-prianyi-chyzkeik.jpg
-nutrition_per_serving: { kcal: 187, protein: 5.8, fat: 16.5, carbs: 4.6 }
-nutrition_per_100g: { kcal: 203, protein: 6.3, fat: 18.0, carbs: 5.0 }
+nutrition_per_serving: { kcal: 76, protein: 7.9, fat: 3.3, carbs: 3.7 }
+nutrition_per_100g: { kcal: 83, protein: 8.6, fat: 3.6, carbs: 4.0 }
 cooked_g_est: 735
 nutrition_status: повний
+author_nutrition: { kcal: 91, protein: 9.4, fat: 3.9, carbs: 6, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +38,3 @@ added: 2026-11-15
 7. Зніми кільце й наріж ножем, змоченим у теплій воді.
 ## Поради
 - Розділ книги: Чізкейки із запіканням.
-- За даними автора: 91 ккал на порцію, Б/Ж/В 9.4/3.9/6 г.
-## Мої нотатки

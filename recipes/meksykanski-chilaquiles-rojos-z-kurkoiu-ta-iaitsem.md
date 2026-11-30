@@ -28,10 +28,11 @@ ingredients:
   - { name: чилі, qty: null, unit: "", note: "за смаком" }
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
 photo: img/meksykanski-chilaquiles-rojos-z-kurkoiu-ta-iaitsem.jpg
-nutrition_per_serving: { kcal: 334, protein: 25.5, fat: 13.0, carbs: 31.1 }
-nutrition_per_100g: { kcal: 84, protein: 6.4, fat: 3.3, carbs: 7.8 }
+nutrition_per_serving: { kcal: 328, protein: 25.8, fat: 12.2, carbs: 31.0 }
+nutrition_per_100g: { kcal: 82, protein: 6.5, fat: 3.1, carbs: 7.8 }
 cooked_g_est: 399
 nutrition_status: повний
+author_nutrition: { kcal: 346, protein: 27, fat: 13, carbs: 31, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -45,5 +46,3 @@ added: 2026-11-15
 6. Виклади chilaquiles на тарілку, додай курку, яйце, йогурт, фету, авокадо та кінзу.
 ## Поради
 - Для рідкого жовтка використовуй пастеризоване яйце.
-- За даними автора: 346 ккал на порцію, Б/Ж/В 27/13/31 г.
-## Мої нотатки

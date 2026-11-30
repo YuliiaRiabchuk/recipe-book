@@ -23,8 +23,8 @@ ingredients:
 photo: img/harbuzovyi-khlib.jpg
 related: [pshenychna-zakvaska-100-volohosti, dodatkovi-inhredienty, metody-vypikannia]
 nutrition_per_serving: { kcal: 1464, protein: 38.1, fat: 21.2, carbs: 275.4 }
-nutrition_per_100g: { kcal: 246, protein: 6.4, fat: 3.6, carbs: 46.3 }
-cooked_g_est: 1190
+nutrition_per_100g: { kcal: 245, protein: 6.4, fat: 3.5, carbs: 46.0 }
+cooked_g_est: 1197
 nutrition_status: повний
 status: спробувати
 rating: null
@@ -43,4 +43,3 @@ added: 2026-10-16
 10. Випікай під кришкою 15–20 хвилин, потім без кришки при 230 °C ще 20–30 хвилин.
 ## Поради
 - Якщо пюре рідке, вода може не знадобитися.
-## Мої нотатки

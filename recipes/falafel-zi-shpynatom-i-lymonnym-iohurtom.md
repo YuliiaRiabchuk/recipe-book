@@ -27,10 +27,11 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/falafel-zi-shpynatom-i-lymonnym-iohurtom.jpg
-nutrition_per_serving: { kcal: 415, protein: 22.3, fat: 12.1, carbs: 57.3 }
-nutrition_per_100g: { kcal: 137, protein: 7.3, fat: 4.0, carbs: 18.9 }
+nutrition_per_serving: { kcal: 400, protein: 22.9, fat: 10.1, carbs: 57.3 }
+nutrition_per_100g: { kcal: 132, protein: 7.5, fat: 3.3, carbs: 18.8 }
 cooked_g_est: 304
 nutrition_status: повний
+author_nutrition: { kcal: 402, protein: 22, fat: 11, carbs: 57, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 4. Для соусу змішай йогурт, лимонний сік і цедру, подрібнений кріп та сіль. Подавай з теплим фалафелем.
 ## Поради
 - Розділ книги: Ситні рослинні перекуси.
-- За даними автора: 402 ккал на порцію, Б/Ж/В 22/11/57 г.
-## Мої нотатки

@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 455, protein: 28.1, fat: 33.3, carbs: 14.1 }
 nutrition_per_100g: { kcal: 114, protein: 7.0, fat: 8.3, carbs: 3.5 }
 cooked_g_est: 400
 nutrition_status: повний
+author_nutrition: { kcal: 446, protein: 28, fat: 33, carbs: 14, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +38,3 @@ added: 2026-11-15
 - Розділ книги: Поживні сніданки.
 - Авокадо додавай наприкінці, так він не розминається і не темніє.
 - Варіація: замість руколи — мікс зелені.
-- За даними автора: 446 ккал на порцію, Б/Ж/В 28/33/14 г.
-## Мої нотатки

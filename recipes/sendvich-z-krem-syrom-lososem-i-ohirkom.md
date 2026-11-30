@@ -20,9 +20,10 @@ ingredients:
   - { name: свіжа зелень, qty: 5, unit: г, note: "кріп або петрушка, за бажанням" }
 photo: img/sendvich-z-krem-syrom-lososem-i-ohirkom.jpg
 nutrition_per_serving: { kcal: 364, protein: 18.6, fat: 22.1, carbs: 23.0 }
-nutrition_per_100g: { kcal: 222, protein: 11.4, fat: 13.5, carbs: 14.0 }
-cooked_g_est: 164
+nutrition_per_100g: { kcal: 212, protein: 10.8, fat: 12.9, carbs: 13.4 }
+cooked_g_est: 172
 nutrition_status: повний
+author_nutrition: { kcal: 352, protein: 17, fat: 20, carbs: 27, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 5. Прикрась свіжою зеленню та подавай одразу.
 ## Поради
 - Розділ книги: Хлібні сніданки.
-- За даними автора: 352 ккал на порцію, Б/Ж/В 17/20/27 г.
-## Мої нотатки

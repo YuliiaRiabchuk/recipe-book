@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 587, protein: 28.4, fat: 33.4, carbs: 46.5 }
 nutrition_per_100g: { kcal: 119, protein: 5.8, fat: 6.8, carbs: 9.4 }
 cooked_g_est: 493
 nutrition_status: повний
+author_nutrition: { kcal: 639, protein: 26, fat: 39, carbs: 51, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,5 +40,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Сендвічі й бутерброди.
 - Варіація: замість бекону можна взяти шинку.
-- За даними автора: 639 ккал на порцію, Б/Ж/В 26/39/51 г.
-## Мої нотатки

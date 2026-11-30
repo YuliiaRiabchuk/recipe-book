@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 332, protein: 26.2, fat: 13.1, carbs: 30.5 }
 nutrition_per_100g: { kcal: 117, protein: 9.2, fat: 4.6, carbs: 10.7 }
 cooked_g_est: 284
 nutrition_status: повний
+author_nutrition: { kcal: 363, protein: 34, fat: 15, carbs: 24, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +39,3 @@ added: 2026-11-15
 5. Виклади на крекери авокадову сальсу та креветки, подавай одразу.
 ## Поради
 - Розділ книги: Хрумкі перекуси на крекерах.
-- За даними автора: 363 ккал на порцію, Б/Ж/В 34/15/24 г.
-## Мої нотатки

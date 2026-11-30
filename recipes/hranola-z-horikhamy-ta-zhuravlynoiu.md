@@ -19,9 +19,11 @@ ingredients:
   - { name: оливкова олія, qty: 20, unit: мл, note: "" }
 photo: img/hranola-z-horikhamy-ta-zhuravlynoiu.jpg
 nutrition_per_serving: { kcal: 308, protein: 7.1, fat: 15.1, carbs: 39.4 }
-nutrition_per_100g: { kcal: 441, protein: 10.2, fat: 21.6, carbs: 56.5 }
-cooked_g_est: 418
+nutrition_per_100g: { kcal: 474, protein: 11.0, fat: 23.2, carbs: 60.7 }
+cooked_g_est: 389
 nutrition_status: повний
+author_nutrition: { kcal: 440, protein: 11, fat: 18, carbs: 56, per: 100г }
+nutrition_notes: ["хрумка випічка: вага готового — суха речовина інгредієнтів"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,5 +36,3 @@ added: 2026-11-15
 5. Додай журавлину, перемішай, остуди й розламай на шматочки.
 ## Поради
 - Розділ книги: Гранола.
-- За даними автора: 440 ккал на 100 г, Б/Ж/В 11/18/56 г.
-## Мої нотатки

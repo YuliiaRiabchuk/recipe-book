@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 561, protein: 51.3, fat: 31.2, carbs: 22.4 }
 nutrition_per_100g: { kcal: 101, protein: 9.2, fat: 5.6, carbs: 4.0 }
 cooked_g_est: 557
 nutrition_status: повний
+author_nutrition: { kcal: 546, protein: 60, fat: 28, carbs: 24, per: порція }
 nutrition_notes: ["фарш індички: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -39,5 +40,3 @@ added: 2026-11-15
 5. Соус: змішай йогурт, лимон, кріп і дрібку солі. Подавай усе разом.
 ## Поради
 - Запечена капуста стає солодкуватою: це дає «вау» без додаткових калорій.
-- За даними автора: 546 ккал на порцію, Б/Ж/В 60/28/24 г.
-## Мої нотатки

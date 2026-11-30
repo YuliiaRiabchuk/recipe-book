@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 99, protein: 3.4, fat: 1.7, carbs: 19.7 }
 nutrition_per_100g: { kcal: 215, protein: 7.3, fat: 3.7, carbs: 43.0 }
 cooked_g_est: 596
 nutrition_status: повний
+author_nutrition: { kcal: 197, protein: 9.2, fat: 5.5, carbs: 24.4, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +39,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Корисний хліб.
 - Порція 45 г: 89 ккал; вихід 575 г. Підготовка 1 год 45 хв, випікання 38 хв.
-- За даними автора: 197 ккал на 100 г, Б/Ж/В 9.2/5.5/24.4 г.
-## Мої нотатки

@@ -27,10 +27,12 @@ ingredients:
   - { name: сушений часник, qty: 1, unit: г, note: "" }
   - { name: орегано, qty: 0.5, unit: г, note: "" }
 photo: img/pita-z-khumusom-fetoiu-ta-indychkoiu-pechenyi-perets.jpg
-nutrition_per_serving: { kcal: 620, protein: 43.2, fat: 24.2, carbs: 64.6 }
-nutrition_per_100g: { kcal: 114, protein: 8.0, fat: 4.5, carbs: 11.9 }
-cooked_g_est: 542
+nutrition_per_serving: { kcal: 658, protein: 51.1, fat: 24.7, carbs: 64.7 }
+nutrition_per_100g: { kcal: 116, protein: 9.0, fat: 4.3, carbs: 11.4 }
+cooked_g_est: 568
 nutrition_status: повний
+author_nutrition: { kcal: 633, protein: 39, fat: 26, carbs: 68, per: порція }
+nutrition_notes: ["філе індички: вага готового продукту, пораховано як 133 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,5 +46,3 @@ added: 2026-11-15
 - Розділ книги: Street-style сніданки.
 - P.S.: дай запеченим овочам охолонути 3–5 хв перед збіркою, так піта не розмокає.
 - Варіація: замість фети можна взяти козячий сир.
-- За даними автора: 633 ккал на порцію, Б/Ж/В 39/26/68 г.
-## Мої нотатки

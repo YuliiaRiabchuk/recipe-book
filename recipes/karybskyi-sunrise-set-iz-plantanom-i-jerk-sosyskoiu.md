@@ -34,6 +34,7 @@ nutrition_per_serving: { kcal: 378, protein: 19.2, fat: 15.3, carbs: 44.8 }
 nutrition_per_100g: { kcal: 92, protein: 4.7, fat: 3.7, carbs: 10.9 }
 cooked_g_est: 412
 nutrition_status: повний
+author_nutrition: { kcal: 373, protein: 22, fat: 14, carbs: 45, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -47,5 +48,3 @@ added: 2026-11-15
 6. Збери сет: виклади плантан, сосиску, яйце, квасолю, авокадо та велику порцію сальси.
 ## Поради
 - Для рідкого жовтка використовуй пастеризоване яйце.
-- За даними автора: 373 ккал на порцію, Б/Ж/В 22/14/45 г.
-## Мої нотатки

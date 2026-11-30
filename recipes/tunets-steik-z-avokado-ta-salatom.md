@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 363, protein: 32.3, fat: 18.8, carbs: 22.7 }
 nutrition_per_100g: { kcal: 64, protein: 5.7, fat: 3.3, carbs: 4.0 }
 cooked_g_est: 570
 nutrition_status: повний
+author_nutrition: { kcal: 399, protein: 42, fat: 18, carbs: 22, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,5 +41,3 @@ added: 2026-11-15
 - Розділ книги: Рибні страви.
 - Подача: поклади тунець на салат, посип кунжутом.
 - P.S. Пересмажений тунець стає сухим, тож смаж коротко й на сильному вогні.
-- За даними автора: 399 ккал на порцію, Б/Ж/В 42/18/22 г.
-## Мої нотатки

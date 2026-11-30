@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 183, protein: 4.4, fat: 11.7, carbs: 18.8 }
 nutrition_per_100g: { kcal: 81, protein: 1.9, fat: 5.1, carbs: 8.3 }
 cooked_g_est: 227
 nutrition_status: повний
+author_nutrition: { kcal: 183, protein: 5, fat: 11, carbs: 19, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,5 +32,3 @@ added: 2026-11-15
 4. Присип гарбузовим насінням.
 ## Поради
 - Розділ книги: Овочеве та квашене.
-- За даними автора: 183 ккал на порцію, Б/Ж/В 5/11/19 г.
-## Мої нотатки

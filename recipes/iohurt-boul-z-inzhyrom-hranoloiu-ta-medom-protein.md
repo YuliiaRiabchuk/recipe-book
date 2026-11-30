@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 618, protein: 46.9, fat: 19.7, carbs: 68.3 }
 nutrition_per_100g: { kcal: 142, protein: 10.8, fat: 4.5, carbs: 15.7 }
 cooked_g_est: 434
 nutrition_status: повний
+author_nutrition: { kcal: 611, protein: 49, fat: 22, carbs: 74, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +38,3 @@ added: 2026-11-15
 - Розділ книги: Солодкі сніданкові тарілки.
 - Мед додавай наприкінці, щоб гранола залишилась хрусткою.
 - Варіація: замість інжиру малина, чорниця або чорна смородина.
-- За даними автора: 611 ккал на порцію, Б/Ж/В 49/22/74 г.
-## Мої нотатки

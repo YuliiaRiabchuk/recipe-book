@@ -32,3 +32,8 @@ __pycache__/
 .venv/
 .DS_Store
 Thumbs.db
+
+# Зібране build.py: збирається локально й у GitHub Actions перед публікацією
+site/index.html
+data/recipes.json
+data/guides.json

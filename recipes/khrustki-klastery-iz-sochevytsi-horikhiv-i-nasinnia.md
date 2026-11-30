@@ -22,10 +22,12 @@ ingredients:
   - { name: сушений часник, qty: 0.4, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/khrustki-klastery-iz-sochevytsi-horikhiv-i-nasinnia.jpg
-nutrition_per_serving: { kcal: 673, protein: 38.9, fat: 23.8, carbs: 82.8 }
-nutrition_per_100g: { kcal: 349, protein: 20.2, fat: 12.3, carbs: 42.9 }
-cooked_g_est: 193
+nutrition_per_serving: { kcal: 420, protein: 21.2, fat: 23.1, carbs: 37.2 }
+nutrition_per_100g: { kcal: 372, protein: 18.8, fat: 20.4, carbs: 32.9 }
+cooked_g_est: 113
 nutrition_status: повний
+author_nutrition: { kcal: 397, protein: 20, fat: 23, carbs: 33, per: порція }
+nutrition_notes: ["зелена або коричнева сочевиця: вага готового продукту, пораховано як 48 г сухого", "хрумка випічка: вага готового — суха речовина інгредієнтів"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +39,3 @@ added: 2026-11-15
 4. Повністю охолоди на деку: після охолодження кластери стануть хрусткішими.
 ## Поради
 - Розділ книги: Ситні рослинні перекуси.
-- За даними автора: 397 ккал на порцію, Б/Ж/В 20/23/33 г.
-## Мої нотатки

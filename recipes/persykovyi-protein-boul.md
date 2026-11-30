@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 600, protein: 50.5, fat: 31.3, carbs: 33.3 }
 nutrition_per_100g: { kcal: 101, protein: 8.5, fat: 5.3, carbs: 5.6 }
 cooked_g_est: 596
 nutrition_status: повний
+author_nutrition: { kcal: 686, protein: 63, fat: 32, carbs: 44, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +39,3 @@ added: 2026-11-15
 - Розділ книги: Солодкі сніданкові тарілки.
 - Якщо мус виходить занадто густим, додай 1–2 ст.л. молока й збий ще 5–10 с.
 - Варіація: замість персика нектарин.
-- За даними автора: 686 ккал на порцію, Б/Ж/В 63/32/44 г.
-## Мої нотатки

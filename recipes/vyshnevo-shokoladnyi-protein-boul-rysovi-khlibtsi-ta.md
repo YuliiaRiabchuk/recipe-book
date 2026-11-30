@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 595, protein: 44.6, fat: 18.8, carbs: 69.5 }
 nutrition_per_100g: { kcal: 120, protein: 9.0, fat: 3.8, carbs: 14.0 }
 cooked_g_est: 496
 nutrition_status: повний
+author_nutrition: { kcal: 621, protein: 45, fat: 22, carbs: 65, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Десертні, але збалансовані.
 - Якщо маса надто густа, додай 1–2 ст.л. йогурту й збий ще 5–10 с.
-- За даними автора: 621 ккал на порцію, Б/Ж/В 45/22/65 г.
-## Мої нотатки

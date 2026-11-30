@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 270, protein: 29.6, fat: 15.4, carbs: 2.6 }
 nutrition_per_100g: { kcal: 130, protein: 14.3, fat: 7.4, carbs: 1.2 }
 cooked_g_est: 207
 nutrition_status: повний
+author_nutrition: { kcal: 304, protein: 33, fat: 18, carbs: 4, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +38,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Сніданки з яєць.
 - Обов'язково: їж страву з додатковою порцією овочів (свіжих чи ферментованих) 150–250 г.
-- За даними автора: 304 ккал на порцію, Б/Ж/В 33/18/4 г.
-## Мої нотатки

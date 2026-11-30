@@ -21,10 +21,12 @@ ingredients:
   - { name: діжонська гірчиця, qty: 3, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/kruasan-z-iaitsem-ta-indychkoiu.jpg
-nutrition_per_serving: { kcal: 605, protein: 39.7, fat: 32.5, carbs: 37.6 }
-nutrition_per_100g: { kcal: 198, protein: 13.0, fat: 10.6, carbs: 12.3 }
-cooked_g_est: 306
+nutrition_per_serving: { kcal: 625, protein: 45.5, fat: 31.9, carbs: 37.6 }
+nutrition_per_100g: { kcal: 193, protein: 14.0, fat: 9.8, carbs: 11.6 }
+cooked_g_est: 324
 nutrition_status: повний
+author_nutrition: { kcal: 590, protein: 36, fat: 32, carbs: 39, per: порція }
+nutrition_notes: ["філе індички: вага готового продукту, пораховано як 93 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,5 +41,3 @@ added: 2026-11-15
 7. За бажанням прогрій на сухій сковороді 1–2 хв.
 ## Поради
 - Не притискай круасан надто сильно під час прогрівання: він має лишитися шаруватим, а не пласким.
-- За даними автора: 590 ккал на порцію, Б/Ж/В 36/32/39 г.
-## Мої нотатки

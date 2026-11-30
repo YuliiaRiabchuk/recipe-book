@@ -28,9 +28,10 @@ ingredients:
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/midii-v-tomatakh-z-bulhurom-ta-zelenniu.jpg
 nutrition_per_serving: { kcal: 530, protein: 34.2, fat: 16.0, carbs: 67.2 }
-nutrition_per_100g: { kcal: 83, protein: 5.4, fat: 2.5, carbs: 10.6 }
-cooked_g_est: 636
+nutrition_per_100g: { kcal: 87, protein: 5.6, fat: 2.6, carbs: 11.1 }
+cooked_g_est: 606
 nutrition_status: повний
+author_nutrition: { kcal: 531, protein: 34, fat: 18, carbs: 74, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,5 +45,3 @@ added: 2026-11-15
 6. Подача: булгур, зверху мідії в соусі. Збризни лимоном, посип зеленню.
 ## Поради
 - Розділ книги: Риба та морепродукти.
-- За даними автора: 531 ккал на порцію, Б/Ж/В 34/18/74 г.
-## Мої нотатки

@@ -16,10 +16,11 @@ ingredients:
   - { name: какао-порошок, qty: 10, unit: г, note: "" }
   - { name: підсолоджувач, qty: 5, unit: г, note: "за бажанням" }
 photo: img/shokoladnyi-miakkeik-u-chashtsi.jpg
-nutrition_per_serving: { kcal: 131, protein: 13.2, fat: 7.1, carbs: 8.1 }
-nutrition_per_100g: { kcal: 126, protein: 12.7, fat: 6.8, carbs: 7.8 }
+nutrition_per_serving: { kcal: 143, protein: 12.7, fat: 8.6, carbs: 8.1 }
+nutrition_per_100g: { kcal: 137, protein: 12.3, fat: 8.3, carbs: 7.8 }
 cooked_g_est: 104
 nutrition_status: повний
+author_nutrition: { kcal: 178, protein: 11, fat: 11.9, carbs: 4.9, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 5. Перевір шпажкою, залиш у чашці на 2 хв і подавай теплим.
 ## Поради
 - Розділ книги: Десерти у мікрохвильовці.
-- За даними автора: 178 ккал на порцію, Б/Ж/В 11/11.9/4.9 г.
-## Мої нотатки

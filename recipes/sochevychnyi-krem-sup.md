@@ -23,9 +23,10 @@ ingredients:
   - { name: паприка, qty: null, unit: "", note: "на смак" }
   - { name: сіль, qty: null, unit: "", note: "на смак" }
 nutrition_per_serving: { kcal: 540, protein: 44.6, fat: 19.7, carbs: 47.2 }
-nutrition_per_100g: { kcal: 110, protein: 9.1, fat: 4.0, carbs: 9.6 }
-cooked_g_est: 491
+nutrition_per_100g: { kcal: 108, protein: 9.0, fat: 4.0, carbs: 9.5 }
+cooked_g_est: 498
 nutrition_status: повний
+author_nutrition: { kcal: 493, protein: 48, fat: 21, carbs: 28, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -41,7 +42,5 @@ photo: img/sochevychnyi-krem-sup.jpg
 7. Подавай з підсушеним хлібом, нарізаним кубиками.
 ## Поради
 - Раціон 1550 ккал, тиждень 1, день 7–8, обід.
-- За даними автора: 493 ккал на порцію, Б/Ж/В 48/21/28 г.
 - Заміни в тій самій вазі: сочевиця → квасоля, горох або нут; куряче філе → телятина, кролик, індичка або риба; хліб → висівковий, рисові хлібці або лаваш.
 - Запекти філе у фользі: 200 °C, 25–30 хвилин, за 5–10 хвилин до кінця зняти фольгу.
-## Мої нотатки

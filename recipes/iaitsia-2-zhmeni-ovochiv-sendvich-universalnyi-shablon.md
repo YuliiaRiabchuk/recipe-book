@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 388, protein: 22.8, fat: 17.1, carbs: 37.3 }
 nutrition_per_100g: { kcal: 86, protein: 5.1, fat: 3.8, carbs: 8.2 }
 cooked_g_est: 452
 nutrition_status: повний
+author_nutrition: { kcal: 338, protein: 19, fat: 17, carbs: 44, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +39,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Сніданки з яєць.
 - Варіація: замість лимона — яблучний чи винний оцет; для м'якшого смаку додай 1 ч.л. гірчиці.
-- За даними автора: 338 ккал на порцію, Б/Ж/В 19/17/44 г.
-## Мої нотатки

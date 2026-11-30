@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 360, protein: 13.3, fat: 9.3, carbs: 55.7 }
 nutrition_per_100g: { kcal: 300, protein: 11.1, fat: 7.7, carbs: 46.4 }
 cooked_g_est: 120
 nutrition_status: повний
+author_nutrition: { kcal: 229, protein: 9.7, fat: 8.1, carbs: 27.8, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,5 +41,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Булочки для бургерів.
 - Порція 130 г: 298 ккал. Замочування 7 год, робота 1 год 12 хв, випікання 19 хв.
-- За даними автора: 229 ккал на 100 г, Б/Ж/В 9.7/8.1/27.8 г.
-## Мої нотатки

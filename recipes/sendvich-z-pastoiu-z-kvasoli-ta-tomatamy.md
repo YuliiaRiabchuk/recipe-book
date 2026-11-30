@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 492, protein: 22.1, fat: 14.3, carbs: 72.5 }
 nutrition_per_100g: { kcal: 128, protein: 5.8, fat: 3.7, carbs: 18.9 }
 cooked_g_est: 384
 nutrition_status: повний
+author_nutrition: { kcal: 510, protein: 22, fat: 15, carbs: 72, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,5 +40,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Хлібні сніданки.
 - P.S.: квасолеву пасту можна приготувати заздалегідь і зберігати в холодильнику до 3 днів.
-- За даними автора: 510 ккал на порцію, Б/Ж/В 22/15/72 г.
-## Мої нотатки

@@ -24,6 +24,7 @@ photo: img/vinehret-edamame.jpg
 nutrition_per_serving: { kcal: 387, protein: 17.0, fat: 15.5, carbs: 50.8 }
 nutrition_per_100g: { kcal: 77, protein: 3.4, fat: 3.1, carbs: 10.2 }
 nutrition_status: повний
+author_nutrition: { kcal: 78, protein: 3, fat: 2, carbs: 12, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -37,5 +38,4 @@ added: 2026-10-16
 ## Поради
 - Автор додає заморожені боби, не відварюючи.
 - Для смаку можна додати 15 г фіолетової цибулі та 1 ч.л. бальзамічного крему.
-- За даними автора: 78 ккал на 100 г, Б/Ж/В 3/2/12 г. Вага страви 500 г.
-## Мої нотатки
+- Вага страви 500 г.

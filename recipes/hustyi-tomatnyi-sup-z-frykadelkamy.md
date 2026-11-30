@@ -25,10 +25,11 @@ ingredients:
   - { name: зелень, qty: 5, unit: г, note: "" }
   - { name: грецький йогурт, qty: 50, unit: г, note: "2%, ≈3 ст.л., опційно" }
 photo: img/hustyi-tomatnyi-sup-z-frykadelkamy.jpg
-nutrition_per_serving: { kcal: 570, protein: 51.3, fat: 23.6, carbs: 42.2 }
-nutrition_per_100g: { kcal: 68, protein: 6.2, fat: 2.8, carbs: 5.1 }
+nutrition_per_serving: { kcal: 558, protein: 51.7, fat: 22.1, carbs: 42.2 }
+nutrition_per_100g: { kcal: 67, protein: 6.2, fat: 2.7, carbs: 5.1 }
 cooked_g_est: 832
 nutrition_status: повний
+author_nutrition: { kcal: 435, protein: 46, fat: 12, carbs: 32, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Котлетки та фрикадельки.
 - Квашений огірок (1 шт, ≈50 г) поруч працює як «кислий акомпанемент»: освіжає смак томату й не додає зайвих калорій.
-- За даними автора: 435 ккал на порцію, Б/Ж/В 46/12/32 г.
-## Мої нотатки

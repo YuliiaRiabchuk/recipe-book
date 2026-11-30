@@ -19,10 +19,12 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/sendvichi-z-indychkoiu-krem-syrom-i-rukoloiu.jpg
-nutrition_per_serving: { kcal: 575, protein: 41.6, fat: 30.1, carbs: 34.5 }
-nutrition_per_100g: { kcal: 225, protein: 16.3, fat: 11.8, carbs: 13.5 }
-cooked_g_est: 255
+nutrition_per_serving: { kcal: 620, protein: 51.0, fat: 30.7, carbs: 34.5 }
+nutrition_per_100g: { kcal: 218, protein: 17.9, fat: 10.8, carbs: 12.1 }
+cooked_g_est: 285
 nutrition_status: повний
+author_nutrition: { kcal: 559, protein: 44, fat: 27, carbs: 41, per: порція }
+nutrition_notes: ["філе індички: вага готового продукту, пораховано як 160 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +38,3 @@ added: 2026-11-15
 - Розділ книги: Сендвічі й бутерброди.
 - P.S.: клади руколу під індичку або притискай м'ясом, так вона не розсипається.
 - Варіація: замість руколи можна взяти листя салату.
-- За даними автора: 559 ккал на порцію, Б/Ж/В 44/27/41 г.
-## Мої нотатки

@@ -19,8 +19,8 @@ ingredients:
   - { name: кешʼю, qty: 50, unit: г, note: "" }
   - { name: молочний шоколад, qty: 50, unit: г, note: "" }
 photo: img/zavarna-syrna-paska-z-shokoladom-i-keshiu.jpg
-nutrition_per_serving: { kcal: 2473, protein: 90.8, fat: 167.1, carbs: 161.0 }
-nutrition_per_100g: { kcal: 239, protein: 8.8, fat: 16.1, carbs: 15.6 }
+nutrition_per_serving: { kcal: 2682, protein: 90.5, fat: 191.7, carbs: 159.6 }
+nutrition_per_100g: { kcal: 259, protein: 8.7, fat: 18.5, carbs: 15.4 }
 cooked_g_est: 1035
 nutrition_status: повний
 status: спробувати
@@ -40,4 +40,3 @@ added: 2026-10-16
 ## Поради
 - Вихід близько 950 г. Форма 12 см по дну і 12 см у висоту.
 - Нестійку форму зафіксуй гумками або харчовою плівкою.
-## Мої нотатки

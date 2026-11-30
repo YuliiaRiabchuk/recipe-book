@@ -19,10 +19,12 @@ ingredients:
   - { name: лист норі, qty: 0.5, unit: шт, note: "" }
   - { name: імбир, qty: 0.3, unit: г, note: "сушений" }
 photo: img/rysovi-krispy-z-nori-ta-kunzhutom.jpg
-nutrition_per_serving: { kcal: 624, protein: 11.9, fat: 7.1, carbs: 125.0 }
-nutrition_per_100g: { kcal: 147, protein: 2.8, fat: 1.7, carbs: 29.4 }
-cooked_g_est: 425
+nutrition_per_serving: { kcal: 300, protein: 5.9, fat: 6.5, carbs: 53.6 }
+nutrition_per_100g: { kcal: 435, protein: 8.6, fat: 9.5, carbs: 77.6 }
+cooked_g_est: 69
 nutrition_status: повний
+author_nutrition: { kcal: 307, protein: 7, fat: 7, carbs: 54, per: порція }
+nutrition_notes: ["круглозернистий рис: вага готового продукту, пораховано як 50 г сухого", "хрумка випічка: вага готового — суха речовина інгредієнтів"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,5 +36,3 @@ added: 2026-11-15
 4. Запікай 15–18 хв за 200°C до сухих золотистих країв, повністю охолодь для хрусткості.
 ## Поради
 - Розділ книги: Хрусткі снеки.
-- За даними автора: 307 ккал на порцію, Б/Ж/В 7/7/54 г.
-## Мої нотатки

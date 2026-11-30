@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 583, protein: 39.7, fat: 18.9, carbs: 63.5 }
 nutrition_per_100g: { kcal: 265, protein: 18.0, fat: 8.6, carbs: 28.9 }
 cooked_g_est: 220
 nutrition_status: повний
+author_nutrition: { kcal: 582, protein: 35.9, fat: 22, carbs: 62.5, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,5 +40,3 @@ added: 2026-11-15
 5. Випікай 22–25 хв при 180 °C до золотистої скоринки.
 ## Поради
 - Розділ книги: Тарти.
-- За даними автора: 582 ккал на порцію, Б/Ж/В 35.9/22/62.5 г.
-## Мої нотатки

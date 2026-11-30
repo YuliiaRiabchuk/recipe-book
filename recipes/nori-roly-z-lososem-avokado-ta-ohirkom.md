@@ -21,10 +21,11 @@ ingredients:
   - { name: зелена цибуля, qty: 5, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/nori-roly-z-lososem-avokado-ta-ohirkom.jpg
-nutrition_per_serving: { kcal: 393, protein: 28.7, fat: 25.4, carbs: 14.9 }
-nutrition_per_100g: { kcal: 125, protein: 9.1, fat: 8.1, carbs: 4.7 }
+nutrition_per_serving: { kcal: 390, protein: 26.7, fat: 26.9, carbs: 13.0 }
+nutrition_per_100g: { kcal: 124, protein: 8.5, fat: 8.5, carbs: 4.1 }
 cooked_g_est: 315
 nutrition_status: повний
+author_nutrition: { kcal: 360, protein: 26, fat: 24, carbs: 14, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,6 +35,3 @@ added: 2026-11-15
 2. Поклади лист норі шорстким боком догори, залиш вільними 2 см біля дальнього краю. Розподіли половину вершкового сиру, виклади лосось, авокадо, огірок і зелену цибулю.
 3. Щільно скрути рол, злегка змочи вільний край водою й закріпи. Те саме зроби з другим листом.
 4. Залиш на 2–3 хв, потім наріж кожен рол на 4–5 частин гострим вологим ножем. Посип кунжутом.
-## Поради
-- За даними автора: 360 ккал на порцію, Б/Ж/В 26/24/14 г.
-## Мої нотатки

@@ -20,9 +20,10 @@ ingredients:
   - { name: сіль, qty: 1, unit: дрібка, note: "" }
 photo: img/teplyi-syrnyi-snidanok-z-harbuzom-i-iahodamy.jpg
 nutrition_per_serving: { kcal: 426, protein: 37.6, fat: 18.7, carbs: 29.2 }
-nutrition_per_100g: { kcal: 83, protein: 7.3, fat: 3.6, carbs: 5.7 }
-cooked_g_est: 512
+nutrition_per_100g: { kcal: 80, protein: 7.0, fat: 3.5, carbs: 5.5 }
+cooked_g_est: 535
 nutrition_status: повний
+author_nutrition: { kcal: 486, protein: 53, fat: 21, carbs: 24, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 5. Подавай теплим: виклади в боул, зверху додай ягоди й посип мигдалем.
 ## Поради
 - Варіація: замість мигдалю волоські горіхи.
-- За даними автора: 486 ккал на порцію, Б/Ж/В 53/21/24 г.
-## Мої нотатки

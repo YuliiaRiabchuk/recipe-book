@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 483, protein: 34.1, fat: 27.0, carbs: 29.6 }
 nutrition_per_100g: { kcal: 72, protein: 5.1, fat: 4.0, carbs: 4.4 }
 cooked_g_est: 671
 nutrition_status: повний
+author_nutrition: { kcal: 532, protein: 34, fat: 34, carbs: 27, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 6. Соус: 30 г йогурту, лимонний сік, часник і зелень. Подавай мафіни з соусом.
 ## Поради
 - Розділ книги: Вегетаріанські білкові.
-- За даними автора: 532 ккал на порцію, Б/Ж/В 34/34/27 г.
-## Мої нотатки

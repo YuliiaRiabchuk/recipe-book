@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 501, protein: 11.8, fat: 27.7, carbs: 59.1 }
 nutrition_per_100g: { kcal: 177, protein: 4.2, fat: 9.8, carbs: 21.0 }
 cooked_g_est: 282
 nutrition_status: повний
+author_nutrition: { kcal: 513, protein: 12, fat: 28, carbs: 57, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,5 +40,3 @@ added: 2026-11-15
 4. Подавай мухаммару з цільнозерновими крекерами.
 ## Поради
 - Розділ книги: Овочеві перекуси, дипи та намазки.
-- За даними автора: 513 ккал на порцію, Б/Ж/В 12/28/57 г.
-## Мої нотатки

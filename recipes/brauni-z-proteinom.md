@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 87, protein: 5.4, fat: 3.1, carbs: 10.3 }
 nutrition_per_100g: { kcal: 312, protein: 19.6, fat: 11.0, carbs: 37.1 }
 cooked_g_est: 250
 nutrition_status: повний
+author_nutrition: { kcal: 127, protein: 8.3, fat: 5.4, carbs: 9, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 5. Випікай 20 хв при 180 °C до матової поверхні. Охолоди 10 хв, вийми й наріж на 9 шматків.
 ## Поради
 - Розділ книги: Пироги солодкі.
-- За даними автора: 127 ккал на порцію, Б/Ж/В 8.3/5.4/9 г.
-## Мої нотатки

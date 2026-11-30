@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Книга рецептів</title>
+<meta name="theme-color" content="#f7f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1916" media="(prefers-color-scheme: dark)">
+<style>
+<!-- BUILD:STYLE -->
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="row">
+      <h1>Книга рецептів</h1>
+      <button class="icon-btn" id="menuBtn" title="Меню на тиждень" aria-label="Меню на тиждень">📅 <span class="lbl">Меню</span></button>
+      <button class="icon-btn" id="cartBtn" title="Кошик і список покупок" aria-label="Кошик">🛒 <span class="lbl">Кошик</span> <span class="cart-n" id="cartN" hidden></span></button>
+      <button class="icon-btn" id="fridgeBtn" aria-pressed="false" title="Що є в холодильнику" aria-label="Що є в холодильнику">🧊 <span class="lbl">Холодильник</span></button>
+      <button class="icon-btn" id="filterBtn" aria-pressed="false" aria-expanded="false" aria-controls="filters" title="Фільтри" aria-label="Фільтри">⚙︎ <span class="cart-n" id="filterN" hidden></span></button>
+      <button class="icon-btn" id="themeBtn" title="Тема" aria-label="Змінити тему">◐</button>
+    </div>
+    <div class="search">
+      <input id="q" type="search" placeholder="Пошук за назвою або інгредієнтом" autocomplete="off">
+      <p class="hint" id="hint" hidden>Введи інгредієнти через кому: яйця, сир, борошно</p>
+    </div>
+    <div class="filters" id="filters">
+      <select id="fCategory" aria-label="Категорія"></select>
+      <select id="fStatus" aria-label="Статус"></select>
+      <select id="fTime" aria-label="Час, разом">
+        <option value="">Час: будь-який</option>
+        <option value="15">до 15 хв</option>
+        <option value="30">до 30 хв</option>
+        <option value="60">до 1 год</option>
+        <option value="120">до 2 год</option>
+      </select>
+      <span class="kcal"><input id="fKmin" type="number" inputmode="numeric" placeholder="ккал від" aria-label="Ккал на порцію, від" min="0"><input id="fKmax" type="number" inputmode="numeric" placeholder="до" aria-label="Ккал на порцію, до" min="0"></span>
+      <div class="tagbox" id="fTags" role="group" aria-label="Теги"></div>
+      <button class="reset" id="resetBtn" type="button" hidden>Скинути фільтри</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="side-nav" id="sideNav" aria-label="Розділи книги"></nav>
+  <p class="count" id="count"></p>
+  <div id="grid"></div>
+</main>
+
+<nav class="tabbar" aria-label="Розділи">
+  <a class="tab" href="#" data-tab=""><span class="ico" aria-hidden="true">📖</span>Рецепти</a>
+  <a class="tab" href="#menu" data-tab="menu"><span class="ico" aria-hidden="true">📅</span>Меню</a>
+  <a class="tab" href="#cart" data-tab="cart"><span class="ico" aria-hidden="true">🛒</span>Кошик <span class="cart-n" id="cartN2" hidden></span></a>
+</nav>
+
+<button type="button" class="nav-fab" id="navFab" aria-label="Навігація по розділах" aria-expanded="false" aria-controls="navOv" title="Розділи">☰</button>
+<div class="nav-ov" id="navOv" hidden><div class="nav-panel" role="dialog" aria-label="Навігація по розділах" id="navPanel"></div></div>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true"></div>
+<div class="cook" id="cook" role="dialog" aria-modal="true"></div>
+
+<!-- BUILD:DATA -->
+
+<script>
+<!-- BUILD:SCRIPT -->
+</script>
+</body>
+</html>

@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 259, protein: 15.6, fat: 7.8, carbs: 32.0 }
 nutrition_per_100g: { kcal: 151, protein: 9.2, fat: 4.6, carbs: 18.7 }
 cooked_g_est: 171
 nutrition_status: повний
+author_nutrition: { kcal: 221, protein: 11.6, fat: 7.7, carbs: 27.3, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 5. Готуй 3–4 хв при 600 Вт, перевір шпажкою.
 ## Поради
 - Розділ книги: Десерти у мікрохвильовці.
-- За даними автора: 221 ккал на порцію, Б/Ж/В 11.6/7.7/27.3 г.
-## Мої нотатки

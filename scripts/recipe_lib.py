@@ -1,4 +1,5 @@
 """Спільне для скриптів: шляхи, читання рецептів, константи схеми."""
+import json
 import os
 import re
 import sys
@@ -6,31 +7,28 @@ from pathlib import Path
 
 import yaml
 
-ROOT = Path(__file__).resolve().parent.parent
+# Корінь книги: за замовчуванням тека репозиторію; змінна RECIPE_BOOK_ROOT спрямовує всі скрипти
+# на іншу теку з тією самою структурою (recipes/, guides/, data/, site/, sources/, .env) — так працюють тести.
+ROOT = Path(os.environ.get("RECIPE_BOOK_ROOT") or Path(__file__).resolve().parent.parent).resolve()
 RECIPES_DIR = ROOT / "recipes"
 GUIDES_DIR = ROOT / "guides"
+NOTES_DIR = ROOT / "notes"  # нотатки користувачки: notes/<id рецепта>.md, їх пише сторінка через GitHub API
 DATA_DIR = ROOT / "data"
 SOURCES_DIR = ROOT / "sources"
 SITE_FILE = ROOT / "site" / "index.html"
 
-CATEGORIES = ["сніданки", "супи", "салати", "закуски", "основні", "соуси", "випічка", "десерти", "напої", "заготовки", "основи"]
-# Підрозділи: для цих категорій поле subcategory обовʼязкове, порядок = порядок на сторінці
-SUBCATEGORIES = {
-    "сніданки": ["вівсянка й каші", "сирники й запіканки", "млинці, панкейки й вафлі", "йогурт, боули й гранола", "пудинги й чіа", "солодкі тости й фрукти", "омлети й фрітати", "яєчні сніданки", "тости й сендвічі з яйцем", "тости й сендвічі з рибою", "тости й сендвічі з мʼясом", "овочеві й сирні тости", "лаваш, роли й тортильї", "боули й крупи", "сніданкові тарілки"],
-    "основи": ["тісто", "креми й топінги"],
-    "закуски": ["мариновані", "мʼясні й рибні", "хумуси й намазки", "бутерброди й канапки", "хрумкі снеки"],
-    "салати": ["легкі овочеві й сирні", "з птицею", "з рибою й морепродуктами", "теплі салати", "боули й салатні човники", "класичні й шарові"],
-    "супи": ["білкові супи", "крем-супи", "супи й рагу"],
-    "основні": ["курка та індичка", "яловичина, телятина й свинина", "риба та морепродукти", "котлети й фрикадельки", "wok і азійська локшина", "паста й локшина з білком", "крупа + білок", "бобові та зернові", "вегетаріанські білкові", "овочеві запіканки з білком", "ситні запечені обіди", "середземноморські та «кафешні»", "салати-боули", "млинці, роли й бургери", "ситні перекуси"],
-    "десерти": ["чизкейки", "пана-кота, пудинги, муси", "десерти в чашці", "протеїнові десерти", "батончики й цукерки", "морозиво", "кекси й печиво", "швидкі перекуси"],
-    "випічка": ["закваска", "хліб", "булочки й бейгли", "піца й фокача", "пироги, кекси, крекери", "кіші й тарти", "фітнес-випічка", "великодні паски"],
-}
-SOURCE_TYPES =["book", "pdf", "video", "link", "telegram", "own"]
-STATUSES = ["спробувати", "приготовано", "улюблене", "не-сподобалось"]
-NUTRITION_STATUSES = ["повний", "частковий", "немає"]
-UNITS = ["г", "кг", "мл", "л", "шт", "ч.л.", "ст.л.", "склянка", "зубчик", "пучок", "дрібка"]
-NUTRIENT_KEYS = ["kcal", "protein", "fat", "carbs"]
+# Схема книги — один файл для скриптів і сторінки: build.py вставляє його в site/index.html поруч із рецептами.
+SCHEMA = json.loads((Path(__file__).resolve().parent / "schema.json").read_text(encoding="utf-8"))
+CATEGORIES = SCHEMA["categories"]
+SUBCATEGORIES = SCHEMA["subcategories"]  # для цих категорій поле subcategory обовʼязкове, порядок = порядок на сторінці
+SOURCE_TYPES = SCHEMA["source_types"]
+STATUSES = SCHEMA["statuses"]
+NUTRITION_STATUSES = SCHEMA["nutrition_statuses"]
+UNITS = SCHEMA["units"]
+NUTRIENT_KEYS = SCHEMA["nutrient_keys"]
 
+# libyaml у десять разів швидший за чистий Python; результат той самий
+YAML_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 FRONTMATTER_RE = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n?(.*)\Z", re.S)
 
 
@@ -66,7 +64,7 @@ def read_recipe(path):
     if not parts:
         raise ValueError("немає YAML frontmatter між рядками '---'")
     try:
-        meta = yaml.safe_load(parts[0])
+        meta = yaml.load(parts[0], Loader=YAML_LOADER)
     except yaml.YAMLError as e:
         raise ValueError(f"помилка YAML: {e}") from None
     if not isinstance(meta, dict):
@@ -136,6 +134,10 @@ def parse_steps(text):
             if cur is not None:
                 steps.append(cur.strip())
             cur = m.group(1)
+        elif cur is not None and re.match(r"^\s*(#|>)", line):
+            # заголовок наступного етапу або його рядок «коли»: крок закінчився
+            steps.append(cur.strip())
+            cur = None
         elif cur is not None and line.strip():
             cur += " " + line.strip()
     if cur is not None:

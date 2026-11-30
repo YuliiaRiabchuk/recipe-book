@@ -19,10 +19,11 @@ ingredients:
   - { name: сіль, qty: 0.25, unit: ч.л., note: "або за смаком" }
   - { name: чорний мелений перець, qty: 0.12, unit: ч.л., note: "⅛–¼ ч.л. або за смаком" }
 photo: img/omlet-z-shynkoiu-ta-syrom.jpg
-nutrition_per_serving: { kcal: 564, protein: 43.4, fat: 39.0, carbs: 7.9 }
-nutrition_per_100g: { kcal: 187, protein: 14.4, fat: 13.0, carbs: 2.6 }
+nutrition_per_serving: { kcal: 594, protein: 44.0, fat: 42.9, carbs: 6.2 }
+nutrition_per_100g: { kcal: 197, protein: 14.6, fat: 14.2, carbs: 2.1 }
 cooked_g_est: 301
 nutrition_status: повний
+author_nutrition: { kcal: 604, protein: 46, fat: 44, carbs: 5, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 6. Зніми з вогню та подавай одразу.
 ## Поради
 - Розділ книги: Сніданки з яєць.
-- За даними автора: 604 ккал на порцію, Б/Ж/В 46/44/5 г.
-## Мої нотатки

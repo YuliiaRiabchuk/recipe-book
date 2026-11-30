@@ -20,10 +20,11 @@ ingredients:
   - { name: сушений часник, qty: 0.25, unit: ч.л., note: "або сушена цибуля, за бажанням" }
   - { name: зелень, qty: 10, unit: г, note: "10–15 г, кріп, петрушка, зелена цибуля, за бажанням" }
 photo: img/lavash-z-iaitsem-syrom-i-zelenniu.jpg
-nutrition_per_serving: { kcal: 394, protein: 21.6, fat: 17.5, carbs: 36.6 }
-nutrition_per_100g: { kcal: 239, protein: 13.1, fat: 10.6, carbs: 22.2 }
+nutrition_per_serving: { kcal: 418, protein: 22.1, fat: 20.6, carbs: 35.3 }
+nutrition_per_100g: { kcal: 254, protein: 13.4, fat: 12.5, carbs: 21.4 }
 cooked_g_est: 165
 nutrition_status: повний
+author_nutrition: { kcal: 422, protein: 23, fat: 24, carbs: 30, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +39,3 @@ added: 2026-11-15
 7. Подавай одразу теплим.
 ## Поради
 - Розділ книги: Street-style сніданки.
-- За даними автора: 422 ккал на порцію, Б/Ж/В 23/24/30 г.
-## Мої нотатки

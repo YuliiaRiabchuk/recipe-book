@@ -27,9 +27,10 @@ ingredients:
   - { name: часник сушений, qty: null, unit: "", note: "для посипання" }
 photo: img/beigl-everything.jpg
 nutrition_per_serving: { kcal: 225, protein: 8.4, fat: 4.4, carbs: 43.2 }
-nutrition_per_100g: { kcal: 232, protein: 8.7, fat: 4.6, carbs: 44.6 }
-cooked_g_est: 97
+nutrition_per_100g: { kcal: 230, protein: 8.6, fat: 4.5, carbs: 44.1 }
+cooked_g_est: 98
 nutrition_status: повний
+author_nutrition: { kcal: 253, protein: 7.9, fat: 4.3, carbs: 46.3, per: 100г }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,5 +45,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Бейґли.
 - Порція 100 г: 253 ккал. Приготування 1 год 12 хв, випікання 19 хв.
-- За даними автора: 253 ккал на 100 г, Б/Ж/В 7.9/4.3/46.3 г.
-## Мої нотатки

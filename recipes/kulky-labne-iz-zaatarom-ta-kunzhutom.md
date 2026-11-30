@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 454, protein: 15.6, fat: 35.0, carbs: 23.3 }
 nutrition_per_100g: { kcal: 125, protein: 4.3, fat: 9.7, carbs: 6.4 }
 cooked_g_est: 362
 nutrition_status: повний
+author_nutrition: { kcal: 321, protein: 10, fat: 27, carbs: 16, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 3. Збризни олією й подавай з нарізаним огірком і томатами чері.
 ## Поради
 - Розділ книги: Перекуси з яєць, сиру та йогурту.
-- За даними автора: 321 ккал на порцію, Б/Ж/В 10/27/16 г.
-## Мої нотатки

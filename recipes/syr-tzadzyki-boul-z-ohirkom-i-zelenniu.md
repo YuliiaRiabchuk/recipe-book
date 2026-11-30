@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 339, protein: 29.4, fat: 17.0, carbs: 19.0 }
 nutrition_per_100g: { kcal: 68, protein: 5.9, fat: 3.4, carbs: 3.8 }
 cooked_g_est: 498
 nutrition_status: повний
+author_nutrition: { kcal: 389, protein: 41, fat: 18, carbs: null, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +39,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Яєчні та сирні вечері.
 - P.S. Якщо потрібно більш салатно, додай 150 г помідора кубиком і акуратно перемішай.
-- За даними автора: 389 ккал на порцію, Б/Ж/В 41/18/— г.
-## Мої нотатки

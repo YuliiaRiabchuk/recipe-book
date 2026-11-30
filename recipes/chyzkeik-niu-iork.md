@@ -31,8 +31,8 @@ form_cm: 18
 videos:
   - { title: "Урок 23, перше відео. Основа з готового печива", file: "sources/telegram/chizkeik-intensyv/video_files/IMG_1136.MP4", url: "https://drive.google.com/file/d/1IS2XiOtRpPUPw7WNxov7awhmdD3Bb7y4/view" }
   - { title: "Урок 23, друге відео. Печиво для основи самостійно", file: "sources/telegram/chizkeik-intensyv/video_files/IMG_1137.MP4", url: "https://drive.google.com/file/d/1JaWOqME4Iu8u2H_tiP1AKFbR4pdQ14AW/view" }
-nutrition_per_serving: { kcal: 397, protein: 6.6, fat: 26.8, carbs: 33.4 }
-nutrition_per_100g: { kcal: 476, protein: 7.9, fat: 32.1, carbs: 40.1 }
+nutrition_per_serving: { kcal: 418, protein: 6.6, fat: 29.2, carbs: 33.2 }
+nutrition_per_100g: { kcal: 501, protein: 7.9, fat: 35.1, carbs: 39.9 }
 nutrition_status: повний
 status: спробувати
 rating: null
@@ -64,4 +64,3 @@ added: 2026-10-16
 - Рідка маса: 9 г просіяного кукурудзяного крохмалю.
 - Основа без мигдального борошна (за техкартою): борошно 200 г, масло 100 г кімнатної температури, цукрова пудра 65 г, яйце 30 г. Перетри масло з просіяними борошном і пудрою, вмішай яйце, розклади шматочками й заморозь щонайменше на 20 хвилин. Печи близько 15 хвилин при 160–170 °C, перемели і сформуй так само, з 20–30 г мʼякого масла.
 - Основа з готового печива: 350 г подрібненого пісочного печива і 120 г мʼякого або розтопленого масла. Змішай і сформуй так само. Відео — урок 23, перше відео; домашнє печиво — друге відео.
-## Мої нотатки

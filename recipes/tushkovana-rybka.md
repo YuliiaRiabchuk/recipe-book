@@ -27,6 +27,7 @@ photo: img/tushkovana-rybka.jpg
 nutrition_per_serving: { kcal: 1299, protein: 136.7, fat: 70.3, carbs: 23.5 }
 nutrition_per_100g: { kcal: 162, protein: 17.1, fat: 8.8, carbs: 2.9 }
 nutrition_status: повний
+author_nutrition: { kcal: 135, protein: 17, fat: 6, carbs: 3, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -41,5 +42,4 @@ added: 2026-10-16
 7. Подавай гарячою, посипавши зеленню.
 ## Поради
 - На гарнір підійде картопляне пюре.
-- За даними автора: 135 ккал на 100 г, Б/Ж/В 17/6/3 г. Вага готової страви 800 г.
-## Мої нотатки
+- Вага готової страви 800 г.

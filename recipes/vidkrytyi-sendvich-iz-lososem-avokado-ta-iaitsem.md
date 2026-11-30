@@ -20,9 +20,10 @@ ingredients:
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/vidkrytyi-sendvich-iz-lososem-avokado-ta-iaitsem.jpg
 nutrition_per_serving: { kcal: 656, protein: 43.3, fat: 37.1, carbs: 37.8 }
-nutrition_per_100g: { kcal: 195, protein: 12.9, fat: 11.0, carbs: 11.2 }
-cooked_g_est: 337
+nutrition_per_100g: { kcal: 185, protein: 12.2, fat: 10.5, carbs: 10.6 }
+cooked_g_est: 355
 nutrition_status: повний
+author_nutrition: { kcal: 668, protein: 39, fat: 37, carbs: 45, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Сендвічі й бутерброди.
 - Варіація: замість лосося можна взяти тунець у власному соку (злити рідину).
-- За даними автора: 668 ккал на порцію, Б/Ж/В 39/37/45 г.
-## Мої нотатки

@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 501, protein: 23.9, fat: 23.6, carbs: 53.1 }
 nutrition_per_100g: { kcal: 94, protein: 4.5, fat: 4.4, carbs: 9.9 }
 cooked_g_est: 536
 nutrition_status: повний
+author_nutrition: { kcal: 530, protein: 22, fat: 27, carbs: 52, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 - Розділ книги: Здорові сніданкові тарілки.
 - Лимонний сік додавай перед подачею, щоб рукола й овочі лишалися свіжими.
 - Варіація: замість хумусу — гуакамоле.
-- За даними автора: 530 ккал на порцію, Б/Ж/В 22/27/52 г.
-## Мої нотатки

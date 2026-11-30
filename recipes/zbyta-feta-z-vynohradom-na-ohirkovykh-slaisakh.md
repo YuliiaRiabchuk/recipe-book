@@ -21,10 +21,11 @@ ingredients:
   - { name: лимонна цедра, qty: 0.5, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/zbyta-feta-z-vynohradom-na-ohirkovykh-slaisakh.jpg
-nutrition_per_serving: { kcal: 388, protein: 16.6, fat: 21.7, carbs: 35.6 }
-nutrition_per_100g: { kcal: 95, protein: 4.1, fat: 5.3, carbs: 8.7 }
+nutrition_per_serving: { kcal: 377, protein: 17.1, fat: 20.4, carbs: 35.6 }
+nutrition_per_100g: { kcal: 92, protein: 4.2, fat: 5.0, carbs: 8.7 }
 cooked_g_est: 408
 nutrition_status: повний
+author_nutrition: { kcal: 366, protein: 17, fat: 23, carbs: 35, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 3. Наріж огірок слайсами близько 1 см. На кожен виклади збиту фету й запечений виноград.
 ## Поради
 - Розділ книги: Перекуси з яєць, сиру та йогурту.
-- За даними автора: 366 ккал на порцію, Б/Ж/В 17/23/35 г.
-## Мої нотатки

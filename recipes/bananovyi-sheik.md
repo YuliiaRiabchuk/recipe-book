@@ -19,6 +19,7 @@ nutrition_per_serving: { kcal: 239, protein: 5.9, fat: 10.9, carbs: 34.3 }
 nutrition_per_100g: { kcal: 83, protein: 2.0, fat: 3.8, carbs: 11.9 }
 cooked_g_est: 288
 nutrition_status: повний
+author_nutrition: { kcal: 293, protein: 7, fat: 13, carbs: 42, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -29,5 +30,3 @@ added: 2026-11-15
 3. Перед вживанням дай 5–10 хв постояти в холодильнику.
 ## Поради
 - Розділ книги: Смузі.
-- За даними автора: 293 ккал на порцію, Б/Ж/В 7/13/42 г.
-## Мої нотатки

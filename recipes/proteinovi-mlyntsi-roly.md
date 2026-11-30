@@ -20,6 +20,7 @@ nutrition_per_serving: { kcal: 221, protein: 23.2, fat: 5.6, carbs: 21.3 }
 nutrition_per_100g: { kcal: 137, protein: 14.3, fat: 3.5, carbs: 13.1 }
 cooked_g_est: 162
 nutrition_status: повний
+author_nutrition: { kcal: 221, protein: 23, fat: 6, carbs: 20, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -31,5 +32,3 @@ added: 2026-11-15
 4. Наріж навскіс і подавай теплими.
 ## Поради
 - Розділ книги: Теплі.
-- За даними автора: 221 ккал на порцію, Б/Ж/В 23/6/20 г.
-## Мої нотатки

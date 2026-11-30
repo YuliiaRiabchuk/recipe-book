@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 353, protein: 8.9, fat: 16.0, carbs: 47.8 }
 nutrition_per_100g: { kcal: 245, protein: 6.2, fat: 11.1, carbs: 33.2 }
 cooked_g_est: 144
 nutrition_status: повний
+author_nutrition: { kcal: 360, protein: 10, fat: 16, carbs: 46, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 3. Посип какао-крупкою, корицею та дрібкою морської солі.
 ## Поради
 - Розділ книги: Крекери, хлібці та хрусткі основи.
-- За даними автора: 360 ккал на порцію, Б/Ж/В 10/16/46 г.
-## Мої нотатки

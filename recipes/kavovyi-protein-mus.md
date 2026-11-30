@@ -17,10 +17,11 @@ ingredients:
   - { name: какао-порошок, qty: 3, unit: г, note: "" }
   - { name: кокосові вершки, qty: 20, unit: г, note: "24%, для подачі" }
 photo: img/kavovyi-protein-mus.jpg
-nutrition_per_serving: { kcal: 283, protein: 39.3, fat: 8.3, carbs: 14.9 }
-nutrition_per_100g: { kcal: 121, protein: 16.9, fat: 3.6, carbs: 6.4 }
+nutrition_per_serving: { kcal: 319, protein: 40.4, fat: 13.9, carbs: 10.3 }
+nutrition_per_100g: { kcal: 137, protein: 17.3, fat: 6.0, carbs: 4.4 }
 cooked_g_est: 233
 nutrition_status: повний
+author_nutrition: { kcal: 329, protein: 43, fat: 14, carbs: 10, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 4. Охолоди 10 хв перед подачею.
 ## Поради
 - Розділ книги: Муси і креми в склянках.
-- За даними автора: 329 ккал на порцію, Б/Ж/В 43/14/10 г.
-## Мої нотатки

@@ -17,12 +17,14 @@ ingredients:
   - { name: огірок, qty: 150, unit: г, note: "" }
   - { name: соєвий соус, qty: 8, unit: г, note: "" }
   - { name: кунжут, qty: 5, unit: г, note: "" }
-  - { name: норі, qty: null, unit: "", note: "1 лист (3 г)" }
+  - { name: норі, qty: 1, unit: шт, note: "1 лист (3 г)" }
 photo: img/iaponskyi-rysovyi-boul-z-iaitsem-light-don.jpg
-nutrition_per_serving: { kcal: 770, protein: 20.7, fat: 17.2, carbs: 132.4 }
-nutrition_per_100g: { kcal: 111, protein: 3.0, fat: 2.5, carbs: 19.1 }
-cooked_g_est: 693
+nutrition_per_serving: { kcal: 419, protein: 14.0, fat: 16.6, carbs: 55.5 }
+nutrition_per_100g: { kcal: 98, protein: 3.3, fat: 3.9, carbs: 13.0 }
+cooked_g_est: 426
 nutrition_status: повний
+author_nutrition: { kcal: 443, protein: 15, fat: 18, carbs: 55, per: порція }
+nutrition_notes: ["рис: вага готового продукту, пораховано як 54 г сухого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +40,3 @@ added: 2026-11-15
 8. Норі наріж ножицями тонкими смужками й додай зверху.
 ## Поради
 - Розділ книги: Сніданки країн світу.
-- За даними автора: 443 ккал на порцію, Б/Ж/В 15/18/55 г.
-## Мої нотатки

@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 614, protein: 53.6, fat: 20.1, carbs: 56.5 }
 nutrition_per_100g: { kcal: 97, protein: 8.5, fat: 3.2, carbs: 8.9 }
 cooked_g_est: 632
 nutrition_status: повний
+author_nutrition: { kcal: 612, protein: 50, fat: 18, carbs: 67, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,5 +44,3 @@ added: 2026-11-15
 - Розділ книги: Street-style сніданки.
 - P.S.: клади начинку ближче до краю й не перевантажуй, рол легше згортається і не розкривається.
 - Варіація: замість курки можна взяти індичку.
-- За даними автора: 612 ккал на порцію, Б/Ж/В 50/18/67 г.
-## Мої нотатки

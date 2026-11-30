@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 84, protein: 5.6, fat: 2.5, carbs: 10.4 }
 nutrition_per_100g: { kcal: 230, protein: 15.4, fat: 6.8, carbs: 28.5 }
 cooked_g_est: 364
 nutrition_status: повний
+author_nutrition: { kcal: 109, protein: 7.3, fat: 5, carbs: 7.6, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,5 +41,3 @@ added: 2026-11-15
 8. Випікай 10–12 хв при 175 °C до пружності й легкого золотистого кольору.
 ## Поради
 - Розділ книги: Десерти з протеїном.
-- За даними автора: 109 ккал на порцію, Б/Ж/В 7.3/5/7.6 г.
-## Мої нотатки

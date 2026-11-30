@@ -22,6 +22,7 @@ nutrition_per_serving: { kcal: 113, protein: 6.8, fat: 7.4, carbs: 8.7 }
 nutrition_per_100g: { kcal: 84, protein: 5.0, fat: 5.5, carbs: 6.5 }
 cooked_g_est: 134
 nutrition_status: повний
+author_nutrition: { kcal: 133, protein: 9, fat: 7, carbs: 14, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,5 +34,3 @@ added: 2026-11-15
 4. Повністю охолодь на деку: так чипси стають хрусткішими.
 ## Поради
 - Розділ книги: Хрусткі снеки.
-- За даними автора: 133 ккал на порцію, Б/Ж/В 9/7/14 г.
-## Мої нотатки

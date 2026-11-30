@@ -25,9 +25,10 @@ ingredients:
   - { name: базилік, qty: 8, unit: г, note: "або петрушка" }
 photo: img/kurka-v-tomatakh-z-baklazhanom.jpg
 nutrition_per_serving: { kcal: 438, protein: 44.2, fat: 15.6, carbs: 33.2 }
-nutrition_per_100g: { kcal: 67, protein: 6.8, fat: 2.4, carbs: 5.1 }
-cooked_g_est: 654
+nutrition_per_100g: { kcal: 63, protein: 6.4, fat: 2.3, carbs: 4.8 }
+cooked_g_est: 692
 nutrition_status: повний
+author_nutrition: { kcal: 449, protein: 46, fat: 14, carbs: 35, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,5 +45,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Білкові вечері з птиці.
 - P.S. Баклажан любить гарячу сковороду: на холодній він вбирає багато олії й стає важким.
-- За даними автора: 449 ккал на порцію, Б/Ж/В 46/14/35 г.
-## Мої нотатки

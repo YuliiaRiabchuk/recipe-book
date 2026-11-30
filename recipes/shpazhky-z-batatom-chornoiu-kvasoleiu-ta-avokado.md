@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 461, protein: 13.3, fat: 16.6, carbs: 70.0 }
 nutrition_per_100g: { kcal: 113, protein: 3.3, fat: 4.1, carbs: 17.2 }
 cooked_g_est: 408
 nutrition_status: повний
+author_nutrition: { kcal: 468, protein: 14, fat: 17, carbs: 70, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +38,3 @@ added: 2026-11-15
 4. Посип подрібненою кінзою й подавай теплими або кімнатної температури.
 ## Поради
 - Розділ книги: Перекуси на шпажках.
-- За даними автора: 468 ккал на порцію, Б/Ж/В 14/17/70 г.
-## Мої нотатки

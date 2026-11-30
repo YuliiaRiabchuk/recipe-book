@@ -32,6 +32,7 @@ nutrition_per_serving: { kcal: 540, protein: 56.0, fat: 23.9, carbs: 31.3 }
 nutrition_per_100g: { kcal: 74, protein: 7.7, fat: 3.3, carbs: 4.3 }
 cooked_g_est: 730
 nutrition_status: повний
+author_nutrition: { kcal: 624, protein: 52, fat: 33, carbs: 31, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,5 +44,3 @@ added: 2026-11-15
 4. Подавай гарячим у глибокій тарілці, посипавши свіжою петрушкою.
 ## Поради
 - Розділ книги: Середземноморські та «кафешні».
-- За даними автора: 624 ккал на порцію, Б/Ж/В 52/33/31 г.
-## Мої нотатки

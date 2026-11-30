@@ -30,6 +30,7 @@ photo: img/salat-iaskravi-mrii.jpg
 nutrition_per_serving: { kcal: 224, protein: 11.7, fat: 14.1, carbs: 13.6 }
 nutrition_per_100g: { kcal: 121, protein: 6.3, fat: 7.6, carbs: 7.4 }
 nutrition_status: повний
+author_nutrition: { kcal: 124, protein: 8, fat: 7, carbs: 7, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -46,5 +47,4 @@ added: 2026-10-16
 ## Поради
 - Інгредієнти розраховані на 4 невеликі порції. Можна подати однією великою порцією на тарілці.
 - Майонез — див. розділ Соуси.
-- За даними автора: 124 ккал на 100 г, Б/Ж/В 8/7/7 г. Вага страви 740 г.
-## Мої нотатки
+- Вага страви 740 г.

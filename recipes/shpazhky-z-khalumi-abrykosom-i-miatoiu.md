@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 386, protein: 22.9, fat: 23.7, carbs: 22.9 }
 nutrition_per_100g: { kcal: 139, protein: 8.3, fat: 8.6, carbs: 8.3 }
 cooked_g_est: 277
 nutrition_status: повний
+author_nutrition: { kcal: 383, protein: 21, fat: 25, carbs: 23, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,5 +35,3 @@ added: 2026-11-15
 3. Змішай олію, лимонний сік, мед, дрібно нарізану м'яту та перець. Полий шпажки й подавай на руколі.
 ## Поради
 - Розділ книги: Перекуси з яєць, сиру та йогурту.
-- За даними автора: 383 ккал на порцію, Б/Ж/В 21/25/23 г.
-## Мої нотатки

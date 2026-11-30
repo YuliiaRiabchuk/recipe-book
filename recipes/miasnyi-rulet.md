@@ -21,9 +21,10 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: спеції, qty: null, unit: "", note: "за смаком" }
 photo: img/miasnyi-rulet.jpg
-nutrition_per_serving: { kcal: 770, protein: 115.8, fat: 24.3, carbs: 25.9 }
-nutrition_per_100g: { kcal: 151, protein: 22.7, fat: 4.8, carbs: 5.1 }
+nutrition_per_serving: { kcal: 801, protein: 116.4, fat: 28.1, carbs: 24.2 }
+nutrition_per_100g: { kcal: 157, protein: 22.8, fat: 5.5, carbs: 4.7 }
 nutrition_status: повний
+author_nutrition: { kcal: 178, protein: 19, fat: 10, carbs: 4, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -35,5 +36,4 @@ added: 2026-10-16
 4. Запікай 40 хвилин при 180 °C.
 ## Поради
 - Ситніший варіант, як на фото: тонко наріж 100 г бекону або шинки «Козацька», виклади на рулет і вже потім обгорни. Запікай так само. Тоді, за даними автора, 248 ккал на 100 г, Б/Ж/В 23/16/4 г.
-- За даними автора: 178 ккал на 100 г, Б/Ж/В 19/10/4 г. Вага готової страви 510 г.
-## Мої нотатки
+- Вага готової страви 510 г.

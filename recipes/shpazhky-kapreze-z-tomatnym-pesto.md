@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 434, protein: 25.0, fat: 30.6, carbs: 17.7 }
 nutrition_per_100g: { kcal: 154, protein: 8.9, fat: 10.9, carbs: 6.3 }
 cooked_g_est: 282
 nutrition_status: повний
+author_nutrition: { kcal: 434, protein: 28, fat: 28, carbs: 23, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 3. Подавай шпажки з томатним песто або полий ним безпосередньо перед подаванням.
 ## Поради
 - Розділ книги: Перекуси з яєць, сиру та йогурту.
-- За даними автора: 434 ккал на порцію, Б/Ж/В 28/28/23 г.
-## Мої нотатки

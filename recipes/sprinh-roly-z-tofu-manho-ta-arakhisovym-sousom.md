@@ -11,7 +11,7 @@ tags: [перекус, вегетаріанське, веганське, на-с
 servings: 1
 time: { prep: null, cook: 25 }
 ingredients:
-  - { name: рисовий папір, qty: null, unit: "", note: "4 листи" }
+  - { name: рисовий папір, qty: 4, unit: шт, note: "4 листи" }
   - { name: тофу, qty: 130, unit: г, note: "твердий" }
   - { name: манго, qty: 80, unit: г, note: "" }
   - { name: огірок, qty: 80, unit: г, note: "" }
@@ -28,10 +28,11 @@ ingredients:
   - { name: вода, qty: 15, unit: г, note: "тепла, 15–20 г, для соусу" }
   - { name: імбир, qty: 1, unit: г, note: "для соусу" }
 photo: img/sprinh-roly-z-tofu-manho-ta-arakhisovym-sousom.jpg
-nutrition_per_serving: { kcal: 478, protein: 30.8, fat: 25.3, carbs: 42.6 }
-nutrition_per_100g: { kcal: 101, protein: 6.5, fat: 5.3, carbs: 9.0 }
-cooked_g_est: 474
+nutrition_per_serving: { kcal: 610, protein: 32.9, fat: 25.5, carbs: 71.4 }
+nutrition_per_100g: { kcal: 108, protein: 5.8, fat: 4.5, carbs: 12.7 }
+cooked_g_est: 564
 nutrition_status: повний
+author_nutrition: { kcal: 598, protein: 29, fat: 25, carbs: 72, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,6 +42,3 @@ added: 2026-11-15
 2. Манго, огірок і моркву наріж тонкою соломкою, капусту дрібно нашаткуй.
 3. Рисовий папір занур у теплу воду на 5–8 секунд. Виклади салат, овочі, манго й тофу, підігни боки та щільно скрути.
 4. Для соусу змішай усі інгредієнти, поступово додаючи воду до кремової консистенції.
-## Поради
-- За даними автора: 598 ккал на порцію, Б/Ж/В 29/25/72 г.
-## Мої нотатки

@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 415, protein: 37.5, fat: 23.8, carbs: 15.2 }
 nutrition_per_100g: { kcal: 95, protein: 8.5, fat: 5.4, carbs: 3.5 }
 cooked_g_est: 439
 nutrition_status: повний
+author_nutrition: { kcal: 433, protein: 41, fat: 26, carbs: 17, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +39,3 @@ added: 2026-11-15
 ## Поради
 - Подача: телятина із салатом.
 - P.S. Авокадо можна замінити на 10 г оливкової олії в салаті, якщо хочеш простіше й дешевше.
-- За даними автора: 433 ккал на порцію, Б/Ж/В 41/26/17 г.
-## Мої нотатки

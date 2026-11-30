@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 537, protein: 45.3, fat: 27.6, carbs: 38.4 }
 nutrition_per_100g: { kcal: 81, protein: 6.9, fat: 4.2, carbs: 5.8 }
 cooked_g_est: 660
 nutrition_status: повний
+author_nutrition: { kcal: 543, protein: 36, fat: 30, carbs: 38, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,5 +41,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Вегетаріанські вечері.
 - P.S. Темпе має специфічний смак, а гірчично-йогуртовий соус його округлює й робить дуже приємним.
-- За даними автора: 543 ккал на порцію, Б/Ж/В 36/30/38 г.
-## Мої нотатки

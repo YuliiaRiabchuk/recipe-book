@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 478, protein: 23.3, fat: 23.0, carbs: 49.7 }
 nutrition_per_100g: { kcal: 114, protein: 5.6, fat: 5.5, carbs: 11.9 }
 cooked_g_est: 418
 nutrition_status: повний
+author_nutrition: { kcal: 472, protein: 17, fat: 25, carbs: 49, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 - Розділ книги: Солодкі сніданкові тарілки.
 - Мед додавай наприкінці, щоб подача залишалась акуратною.
 - Варіація: замість груші яблуко.
-- За даними автора: 472 ккал на порцію, Б/Ж/В 17/25/49 г.
-## Мої нотатки

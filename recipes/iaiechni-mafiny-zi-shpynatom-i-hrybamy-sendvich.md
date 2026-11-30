@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 515, protein: 38.3, fat: 29.5, carbs: 27.1 }
 nutrition_per_100g: { kcal: 108, protein: 8.1, fat: 6.2, carbs: 5.7 }
 cooked_g_est: 475
 nutrition_status: повний
+author_nutrition: { kcal: 422, protein: 32, fat: 18, carbs: 33, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Сніданки з яєць.
 - Варіація: замість шпинату — зелена цибуля (додай в яйця).
-- За даними автора: 422 ккал на порцію, Б/Ж/В 32/18/33 г.
-## Мої нотатки

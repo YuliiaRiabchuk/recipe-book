@@ -34,6 +34,7 @@ nutrition_per_serving: { kcal: 583, protein: 48.6, fat: 19.3, carbs: 57.7 }
 nutrition_per_100g: { kcal: 103, protein: 8.6, fat: 3.4, carbs: 10.2 }
 cooked_g_est: 565
 nutrition_status: повний
+author_nutrition: { kcal: 729, protein: 48, fat: 35, carbs: 59, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -46,5 +47,3 @@ added: 2026-11-15
 5. Подавай: гречка, поруч телятина в гірчичному соусі, салат окремо. Для аромату додай ще дрібку кропу зверху.
 ## Поради
 - Розділ книги: Яловичина та телятина.
-- За даними автора: 729 ккал на порцію, Б/Ж/В 48/35/59 г.
-## Мої нотатки

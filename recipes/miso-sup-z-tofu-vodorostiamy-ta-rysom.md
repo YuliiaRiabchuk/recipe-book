@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 517, protein: 44.8, fat: 19.4, carbs: 50.2 }
 nutrition_per_100g: { kcal: 56, protein: 4.9, fat: 2.1, carbs: 5.5 }
 cooked_g_est: 920
 nutrition_status: повний
+author_nutrition: { kcal: 475, protein: 34, fat: 16, carbs: 50, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 6. У тарілку виклади рис, залий супом і додай зелену цибулю.
 ## Поради
 - Розділ книги: Білкові супи.
-- За даними автора: 475 ккал на порцію, Б/Ж/В 34/16/50 г.
-## Мої нотатки

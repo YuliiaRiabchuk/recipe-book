@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 93, protein: 4.7, fat: 0.6, carbs: 17.1 }
 nutrition_per_100g: { kcal: 182, protein: 9.2, fat: 1.3, carbs: 33.4 }
 cooked_g_est: 410
 nutrition_status: повний
+author_nutrition: { kcal: 92, protein: 6.5, fat: 3.8, carbs: 7.1, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 5. Запікай 10–12 хв при 190 °C, доки краї зарум'яняться й соус карамелізується.
 ## Поради
 - Розділ книги: Начинки для піци.
-- За даними автора: 92 ккал на порцію, Б/Ж/В 6.5/3.8/7.1 г.
-## Мої нотатки

@@ -30,6 +30,7 @@ nutrition_per_serving: { kcal: 485, protein: 45.0, fat: 13.9, carbs: 47.2 }
 nutrition_per_100g: { kcal: 84, protein: 7.8, fat: 2.4, carbs: 8.2 }
 cooked_g_est: 578
 nutrition_status: повний
+author_nutrition: { kcal: 501, protein: 49, fat: 14, carbs: 46, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -44,5 +45,3 @@ added: 2026-11-15
 7. Влий соус і прогрій 15–25 с. Зніми з вогню, всип петрушку (або кінзу) та кунжут.
 ## Поради
 - Розділ книги: Wok-обіди.
-- За даними автора: 501 ккал на порцію, Б/Ж/В 49/14/46 г.
-## Мої нотатки

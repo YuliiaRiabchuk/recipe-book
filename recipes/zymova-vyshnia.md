@@ -16,10 +16,11 @@ ingredients:
   - { name: какао, qty: 5, unit: г, note: "1 ч.л." }
   - { name: мед, qty: 5, unit: г, note: "" }
   - { name: горіхи, qty: 5, unit: г, note: "" }
-nutrition_per_serving: { kcal: 177, protein: 11.1, fat: 9.1, carbs: 16.9 }
-nutrition_per_100g: { kcal: 107, protein: 6.7, fat: 5.5, carbs: 10.2 }
+nutrition_per_serving: { kcal: 153, protein: 12.1, fat: 6.0, carbs: 16.9 }
+nutrition_per_100g: { kcal: 93, protein: 7.3, fat: 3.6, carbs: 10.2 }
 cooked_g_est: 165
 nutrition_status: повний
+author_nutrition: { kcal: 147, protein: 8, fat: 6, carbs: 20, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -32,6 +33,4 @@ photo: img/zymova-vyshnia.jpg
 4. Посип подрібненими горіхами й полий медом. Можна прикрасити вишнею.
 ## Поради
 - Раціон 1550 ккал, тиждень 4, день 7–8, перекус.
-- За даними автора: 147 ккал на порцію, Б/Ж/В 8/6/20 г.
 - Заміни (у тій же кількості): йогурт → грецький або інший густий, краще безлактозний; какао → кероб; мед → сироп агави або кленовий; вишня → інші ягоди.
-## Мої нотатки

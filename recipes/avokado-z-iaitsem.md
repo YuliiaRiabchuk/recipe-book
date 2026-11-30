@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 433, protein: 18.9, fat: 29.5, carbs: 25.8 }
 nutrition_per_100g: { kcal: 168, protein: 7.3, fat: 11.4, carbs: 10.0 }
 cooked_g_est: 258
 nutrition_status: повний
+author_nutrition: { kcal: 455, protein: 18, fat: 38, carbs: 12, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -34,6 +35,4 @@ photo: img/avokado-z-iaitsem.jpg
 5. Посоли й поперчи, подавай з рисовими хлібцями та зеленню.
 ## Поради
 - Раціон 1550 ккал, тиждень 2, день 1–2, сніданок.
-- За даними автора: 455 ккал на порцію, Б/Ж/В 18/38/12 г.
 - Заміни в тій самій вазі: рисові хлібці → висівковий хліб, лаваш або інший хліб.
-## Мої нотатки

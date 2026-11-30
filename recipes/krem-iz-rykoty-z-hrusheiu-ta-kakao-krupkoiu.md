@@ -20,10 +20,11 @@ ingredients:
   - { name: кориця, qty: 0.3, unit: г, note: "мелена" }
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
 photo: img/krem-iz-rykoty-z-hrusheiu-ta-kakao-krupkoiu.jpg
-nutrition_per_serving: { kcal: 473, protein: 23.9, fat: 26.3, carbs: 38.7 }
-nutrition_per_100g: { kcal: 138, protein: 7.0, fat: 7.7, carbs: 11.3 }
+nutrition_per_serving: { kcal: 464, protein: 24.3, fat: 25.2, carbs: 38.7 }
+nutrition_per_100g: { kcal: 135, protein: 7.1, fat: 7.4, carbs: 11.3 }
 cooked_g_est: 343
 nutrition_status: повний
+author_nutrition: { kcal: 427, protein: 20, fat: 23, carbs: 37, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,5 +35,3 @@ added: 2026-11-15
 3. Виклади крем у чашку, додай грушу, фундук, какао-крупку та корицю.
 ## Поради
 - Розділ книги: Йогуртові, сирні та фруктові чашки.
-- За даними автора: 427 ккал на порцію, Б/Ж/В 20/23/37 г.
-## Мої нотатки

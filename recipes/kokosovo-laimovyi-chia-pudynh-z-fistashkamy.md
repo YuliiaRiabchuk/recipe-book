@@ -21,10 +21,11 @@ ingredients:
   - { name: цедра лайма, qty: 0.5, unit: г, note: "" }
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
 photo: img/kokosovo-laimovyi-chia-pudynh-z-fistashkamy.jpg
-nutrition_per_serving: { kcal: 566, protein: 18.9, fat: 40.4, carbs: 40.3 }
-nutrition_per_100g: { kcal: 162, protein: 5.4, fat: 11.5, carbs: 11.5 }
+nutrition_per_serving: { kcal: 542, protein: 19.8, fat: 37.3, carbs: 40.3 }
+nutrition_per_100g: { kcal: 155, protein: 5.7, fat: 10.7, carbs: 11.5 }
 cooked_g_est: 350
 nutrition_status: повний
+author_nutrition: { kcal: 447, protein: 17, fat: 26, carbs: 40, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Десерти.
 - Плюс 2 години на охолодження.
-- За даними автора: 447 ккал на порцію, Б/Ж/В 17/26/40 г.
-## Мої нотатки

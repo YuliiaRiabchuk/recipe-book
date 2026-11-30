@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 72, protein: 5.6, fat: 1.0, carbs: 9.9 }
 nutrition_per_100g: { kcal: 151, protein: 11.6, fat: 2.2, carbs: 20.5 }
 cooked_g_est: 288
 nutrition_status: повний
+author_nutrition: { kcal: 79, protein: 5.2, fat: 1.5, carbs: 9.8, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -33,5 +34,3 @@ added: 2026-11-15
 5. Викладай тісто ложкою, формуючи панкейки по 50 г. Смаж по 2 хв з кожного боку до золотистого кольору.
 ## Поради
 - Розділ книги: Фітнес-випічка для сніданку.
-- За даними автора: 79 ккал на порцію, Б/Ж/В 5.2/1.5/9.8 г.
-## Мої нотатки

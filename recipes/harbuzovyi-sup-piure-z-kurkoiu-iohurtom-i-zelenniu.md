@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 411, protein: 53.6, fat: 14.0, carbs: 16.9 }
 nutrition_per_100g: { kcal: 61, protein: 7.9, fat: 2.1, carbs: 2.5 }
 cooked_g_est: 677
 nutrition_status: повний
+author_nutrition: { kcal: 414, protein: 50, fat: 17, carbs: 17, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 6. Розлий суп у тарілку, зверху додай йогурт, збризни гарбузовою олією та посип зеленню.
 ## Поради
 - Розділ книги: Білкові супи.
-- За даними автора: 414 ккал на порцію, Б/Ж/В 50/17/17 г.
-## Мої нотатки

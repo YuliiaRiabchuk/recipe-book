@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 350, protein: 29.1, fat: 18.1, carbs: 21.3 }
 nutrition_per_100g: { kcal: 86, protein: 7.1, fat: 4.5, carbs: 5.2 }
 cooked_g_est: 407
 nutrition_status: повний
+author_nutrition: { kcal: 414, protein: 29, fat: 24, carbs: 24, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +39,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Рибні страви.
 - P.S. Цедру додавай наприкінці: аромат яскравіший, гіркоти немає.
-- За даними автора: 414 ккал на порцію, Б/Ж/В 29/24/24 г.
-## Мої нотатки

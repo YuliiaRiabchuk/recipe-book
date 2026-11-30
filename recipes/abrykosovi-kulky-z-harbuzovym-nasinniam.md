@@ -24,6 +24,7 @@ nutrition_per_serving: { kcal: 578, protein: 18.4, fat: 31.5, carbs: 66.2 }
 nutrition_per_100g: { kcal: 396, protein: 12.6, fat: 21.5, carbs: 45.3 }
 cooked_g_est: 146
 nutrition_status: повний
+author_nutrition: { kcal: 580, protein: 19, fat: 30, carbs: 64, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Кульки, трюфелі та домашні батончики.
 - Додатково потрібно 20 хв на охолодження.
-- За даними автора: 580 ккал на порцію, Б/Ж/В 19/30/64 г.
-## Мої нотатки

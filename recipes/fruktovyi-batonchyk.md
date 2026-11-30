@@ -15,10 +15,11 @@ ingredients:
   - { name: кисломолочний сир, qty: 60, unit: г, note: "нежирний, 2,5 ст.л." }
   - { name: мед, qty: 10, unit: г, note: "" }
   - { name: сухофрукти, qty: 10, unit: г, note: "засушені ягоди" }
-nutrition_per_serving: { kcal: 237, protein: 10.9, fat: 2.6, carbs: 44.2 }
-nutrition_per_100g: { kcal: 228, protein: 10.4, fat: 2.5, carbs: 42.5 }
+nutrition_per_serving: { kcal: 253, protein: 11.3, fat: 5.0, carbs: 42.2 }
+nutrition_per_100g: { kcal: 243, protein: 10.9, fat: 4.8, carbs: 40.6 }
 cooked_g_est: 104
 nutrition_status: повний
+author_nutrition: { kcal: 228, protein: 9, fat: 5, carbs: 36, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -32,6 +33,4 @@ photo: img/fruktovyi-batonchyk.jpg
 5. Остуди й наріж на порції.
 ## Поради
 - Раціон 1550 ккал, тиждень 4, день 1–2, перекус.
-- За даними автора: 228 ккал на порцію, Б/Ж/В 9/5/36 г.
 - Заміни (у тій же кількості): мед → сироп агави або кленовий.
-## Мої нотатки

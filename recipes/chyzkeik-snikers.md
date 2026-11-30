@@ -9,7 +9,6 @@ category: десерти
 subcategory: чизкейки
 tags: [чизкейк, в-духовці, на-вихідні, святкове]
 servings: 12
-cooked_g: 1350
 time: { prep: 50, cook: 80 }
 ingredients:
   - { name: борошно пшеничне, qty: 186, unit: г, part: основа, note: "" }
@@ -40,8 +39,9 @@ videos:
   - { title: "Урок 5. Одношаровий чизкейк (арахісова маса)", file: "sources/telegram/chizkeik-intensyv/video_files/IMG_9154.MP4", url: "https://drive.google.com/file/d/1mbSnvTDS_DasDlAOAj-eEnUM54R0mJpz/view" }
   - { title: "Урок 6. Карамель для декору", file: "sources/telegram/chizkeik-intensyv/video_files/IMG_9155.MP4", url: "https://drive.google.com/file/d/1KXdXkJ4xdTLU2q6SSq4nl4f10Crdq6MW/view" }
   - { title: "Урок 7. Викладаємо карамель, ганаш на молочному шоколаді", file: "sources/telegram/chizkeik-intensyv/video_files/IMG_9156.MP4", url: "https://drive.google.com/file/d/1JxwpGQwM8X39t5iSOUmPDAvnF13SYA13/view" }
-nutrition_per_serving: { kcal: 674, protein: 11.8, fat: 43.2, carbs: 64.1 }
-nutrition_per_100g: { kcal: 599, protein: 10.5, fat: 38.4, carbs: 56.9 }
+nutrition_per_serving: { kcal: 727, protein: 11.7, fat: 49.4, carbs: 63.7 }
+nutrition_per_100g: { kcal: 452, protein: 7.3, fat: 30.7, carbs: 39.6 }
+cooked_g_est: 1931
 nutrition_status: повний
 status: спробувати
 rating: null
@@ -82,4 +82,3 @@ added: 2026-10-16
 - Різати гарячим сухим ножем.
 - Основа без мигдального борошна (за техкартою): масло 100 г кімнатної температури, борошно 185 г, цукрова пудра 65 г, какао 15 г, 1 яйце. Перетри масло з просіяними сухими, вмішай яйце, розклади шматочками на пергаменті й заморозь щонайменше на 20 хвилин. Печи близько 15 хвилин при 160–170 °C, перемели і сформуй так само, з 20–30 г мʼякого масла.
 - Основа з готового печива: 360–400 г пісочного печива «до кави», 120–140 г розтопленого масла, 2,5 ст.л. какао. Подрібни печиво, змішай з маслом і какао, сформуй так само. Відео до цього варіанту є в уроці 10 (чизкейк «Шоколадний»).
-## Мої нотатки

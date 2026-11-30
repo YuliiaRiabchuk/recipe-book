@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 394, protein: 34.5, fat: 23.0, carbs: 12.5 }
 nutrition_per_100g: { kcal: 185, protein: 16.2, fat: 10.8, carbs: 5.9 }
 cooked_g_est: 213
 nutrition_status: повний
+author_nutrition: { kcal: 440, protein: 36, fat: 27, carbs: 12, per: порція }
 nutrition_notes: ["фарш з індички: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -38,5 +39,3 @@ added: 2026-11-15
 3. Розподіли масу у 3 змащені форми для мафінів, посип рештою сиру та випікай 18–20 хв за 190°C до готовності.
 ## Поради
 - Розділ книги: Ситні білкові перекуси.
-- За даними автора: 440 ккал на порцію, Б/Ж/В 36/27/12 г.
-## Мої нотатки

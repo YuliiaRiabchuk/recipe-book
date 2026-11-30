@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 413, protein: 22.0, fat: 22.0, carbs: 33.6 }
 nutrition_per_100g: { kcal: 158, protein: 8.4, fat: 8.4, carbs: 12.9 }
 cooked_g_est: 261
 nutrition_status: повний
+author_nutrition: { kcal: 475, protein: 19, fat: 28, carbs: 43, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 6. Додай руколу, листя залиш цілим або порви великими шматками.
 ## Поради
 - Розділ книги: Сендвічі й бутерброди.
-- За даними автора: 475 ккал на порцію, Б/Ж/В 19/28/43 г.
-## Мої нотатки

@@ -25,9 +25,10 @@ ingredients:
   - { name: петрушка, qty: 10, unit: г, note: "" }
 photo: img/chechevytsia-z-hrybamy-ta-zelenniu.jpg
 nutrition_per_serving: { kcal: 463, protein: 27.9, fat: 11.8, carbs: 68.3 }
-nutrition_per_100g: { kcal: 57, protein: 3.5, fat: 1.5, carbs: 8.5 }
-cooked_g_est: 805
+nutrition_per_100g: { kcal: 55, protein: 3.3, fat: 1.4, carbs: 8.1 }
+cooked_g_est: 841
 nutrition_status: повний
+author_nutrition: { kcal: 475, protein: 29, fat: 12, carbs: 71, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,5 +44,3 @@ added: 2026-11-15
 - Розділ книги: Бобові страви.
 - Подача: лимон і петрушка.
 - P.S. Зелена чечевиця тримає форму, виходить салат-рагу, дуже комфортно для вечері.
-- За даними автора: 475 ккал на порцію, Б/Ж/В 29/12/71 г.
-## Мої нотатки

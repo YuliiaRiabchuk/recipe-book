@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 255, protein: 16.3, fat: 14.3, carbs: 17.3 }
 nutrition_per_100g: { kcal: 60, protein: 3.8, fat: 3.3, carbs: 4.1 }
 cooked_g_est: 427
 nutrition_status: повний
+author_nutrition: { kcal: 295, protein: 18, fat: 19, carbs: 19, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,6 +38,3 @@ added: 2026-11-15
 5. Влий яєчну суміш, готуй 2–3 хв на слабкому вогні.
 6. Зніми з вогню, додай кінзу зверху.
 7. Подавай з огірком та помідорами черрі поруч.
-## Поради
-- За даними автора: 295 ккал на порцію, Б/Ж/В 18/19/19 г.
-## Мої нотатки

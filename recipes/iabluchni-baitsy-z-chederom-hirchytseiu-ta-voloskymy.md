@@ -20,10 +20,11 @@ ingredients:
   - { name: мед, qty: 3, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/iabluchni-baitsy-z-chederom-hirchytseiu-ta-voloskymy.jpg
-nutrition_per_serving: { kcal: 469, protein: 19.7, fat: 31.8, carbs: 30.9 }
-nutrition_per_100g: { kcal: 166, protein: 7.0, fat: 11.3, carbs: 10.9 }
+nutrition_per_serving: { kcal: 463, protein: 19.9, fat: 31.0, carbs: 30.8 }
+nutrition_per_100g: { kcal: 164, protein: 7.1, fat: 11.0, carbs: 10.9 }
 cooked_g_est: 282
 nutrition_status: повний
+author_nutrition: { kcal: 468, protein: 20, fat: 31, carbs: 30, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -34,5 +35,3 @@ added: 2026-11-15
 3. Виклади на яблучні кружальця гірчичний соус і чедер, посип горіхами.
 ## Поради
 - Розділ книги: Перекуси з яєць, сиру та йогурту.
-- За даними автора: 468 ккал на порцію, Б/Ж/В 20/31/30 г.
-## Мої нотатки

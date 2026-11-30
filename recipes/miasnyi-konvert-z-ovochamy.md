@@ -21,8 +21,8 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: спеції, qty: null, unit: "", note: "за смаком" }
 photo: img/miasnyi-konvert-z-ovochamy.jpg
-nutrition_per_serving: { kcal: 605, protein: 70.3, fat: 32.7, carbs: 9.7 }
-nutrition_per_100g: { kcal: 157, protein: 18.2, fat: 8.5, carbs: 2.5 }
+nutrition_per_serving: { kcal: 623, protein: 70.6, fat: 35.0, carbs: 8.7 }
+nutrition_per_100g: { kcal: 161, protein: 18.3, fat: 9.1, carbs: 2.3 }
 cooked_g_est: 386
 nutrition_status: повний
 status: спробувати
@@ -37,4 +37,3 @@ added: 2026-10-17
 5. Запікай в аерогрилі при 170 °C 20–25 хв до золотистої скоринки.
 ## Поради
 - Марафон «Ягідне сяйво», дні 13–14, вечеря.
-## Мої нотатки

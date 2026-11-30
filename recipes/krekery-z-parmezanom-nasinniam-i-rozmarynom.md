@@ -23,9 +23,11 @@ ingredients:
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/krekery-z-parmezanom-nasinniam-i-rozmarynom.jpg
 nutrition_per_serving: { kcal: 427, protein: 17.0, fat: 23.8, carbs: 41.4 }
-nutrition_per_100g: { kcal: 399, protein: 15.9, fat: 22.3, carbs: 38.7 }
-cooked_g_est: 107
+nutrition_per_100g: { kcal: 486, protein: 19.3, fat: 27.1, carbs: 47.1 }
+cooked_g_est: 88
 nutrition_status: повний
+author_nutrition: { kcal: 425, protein: 18, fat: 24, carbs: 40, per: порція }
+nutrition_notes: ["хрумка випічка: вага готового — суха речовина інгредієнтів"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +38,3 @@ added: 2026-11-15
 3. Запікай 15–18 хв за 180°C до золотистого кольору. Повністю охолоди, щоб крекери стали хрусткими.
 ## Поради
 - Розділ книги: Хрусткі домашні снеки.
-- За даними автора: 425 ккал на порцію, Б/Ж/В 18/24/40 г.
-## Мої нотатки

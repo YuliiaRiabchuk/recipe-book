@@ -21,10 +21,11 @@ ingredients:
   - { name: лимонна цедра, qty: 0.5, unit: г, note: "" }
   - { name: ваніль, qty: null, unit: "", note: "за смаком" }
 photo: img/polunychnyi-iohurtovyi-chyzkeik-u-skliantsi.jpg
-nutrition_per_serving: { kcal: 397, protein: 25.8, fat: 12.5, carbs: 47.5 }
-nutrition_per_100g: { kcal: 108, protein: 7.1, fat: 3.4, carbs: 13.0 }
+nutrition_per_serving: { kcal: 392, protein: 22.6, fat: 14.8, carbs: 44.5 }
+nutrition_per_100g: { kcal: 107, protein: 6.2, fat: 4.1, carbs: 12.2 }
 cooked_g_est: 366
 nutrition_status: повний
+author_nutrition: { kcal: 365, protein: 20, fat: 15, carbs: 39, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 4. Виклади шарами крем, полуничний соус і шматочки полуниці. Охолоди 30 хв.
 ## Поради
 - На сторінці вказано ще 2 години охолодження окремо від 15 хв роботи.
-- За даними автора: 365 ккал на порцію, Б/Ж/В 20/15/39 г.
-## Мої нотатки

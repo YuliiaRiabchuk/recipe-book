@@ -17,10 +17,11 @@ ingredients:
   - { name: грецький йогурт, qty: 60, unit: г, note: "2%, для подачі" }
   - { name: ягоди, qty: 40, unit: г, note: "для подачі" }
 photo: img/linyvi-varenyky-portsiino.jpg
-nutrition_per_serving: { kcal: 440, protein: 37.0, fat: 9.0, carbs: 51.4 }
-nutrition_per_100g: { kcal: 125, protein: 10.5, fat: 2.6, carbs: 14.6 }
+nutrition_per_serving: { kcal: 478, protein: 39.1, fat: 15.2, carbs: 44.8 }
+nutrition_per_100g: { kcal: 136, protein: 11.1, fat: 4.3, carbs: 12.8 }
 cooked_g_est: 351
 nutrition_status: повний
+author_nutrition: { kcal: 487, protein: 43, fat: 16, carbs: 41, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 4. Виклади в склянку, полий йогуртом, додай ягоди.
 ## Поради
 - Розділ книги: Сирне та молочне.
-- За даними автора: 487 ккал на порцію, Б/Ж/В 43/16/41 г.
-## Мої нотатки

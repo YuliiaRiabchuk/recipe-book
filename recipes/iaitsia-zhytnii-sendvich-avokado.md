@@ -23,6 +23,7 @@ nutrition_per_serving: { kcal: 444, protein: 20.7, fat: 20.8, carbs: 45.4 }
 nutrition_per_100g: { kcal: 114, protein: 5.3, fat: 5.4, carbs: 11.7 }
 cooked_g_est: 388
 nutrition_status: повний
+author_nutrition: { kcal: 488, protein: 20, fat: 22, carbs: 52, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -36,5 +37,3 @@ added: 2026-11-15
 6. Наріж яйця скибками й поклади на сендвічі, подавай з огірком.
 ## Поради
 - Розділ книги: Сендвічі й бутерброди.
-- За даними автора: 488 ккал на порцію, Б/Ж/В 20/22/52 г.
-## Мої нотатки

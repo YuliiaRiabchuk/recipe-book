@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 582, protein: 39.4, fat: 22.7, carbs: 57.0 }
 nutrition_per_100g: { kcal: 135, protein: 9.2, fat: 5.3, carbs: 13.2 }
 cooked_g_est: 431
 nutrition_status: повний
+author_nutrition: { kcal: 578, protein: 38, fat: 22, carbs: 56, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -38,5 +39,3 @@ added: 2026-11-15
 5. Додай пасту, влий сік лайма, перемішай. За потреби додай 2–3 ст.л. гарячої води для соковитості. Подавай з лососем.
 ## Поради
 - Розділ книги: Паста й локшина з білком.
-- За даними автора: 578 ккал на порцію, Б/Ж/В 38/22/56 г.
-## Мої нотатки

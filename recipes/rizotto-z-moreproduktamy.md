@@ -23,9 +23,10 @@ ingredients:
   - { name: петрушка, qty: null, unit: "", note: "свіжа, для подачі" }
   - { name: лимон, qty: null, unit: "", note: "шматочок для смаку й прикраси" }
 nutrition_per_serving: { kcal: 537, protein: 25.9, fat: 25.7, carbs: 49.5 }
-nutrition_per_100g: { kcal: 149, protein: 7.2, fat: 7.2, carbs: 13.7 }
-cooked_g_est: 360
+nutrition_per_100g: { kcal: 159, protein: 7.7, fat: 7.6, carbs: 14.7 }
+cooked_g_est: 337
 nutrition_status: повний
+author_nutrition: { kcal: 412, protein: 28, fat: 23, carbs: 18, per: порція }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -38,7 +39,5 @@ photo: img/rizotto-z-moreproduktamy.jpg
 4. Підсмаж гарбузове насіння й посип зверху разом з дрібно нарізаною петрушкою. Подавай з лимоном.
 ## Поради
 - Раціон 1550 ккал, тиждень 2, день 5–6, обід.
-- За даними автора: 412 ккал на порцію, Б/Ж/В 28/23/18 г.
 - Заміни в тій самій вазі: морепродукти → риба; рис → кіноа, гречка, кус-кус, булгур, амарант або кукурудзяна крупа.
 - Можна їсти зі свіжим огірком або додати трохи нашаткованої капусти.
-## Мої нотатки

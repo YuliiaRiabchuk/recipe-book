@@ -20,10 +20,11 @@ ingredients:
   - { name: лимонний сік, qty: 7, unit: г, note: "" }
   - { name: лимонна цедра, qty: 1, unit: г, note: "" }
 photo: img/lymonno-fistashkovi-proteinovi-kulky.jpg
-nutrition_per_serving: { kcal: 474, protein: 29.1, fat: 20.0, carbs: 48.3 }
-nutrition_per_100g: { kcal: 341, protein: 21.0, fat: 14.4, carbs: 34.7 }
+nutrition_per_serving: { kcal: 466, protein: 29.4, fat: 19.1, carbs: 48.2 }
+nutrition_per_100g: { kcal: 336, protein: 21.2, fat: 13.7, carbs: 34.7 }
 cooked_g_est: 139
 nutrition_status: повний
+author_nutrition: { kcal: 470, protein: 37, fat: 20, carbs: 36, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Кульки, трюфелі та домашні батончики.
 - Додатково потрібно 20 хв на охолодження.
-- За даними автора: 470 ккал на порцію, Б/Ж/В 37/20/36 г.
-## Мої нотатки

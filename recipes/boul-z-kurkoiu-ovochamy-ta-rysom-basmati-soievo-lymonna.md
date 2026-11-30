@@ -27,9 +27,10 @@ ingredients:
   - { name: імбир сушений, qty: 0.5, unit: г, note: "" }
 photo: img/boul-z-kurkoiu-ovochamy-ta-rysom-basmati-soievo-lymonna.jpg
 nutrition_per_serving: { kcal: 569, protein: 52.1, fat: 11.4, carbs: 65.5 }
-nutrition_per_100g: { kcal: 76, protein: 6.9, fat: 1.5, carbs: 8.7 }
-cooked_g_est: 753
+nutrition_per_100g: { kcal: 88, protein: 8.1, fat: 1.8, carbs: 10.2 }
+cooked_g_est: 645
 nutrition_status: повний
+author_nutrition: { kcal: 552, protein: 33, fat: 9, carbs: 65, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,5 +44,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Поживні сніданки.
 - Варіація: замість рису — кіноа.
-- За даними автора: 552 ккал на порцію, Б/Ж/В 33/9/65 г.
-## Мої нотатки

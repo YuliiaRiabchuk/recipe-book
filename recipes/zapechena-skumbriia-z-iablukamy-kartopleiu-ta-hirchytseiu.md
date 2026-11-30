@@ -26,6 +26,7 @@ photo: img/zapechena-skumbriia-z-iablukamy-kartopleiu-ta-hirchytseiu.jpg
 nutrition_per_serving: { kcal: 552, protein: 31.4, fat: 23.7, carbs: 54.6 }
 nutrition_per_100g: { kcal: 116, protein: 6.6, fat: 5.0, carbs: 11.5 }
 nutrition_status: повний
+author_nutrition: { kcal: 561, protein: 31.3, fat: 23.7, carbs: 55.6, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,5 +40,3 @@ added: 2026-11-15
 ## Поради
 - Додатковий цукор до яблук не потрібен.
 - Вихід — близько 475 г на порцію.
-- За даними автора: 561 ккал на порцію, Б/Ж/В 31.3/23.7/55.6 г.
-## Мої нотатки

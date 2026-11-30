@@ -26,6 +26,7 @@ photo: img/likarska-kovbasa.jpg
 nutrition_per_serving: { kcal: 1233, protein: 191.9, fat: 38.3, carbs: 17.1 }
 nutrition_per_100g: { kcal: 119, protein: 18.6, fat: 3.7, carbs: 1.7 }
 nutrition_status: повний
+author_nutrition: { kcal: 154, protein: 25, fat: 4, carbs: 2, per: 100г }
 status: спробувати
 rating: null
 added: 2026-10-16
@@ -39,5 +40,4 @@ added: 2026-10-16
 6. Остуди, зніми плівку й наріж перед подачею.
 ## Поради
 - Домашню ковбасу можна класти в [[khelzi-olivie]] замість курячого філе.
-- За даними автора: 154 ккал на 100 г, Б/Ж/В 25/4/2 г. Вага страви 1032 г.
-## Мої нотатки
+- Вага страви 1032 г.

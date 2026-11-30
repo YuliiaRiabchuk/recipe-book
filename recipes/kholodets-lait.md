@@ -26,6 +26,7 @@ photo: img/kholodets-lait.jpg
 nutrition_per_serving: { kcal: 492, protein: 82.5, fat: 10.2, carbs: 14.2 }
 nutrition_per_100g: { kcal: 41, protein: 6.9, fat: 0.8, carbs: 1.2 }
 nutrition_status: повний
+author_nutrition: { kcal: 100, protein: 15, fat: 4, carbs: 1, per: 100г }
 nutrition_notes: ["свинина: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -40,5 +41,4 @@ added: 2026-10-16
 6. Додай у бульйон желатин і подрібнений часник, добре перемішай.
 7. Розклади мʼясо по формах, залий бульйоном і постав у холодильник на 6–8 годин до застигання.
 ## Поради
-- За даними автора: 100 ккал на 100 г, Б/Ж/В 15/4/1 г. Вага страви 1200 г.
-## Мої нотатки
+- Вага страви 1200 г.

@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 453, protein: 31.2, fat: 25.5, carbs: 30.6 }
 nutrition_per_100g: { kcal: 49, protein: 3.4, fat: 2.8, carbs: 3.3 }
 cooked_g_est: 917
 nutrition_status: повний
+author_nutrition: { kcal: 465, protein: 31, fat: 26, carbs: 34, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +38,3 @@ added: 2026-11-15
 5. Яйця відвари 8–9 хв, охолодь і розріж навпіл. Розлий суп у тарілки, додай яйце й посип насінням перед подачею.
 ## Поради
 - Розділ книги: Білкові супи.
-- За даними автора: 465 ккал на порцію, Б/Ж/В 31/26/34 г.
-## Мої нотатки

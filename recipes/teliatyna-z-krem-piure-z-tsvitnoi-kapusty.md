@@ -27,6 +27,7 @@ nutrition_per_serving: { kcal: 431, protein: 46.9, fat: 18.5, carbs: 22.3 }
 nutrition_per_100g: { kcal: 74, protein: 8.1, fat: 3.2, carbs: 3.9 }
 cooked_g_est: 580
 nutrition_status: повний
+author_nutrition: { kcal: 452, protein: 46, fat: 20, carbs: 22, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -41,5 +42,3 @@ added: 2026-11-15
 ## Поради
 - Подача: виклади крем-пюре, зверху телятину, посип петрушкою.
 - P.S. Щоб пюре було як у ресторані, після блендера протри його через сито (за бажанням).
-- За даними автора: 452 ккал на порцію, Б/Ж/В 46/20/22 г.
-## Мої нотатки

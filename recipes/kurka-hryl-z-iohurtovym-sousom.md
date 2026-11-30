@@ -28,6 +28,7 @@ nutrition_per_serving: { kcal: 443, protein: 52.3, fat: 16.6, carbs: 22.3 }
 nutrition_per_100g: { kcal: 70, protein: 8.2, fat: 2.6, carbs: 3.5 }
 cooked_g_est: 637
 nutrition_status: повний
+author_nutrition: { kcal: 425, protein: 54, fat: 14, carbs: 22, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Білкові вечері з птиці.
 - P.S. Якщо курка суха, ти або перегрів сковороду, або тримав довше: краще трохи менше, а потім дай дійти під кришкою 1 хв.
-- За даними автора: 425 ккал на порцію, Б/Ж/В 54/14/22 г.
-## Мої нотатки

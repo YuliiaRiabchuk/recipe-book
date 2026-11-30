@@ -26,6 +26,7 @@ photo: img/kotlety-teriiaki.jpg
 nutrition_per_serving: { kcal: 1011, protein: 87.9, fat: 58.2, carbs: 30.4 }
 nutrition_per_100g: { kcal: 168, protein: 14.7, fat: 9.7, carbs: 5.1 }
 nutrition_status: повний
+author_nutrition: { kcal: 128, protein: 15, fat: 6, carbs: 5, per: 100г }
 nutrition_notes: ["телячий фарш: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -38,5 +39,4 @@ added: 2026-10-16
 4. Тушкуй під кришкою на повільному вогні 10–15 хвилин.
 ## Поради
 - Замість домашнього соусу можна взяти магазинний теріякі в тій самій кількості.
-- За даними автора: 128 ккал на 100 г, Б/Ж/В 15/6/5 г. Вага страви 600 г.
-## Мої нотатки
+- Вага страви 600 г.

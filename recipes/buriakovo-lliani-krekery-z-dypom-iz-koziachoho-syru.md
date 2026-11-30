@@ -25,10 +25,11 @@ ingredients:
   - { name: сіль, qty: null, unit: "", note: "за смаком" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/buriakovo-lliani-krekery-z-dypom-iz-koziachoho-syru.jpg
-nutrition_per_serving: { kcal: 557, protein: 24.8, fat: 34.9, carbs: 40.0 }
-nutrition_per_100g: { kcal: 236, protein: 10.5, fat: 14.8, carbs: 17.0 }
-cooked_g_est: 236
+nutrition_per_serving: { kcal: 549, protein: 25.1, fat: 33.9, carbs: 40.0 }
+nutrition_per_100g: { kcal: 225, protein: 10.3, fat: 13.9, carbs: 16.4 }
+cooked_g_est: 244
 nutrition_status: повний
+author_nutrition: { kcal: 552, protein: 25, fat: 35, carbs: 40, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -40,5 +41,3 @@ added: 2026-11-15
 4. Для дипу змішай козячий сир, йогурт, лимонний сік, подрібнену петрушку та перець.
 ## Поради
 - Розділ книги: Хрусткі домашні снеки.
-- За даними автора: 552 ккал на порцію, Б/Ж/В 25/35/40 г.
-## Мої нотатки

@@ -21,6 +21,7 @@ nutrition_per_serving: { kcal: 355, protein: 12.4, fat: 11.3, carbs: 54.1 }
 nutrition_per_100g: { kcal: 88, protein: 3.1, fat: 2.8, carbs: 13.4 }
 cooked_g_est: 402
 nutrition_status: повний
+author_nutrition: { kcal: 339, protein: 12, fat: 10, carbs: 53, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -32,5 +33,3 @@ added: 2026-11-15
 4. Зверху поклади горіхи й краплю меду, подавай теплою.
 ## Поради
 - Розділ книги: Гречка та зернові.
-- За даними автора: 339 ккал на порцію, Б/Ж/В 12/10/53 г.
-## Мої нотатки

@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 400, protein: 21.1, fat: 29.6, carbs: 14.4 }
 nutrition_per_100g: { kcal: 112, protein: 5.9, fat: 8.3, carbs: 4.0 }
 cooked_g_est: 358
 nutrition_status: повний
+author_nutrition: { kcal: 405, protein: 23, fat: 31, carbs: 11, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +36,3 @@ added: 2026-11-15
 3. Нанизай на короткі шпажки яйця, томати, фету, огірок і оливки. Перед подаванням збризни заправкою.
 ## Поради
 - Розділ книги: Перекуси на шпажках.
-- За даними автора: 405 ккал на порцію, Б/Ж/В 23/31/11 г.
-## Мої нотатки

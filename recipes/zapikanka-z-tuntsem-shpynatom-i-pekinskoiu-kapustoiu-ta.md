@@ -25,10 +25,11 @@ ingredients:
   - { name: сушений часник, qty: 1, unit: г, note: "" }
   - { name: сушений кріп, qty: 0.5, unit: г, note: "" }
 photo: img/zapikanka-z-tuntsem-shpynatom-i-pekinskoiu-kapustoiu-ta.jpg
-nutrition_per_serving: { kcal: 445, protein: 39.5, fat: 22.2, carbs: 23.6 }
-nutrition_per_100g: { kcal: 100, protein: 8.9, fat: 5.0, carbs: 5.3 }
+nutrition_per_serving: { kcal: 457, protein: 39.7, fat: 23.7, carbs: 22.9 }
+nutrition_per_100g: { kcal: 102, protein: 8.9, fat: 5.3, carbs: 5.1 }
 cooked_g_est: 446
 nutrition_status: повний
+author_nutrition: { kcal: 505, protein: 42, fat: 29, carbs: 23, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -42,5 +43,3 @@ added: 2026-11-15
 6. Хліб скибками завтовшки 1–1,5 см підсуши в тостері на максимальній температурі або на сухій сковороді 1–2 хв, перевернувши посередині, і подай із запіканкою.
 ## Поради
 - Розділ книги: Хлібні сніданки.
-- За даними автора: 505 ккал на порцію, Б/Ж/В 42/29/23 г.
-## Мої нотатки

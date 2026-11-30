@@ -1,6 +1,6 @@
 # Книга рецептів
 
-Особисті рецепти з книг, PDF, відео, сайтів і Telegram-каналів в одній базі. Перегляд: відкрити `site/index.html` у браузері (на телефоні теж, файл самодостатній).
+Особисті рецепти з книг, PDF, відео, сайтів і Telegram-каналів в одній базі. Перегляд: зібрати сторінку командою `python scripts/build.py` і відкрити `site/index.html` у браузері (на телефоні теж, файл самодостатній).
 
 ## Встановлення
 
@@ -33,7 +33,7 @@ cp .env.example .env   # вписати FDC_API_KEY з https://api.data.gov/sign
 ## Скрипти
 
 ```bash
-python scripts/build.py                          # валідація + data/recipes.json + site/index.html
+python scripts/build.py                          # валідація + збирання site/index.html із site/src і рецептів
 python scripts/usda_local.py build                # індекс локальної бази USDA (CSV у data/fdc_cache/usda/)
 python scripts/nutrition.py --all                # КБЖВ на порцію і на 100 г готової страви
 python scripts/nutrition.py borshch-zelenyi      # для одного

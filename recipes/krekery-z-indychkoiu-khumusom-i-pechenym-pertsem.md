@@ -19,10 +19,12 @@ ingredients:
   - { name: лимонний сік, qty: 4, unit: г, note: "" }
   - { name: копчена паприка, qty: 0.3, unit: г, note: "" }
 photo: img/krekery-z-indychkoiu-khumusom-i-pechenym-pertsem.jpg
-nutrition_per_serving: { kcal: 342, protein: 28.5, fat: 11.8, carbs: 32.5 }
-nutrition_per_100g: { kcal: 132, protein: 11.0, fat: 4.5, carbs: 12.5 }
+nutrition_per_serving: { kcal: 376, protein: 35.6, fat: 12.2, carbs: 32.5 }
+nutrition_per_100g: { kcal: 145, protein: 13.7, fat: 4.7, carbs: 12.6 }
 cooked_g_est: 259
 nutrition_status: повний
+author_nutrition: { kcal: 373, protein: 34, fat: 14, carbs: 25, per: порція }
+nutrition_notes: ["філе індички: вага готового продукту, пораховано як 120 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +37,3 @@ added: 2026-11-15
 5. Збризни лимонним соком, посип копченою паприкою й подавай одразу.
 ## Поради
 - Розділ книги: Хрумкі перекуси на крекерах.
-- За даними автора: 373 ккал на порцію, Б/Ж/В 34/14/25 г.
-## Мої нотатки

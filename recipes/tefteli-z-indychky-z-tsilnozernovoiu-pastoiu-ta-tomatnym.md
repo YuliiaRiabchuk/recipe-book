@@ -25,6 +25,7 @@ nutrition_per_serving: { kcal: 630, protein: 49.0, fat: 25.8, carbs: 57.1 }
 nutrition_per_100g: { kcal: 122, protein: 9.5, fat: 5.0, carbs: 11.0 }
 cooked_g_est: 518
 nutrition_status: повний
+author_nutrition: { kcal: 590, protein: 58, fat: 16, carbs: 53, per: порція }
 nutrition_notes: ["фарш з філе індички: −20 % жиру (стікає)"]
 status: спробувати
 rating: null
@@ -38,5 +39,3 @@ added: 2026-11-15
 5. Змішай пасту з соусом, зверху виклади тефтелі, посип петрушкою.
 ## Поради
 - Розділ книги: Курка та індичка.
-- За даними автора: 590 ккал на порцію, Б/Ж/В 58/16/53 г.
-## Мої нотатки

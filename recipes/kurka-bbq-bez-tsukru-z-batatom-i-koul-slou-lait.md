@@ -26,6 +26,7 @@ nutrition_per_serving: { kcal: 665, protein: 53.5, fat: 18.3, carbs: 72.8 }
 nutrition_per_100g: { kcal: 98, protein: 7.9, fat: 2.7, carbs: 10.7 }
 cooked_g_est: 678
 nutrition_status: повний
+author_nutrition: { kcal: 681, protein: 53, fat: 20, carbs: 76, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -39,5 +40,3 @@ added: 2026-11-15
 6. Виклади батат (або заміну), поруч курку. Коул-слоу подай окремо, посип петрушкою.
 ## Поради
 - Розділ книги: Курка та індичка.
-- За даними автора: 681 ккал на порцію, Б/Ж/В 53/20/76 г.
-## Мої нотатки

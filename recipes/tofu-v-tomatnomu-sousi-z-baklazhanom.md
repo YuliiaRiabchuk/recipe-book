@@ -25,9 +25,10 @@ ingredients:
   - { name: лимон, qty: 15, unit: г, note: "" }
 photo: img/tofu-v-tomatnomu-sousi-z-baklazhanom.jpg
 nutrition_per_serving: { kcal: 522, protein: 40.5, fat: 28.6, carbs: 38.8 }
-nutrition_per_100g: { kcal: 72, protein: 5.6, fat: 3.9, carbs: 5.3 }
-cooked_g_est: 727
+nutrition_per_100g: { kcal: 68, protein: 5.3, fat: 3.7, carbs: 5.1 }
+cooked_g_est: 765
 nutrition_status: повний
+author_nutrition: { kcal: 550, protein: 36, fat: 34, carbs: 33, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,5 +44,3 @@ added: 2026-11-15
 - Розділ книги: Вегетаріанські вечері.
 - Подача: збризни лимоном, додай зелень.
 - P.S. Тофу додавай уже в готовий густий соус, так він краще тримає форму й смак виходить насиченіший.
-- За даними автора: 550 ккал на порцію, Б/Ж/В 36/34/33 г.
-## Мої нотатки

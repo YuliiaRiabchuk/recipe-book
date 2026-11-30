@@ -29,6 +29,7 @@ nutrition_per_serving: { kcal: 615, protein: 27.0, fat: 30.3, carbs: 63.6 }
 nutrition_per_100g: { kcal: 132, protein: 5.8, fat: 6.5, carbs: 13.6 }
 cooked_g_est: 466
 nutrition_status: повний
+author_nutrition: { kcal: 620, protein: 27, fat: 30, carbs: 64, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -43,5 +44,3 @@ added: 2026-11-15
 ## Поради
 - Розділ книги: Сніданки з яєць.
 - Залиш жовтки трохи рідкими: вони правитимуть за соус для тортильї та квасолі.
-- За даними автора: 620 ккал на порцію, Б/Ж/В 27/30/64 г.
-## Мої нотатки

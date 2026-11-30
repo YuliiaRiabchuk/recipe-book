@@ -21,10 +21,12 @@ ingredients:
   - { name: лимонний сік, qty: 4, unit: г, note: "" }
   - { name: чорний перець, qty: null, unit: "", note: "за смаком" }
 photo: img/tortylia-roly-z-indychkoiu-shpynatom-i-vershkovym-syrom.jpg
-nutrition_per_serving: { kcal: 359, protein: 35.2, fat: 8.0, carbs: 36.5 }
-nutrition_per_100g: { kcal: 113, protein: 11.1, fat: 2.5, carbs: 11.5 }
+nutrition_per_serving: { kcal: 390, protein: 40.4, fat: 9.8, carbs: 34.9 }
+nutrition_per_100g: { kcal: 123, protein: 12.7, fat: 3.1, carbs: 11.0 }
 cooked_g_est: 318
 nutrition_status: повний
+author_nutrition: { kcal: 358, protein: 38, fat: 6, carbs: 38, per: порція }
+nutrition_notes: ["філе індички: вага готового продукту, пораховано як 120 г сирого"]
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -35,5 +37,3 @@ added: 2026-11-15
 3. Щільно згорни рулетом, загорни в пергамент і залиш на 5 хв. Наріж на 5–6 ролів.
 ## Поради
 - Розділ книги: Тости, роли та мінісендвічі.
-- За даними автора: 358 ккал на порцію, Б/Ж/В 38/6/38 г.
-## Мої нотатки

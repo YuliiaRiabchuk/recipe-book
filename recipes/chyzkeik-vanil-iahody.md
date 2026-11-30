@@ -18,10 +18,11 @@ ingredients:
   - { name: желатин, qty: 8, unit: г, note: "" }
   - { name: вода, qty: 40, unit: мл, note: "" }
 photo: img/chyzkeik-vanil-iahody.jpg
-nutrition_per_serving: { kcal: 193, protein: 4.5, fat: 17.4, carbs: 5.8 }
-nutrition_per_100g: { kcal: 215, protein: 5.0, fat: 19.3, carbs: 6.4 }
+nutrition_per_serving: { kcal: 67, protein: 7.0, fat: 2.3, carbs: 4.7 }
+nutrition_per_100g: { kcal: 75, protein: 7.8, fat: 2.6, carbs: 5.2 }
 cooked_g_est: 540
 nutrition_status: повний
+author_nutrition: { kcal: 86, protein: 10.9, fat: 2.9, carbs: 4.3, per: порція }
 status: спробувати
 rating: null
 added: 2026-11-15
@@ -37,5 +38,3 @@ added: 2026-11-15
 8. Охолоджуй 3–4 год, наріж на 6 шматків.
 ## Поради
 - Розділ книги: Чізкейки без запікання.
-- За даними автора: 86 ккал на порцію, Б/Ж/В 10.9/2.9/4.3 г.
-## Мої нотатки
