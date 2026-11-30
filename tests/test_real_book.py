@@ -283,3 +283,15 @@ def test_new_week_starts_with_no_items_marked_as_bought(menu_page):
     page.goto(page.url.split("#")[0] + "#cart")
     page.locator("#sheet ul.shop").wait_for()
     expect(page.locator("#sheet ul.shop li.done")).to_have_count(0)
+
+
+def test_same_seed_gives_the_same_week(page, real_book, browser):
+    def week(target, seed):
+        target.goto(real_book.url + f"?seed={seed}#menu")
+        target.locator("#goalGen").wait_for()
+        return generate(target)
+    first = week(page, 7)
+    other = browser.new_page()
+    assert week(other, 7) == first
+    assert week(other, 8) != first
+    other.close()

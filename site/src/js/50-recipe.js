@@ -60,15 +60,7 @@ function renderGuide(g) {
   $('backBtn').onclick = goBack;
 }
 
-// множник кількостей: від діаметра форми (площа) або від кількості порцій
-// servings 0 чи відсутнє не дає NaN; межі порцій і форми
-var SERV_MAX = 99;
-function baseServ(r) { return r && r.servings > 0 ? r.servings : 1; }
-function formMin(r) { return Math.min(10, r.form_cm); }
-function formMax(r) { return Math.max(32, r.form_cm); }
-function scaleFactor(r) {
-  return r.form_cm > 0 && formD ? (formD * formD) / (r.form_cm * r.form_cm) : servings / baseServ(r);
-}
+function scaleFactor(r) { return factorFor(r, servings, formD); }  // для відкритого рецепта
 function portionsLabel(r) {
   var n = Math.max(1, Math.round(baseServ(r) * scaleFactor(r)));
   return (r.form_cm ? '≈ ' : '') + n + ' ' + plural(n, 'порція', 'порції', 'порцій');

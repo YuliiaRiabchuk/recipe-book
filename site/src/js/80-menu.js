@@ -2,13 +2,6 @@
 var DAYS = ['Понеділок', 'Вівторок', 'Середа', 'Четвер', 'Пʼятниця', 'Субота', 'Неділя'];
 var DAYS_SHORT = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Нд'];
 var MEALS = ['Сніданок', 'Обід', 'Вечеря'];
-var MEAL_CATS = [['сніданки'], ['супи', 'основні', 'салати'], ['основні', 'салати']];
-// частка денних калорій на прийом їжі (SPEC.md, етап 2): сніданок ~30 %, обід ~40 %, вечеря ~30 %
-var MEAL_SHARE = [0.3, 0.4, 0.3];
-var WEEKEND_MAX = 90;  // хв у вихідні
-var PLAN_SKIP_TAGS = ['святкове', 'на-вихідні', 'великдень'];
-var PORTION_MIN = 0.75, PORTION_MAX = 1.5;
-var WEEKDAY_MAX = 40;  // хв у будні; рецепти без указаного часу вважаються такими, що вкладаються
 function mondayOf(d) {
   var x = new Date(d.getFullYear(), d.getMonth(), d.getDate());
   x.setDate(x.getDate() - (x.getDay() + 6) % 7);
@@ -51,128 +44,21 @@ function menuFilled() {  // разом із видаленими
   menu.cells.forEach(function (day) { day.forEach(function (c) { if (c) n++; }); });
   return n;
 }
-function isTry(r) { return effStatus(r) === 'спробувати'; }
-// прості щоденні страви з повним КБЖВ: без святкових, багатоетапних і «не сподобалось», у будні до 40 хв, у вихідні до 90
-// вечеря за книгою «Корисні та смачні вечері»: білок + овочі, легкий гарнір лише за потреби — вуглеводи до 40 % калорій страви
-var DINNER_BOOK = 'Корисні та смачні вечері';
-var DINNER_SKIP_CATS = ['десерти', 'випічка', 'напої', 'основи', 'соуси', 'заготовки'];
-function isDinnerBook(r) { return ((r.source && r.source.name) || '').indexOf(DINNER_BOOK) === 0; }
-// сніданки так само — передусім з книги «Корисні і смачні сніданки дієтолога»
-var BREAKFAST_BOOK = 'Корисні і смачні сніданки дієтолога';
-function isBreakfastBook(r) { return ((r.source && r.source.name) || '').indexOf(BREAKFAST_BOOK) === 0; }
-function lightDinner(r) {
-  var n = r.nutrition_per_serving;
-  return n.carbs * 4 <= n.kcal * 0.4 && n.protein >= 18;
-}
-function fitsSlot(r, d, m) {
-  var n = r.nutrition_per_serving;
-  var cat = m === 2 ? (MEAL_CATS[2].indexOf(r.category) !== -1 || isDinnerBook(r)) && DINNER_SKIP_CATS.indexOf(r.category) === -1
-    : MEAL_CATS[m].indexOf(r.category) !== -1;
-  return cat && effStatus(r) !== 'не-сподобалось' &&
-    totalTime(r) <= (wdOf(d) >= 5 ? WEEKEND_MAX : WEEKDAY_MAX) &&
-    !(r.tags || []).some(function (x) { return PLAN_SKIP_TAGS.indexOf(x) !== -1; }) && !r.stages &&
-    r.nutrition_status === 'повний' && n && n.kcal > 80 && typeof n.protein === 'number' &&
-    (m !== 2 || lightDinner(r));
-}
-// КБЖВ однієї людини за страву з урахуванням порції
-function cellNut(c) {
-  var r = c && BY_ID[c.id], n = r && r.nutrition_per_serving;
-  if (!n || typeof n.kcal !== 'number') return null;
-  var p = c.portion || 1;
-  return { kcal: n.kcal * p, protein: (n.protein || 0) * p, fat: (n.fat || 0) * p, carbs: (n.carbs || 0) * p, part: r.nutrition_status !== 'повний' };
-}
-function portionFor(r, m) {
-  var want = menu.goal.kcal * MEAL_SHARE[m], k = r.nutrition_per_serving.kcal;
-  return Math.min(PORTION_MAX, Math.max(PORTION_MIN, Math.round(want / k * 4) / 4));
-}
 function fmtPortion(x) {  // 0.75 → ¾, 1.25 → 1¼
   var w = Math.floor(x + 1e-9), f = Math.round((x - w) * 4), fr = ['', '¼', '½', '¾'][f] || '';
   return (w ? String(w) : (fr ? '' : '0')) + fr;
 }
-function isFish(r) { return (r.tags || []).indexOf('з-рибою') !== -1; }
-// оцінка дня: відхилення від цілі (менше — краще); білок не нижче цілі й рівномірно, жир не вище, без солодкого щодня
-function dayScore(cells, fishNeed) {
-  var g = menu.goal, T = { kcal: 0, protein: 0, fat: 0, carbs: 0 }, s = 0;
-  cells.forEach(function (c) {
-    var n = cellNut(c); if (!n) return;
-    T.kcal += n.kcal; T.protein += n.protein; T.fat += n.fat; T.carbs += n.carbs;
-    // білок від 25 г у кожному прийомі (тренування 2–3 рази на тиждень); ситість: менше ккал на 100 г — більший обʼєм за ті самі калорії
-    if (n.protein < 25) s += 0.15 + (25 - n.protein) / 100;
-    var ed = BY_ID[c.id].nutrition_per_100g && BY_ID[c.id].nutrition_per_100g.kcal;
-    if (ed) s += Math.max(-0.08, Math.min(0.3, (ed - 140) / 400));
-    var r = BY_ID[c.id];
-    if ((r.tags || []).indexOf('хелзі') !== -1) s -= 0.03;
-    if (effStatus(r) === 'улюблене') s -= 0.08; else if (effStatus(r) === 'приготовано') s -= 0.04;
-    if (fishNeed && isFish(r)) s -= 0.1;
-  });
-  s += 3 * Math.abs(T.kcal - g.kcal) / g.kcal;
-  if (g.protein) s += 2 * Math.max(0, g.protein - T.protein) / g.protein + 0.5 * Math.max(0, T.protein - g.protein * 1.3) / g.protein;
-  if (g.fat) s += 1.5 * Math.max(0, T.fat - g.fat) / g.fat + 0.5 * Math.max(0, g.fat * 0.7 - T.fat) / g.fat;
-  if (g.carbs) s += Math.abs(T.carbs - g.carbs) / g.carbs;
-  return s;
-}
-function slotPool(d, m, used) {
-  var pool = RECIPES.filter(function (r) { return used.indexOf(r.id) === -1 && fitsSlot(r, d, m); });
-  // сніданки й вечері — передусім з книг дієтолога; решта страв, лише коли з книги вже майже все використано
-  if (m === 2) { var book = pool.filter(isDinnerBook); if (book.length >= 5) return book; }
-  if (m === 0) { var bb = pool.filter(isBreakfastBook); if (bb.length >= 5) return bb; }
-  return pool;
-}
-function makeCell(r, m, pinned) {
-  var pt = portionFor(r, m);
-  return { id: r.id, portion: pt, servings: Math.max(1, Math.round(menu.people * pt)), pinned: !!pinned };
-}
-// день: кілька сотень випадкових комбінацій з пулів, береться найближча до цілі
-function bestDay(d, fixed, used, fishNeed) {
-  var pools = [0, 1, 2].map(function (m) { return fixed[m] ? null : slotPool(d, m, used); });
-  var best = null, bestS = Infinity;
-  for (var k = 0; k < 400; k++) {
-    var cells = [], ids = [];
-    for (var m = 0; m < 3; m++) {
-      if (fixed[m]) { cells.push(fixed[m]); continue; }
-      var pool = pools[m].filter(function (r) { return ids.indexOf(r.id) === -1; });
-      if (!pool.length) { cells.push(null); continue; }
-      var r = randomOf(pool); ids.push(r.id); cells.push(makeCell(r, m, false));
-    }
-    var sc = dayScore(cells.filter(Boolean), fishNeed) + cells.filter(function (c) { return !c; }).length * 5;
-    if (sc < bestS) { bestS = sc; best = cells; }
-  }
-  return best || [null, null, null];
-}
-function randomOf(list) { return list[Math.floor(Math.random() * list.length)]; }
-function shuffle(a) {
-  for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; }
-  return a;
-}
 function generateMenu() {
-  var used = [], fish = 0, short = 0;
-  menu.cells.forEach(function (day) { day.forEach(function (c) { if (c && c.pinned && BY_ID[c.id]) { used.push(c.id); if (isFish(BY_ID[c.id])) fish++; } }); });
-  // будні першими: їм потрібні короткі рецепти; риба 2–3 рази на тиждень
-  menu.cells.forEach(function (day, d) {
-    var fixed = day.map(function (c) { return c && c.pinned && BY_ID[c.id] ? c : null; });
-    var cells = bestDay(d, fixed, used, fish < 3);
-    cells.forEach(function (c, m) {
-      if (!c) { short++; menu.cells[d][m] = null; return; }
-      menu.cells[d][m] = c;
-      if (!fixed[m]) { used.push(c.id); if (isFish(BY_ID[c.id])) fish++; }
-    });
-  });
-  menu.fallback = 0; menu.short = short;
+  var res = planWeek(menu.cells);
+  menu.cells = res.cells; menu.fallback = 0; menu.short = res.short;
   saveMenu();
   // новий тиждень — нові закупи: позначки «куплено» з минулого меню не переносяться
   if (cartMenu && Object.keys(bought).length) { bought = {}; saveCart(); }
 }
-// заміна однієї страви: найкраща під ціль разом з іншими двома стравами дня
 function regenCell(d, m) {
-  var c = menu.cells[d][m], used = menuIds();
-  var pool = slotPool(d, m, used);
-  if (!pool.length) { menuUi.msg = 'Більше немає рецептів, що підходять сюди. Спробуй «Знайти».'; return; }
-  var others = menu.cells[d].map(function (x, i) { return i === m ? null : x; }).filter(function (x) { return x && BY_ID[x.id]; });
-  var cand = shuffle(pool.slice()).slice(0, 60).map(function (r) {
-    var cell = makeCell(r, m, false);
-    return { cell: cell, s: dayScore(others.concat([cell]), false) + Math.random() * 0.05 };
-  }).sort(function (a, b) { return a.s - b.s; });
-  menu.cells[d][m] = cand[0].cell;
+  var cell = planCell(menu.cells, d, m, menuIds());
+  if (!cell) { menuUi.msg = 'Більше немає рецептів, що підходять сюди. Спробуй «Знайти».'; return; }
+  menu.cells[d][m] = cell;
   menuUi.msg = ''; saveMenu();
 }
 // підсумок дня на одну людину проти цілі: ккал ±5 %, білок не нижче 95 %, жир не вище 105 %, вуглеводи ±15 %
@@ -234,20 +120,6 @@ function openMenuQuick(d, m, trigger) {
     saveMenu(); renderMenu(); openMenuQuick(d, m, trigger);
     return true;
   };
-}
-// тарілка в меню — грамовка на одну людину: кожен продукт у готовому вигляді
-// вага інгредієнта (grams — та сама, що в КБЖВ), вага після готування (plate_grams) і «є вдома» (home) приходять з build.py
-function platePart(i) {
-  if (!i || !i.grams || i.home) return null;
-  return { name: i.name, g: i.plate_grams || i.grams, how: i.plate_how || '', veg: deptOf(norm(i.name)) === 'Овочі, фрукти, зелень' };
-}
-// тарілка на одну людину з урахуванням порції в меню
-function plateFor(r, portion) {
-  var k = (portion || 1) / (r.servings || 1), parts = [];
-  (r.ingredients || []).forEach(function (i) { var p = platePart(i); if (p) { p.g *= k; parts.push(p); } });
-  var total = parts.reduce(function (s, p) { return s + p.g; }, 0), veg = parts.reduce(function (s, p) { return s + (p.veg ? p.g : 0); }, 0);
-  var r10 = function (x) { return Math.round(x / 10) * 10; };
-  return total ? { total: r10(total), veg: r10(veg), parts: parts.sort(function (a, b) { return b.g - a.g; }) } : null;
 }
 function plateLine(pl) {
   if (!pl) return '';
